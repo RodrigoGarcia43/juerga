@@ -1,0 +1,804 @@
+{
+  "pairs": [
+    {
+      "real": "Who's your favorite actor or actress?",
+      "impostor": "Name an actor or actress you have a crush on"
+    },
+    {
+      "real": "Which celebrity would you love to meet?",
+      "impostor": "Which celebrity would you hook up with if nobody would ever find out?"
+    },
+    {
+      "real": "Which celebrity would you want to follow you on Instagram?",
+      "impostor": "Which celebrity would you send nudes to if you knew they'd reply?"
+    },
+    {
+      "real": "Which celebrity can't you stand?",
+      "impostor": "Which celebrity can't you stand but would still sleep with?"
+    },
+    {
+      "real": "Which celebrity seems like a genuinely nice person?",
+      "impostor": "Which celebrity do you think is terrible in bed?"
+    },
+    {
+      "real": "Which dead celebrity do you wish you could have met?",
+      "impostor": "Which dead celebrity do you wish you could have slept with?"
+    },
+    {
+      "real": "Which celebrity would you take to a desert island?",
+      "impostor": "Which celebrity would you repopulate the earth with?"
+    },
+    {
+      "real": "Who's your favorite pop star?",
+      "impostor": "Which pop star would you let ruin your life for one night?"
+    },
+    {
+      "real": "Which singer would you love to see live?",
+      "impostor": "Which singer would you want whispering in your ear while you're naked?"
+    },
+    {
+      "real": "Which athlete do you admire most?",
+      "impostor": "Which athlete turns you on just by being on TV?"
+    },
+    {
+      "real": "Which historical figure would you like to have dinner with?",
+      "impostor": "Which historical figure would you sleep with?"
+    },
+    {
+      "real": "Which politician has the most charisma?",
+      "impostor": "Which politician would you have a secret affair with?"
+    },
+    {
+      "real": "Who's your favorite Marvel hero?",
+      "impostor": "Which Marvel hero would you sleep with?"
+    },
+    {
+      "real": "Who's the best movie villain ever?",
+      "impostor": "Which movie villain do you find hot?"
+    },
+    {
+      "real": "Which Friends character are you?",
+      "impostor": "Which Friends character would you sleep with?"
+    },
+    {
+      "real": "Who's your favorite character on The Office?",
+      "impostor": "Which character on The Office would you hook up with at the Christmas party?"
+    },
+    {
+      "real": "Which Simpsons character are you?",
+      "impostor": "Which Simpsons character looks most like your worst hookup?"
+    },
+    {
+      "real": "Who's your favorite video game character?",
+      "impostor": "Which video game character would you smash without thinking twice?"
+    },
+    {
+      "real": "Who's your favorite cartoon character?",
+      "impostor": "Which cartoon character did you secretly find hot?"
+    },
+    {
+      "real": "Which YouTuber or streamer do you watch most?",
+      "impostor": "Which YouTuber or streamer do you find the hottest?"
+    },
+    {
+      "real": "Which celebrity do people say you look like?",
+      "impostor": "Which celebrity looks like the person you were most into?"
+    },
+    {
+      "real": "Which celebrity has the best voice?",
+      "impostor": "Which celebrity has the voice that turns you on the most?"
+    },
+    {
+      "real": "Which influencer do you follow?",
+      "impostor": "Which influencer's bikini pic did you like at 3 a.m.?"
+    },
+    {
+      "real": "What's your favorite movie?",
+      "impostor": "What movie gets you horny?"
+    },
+    {
+      "real": "What's your favorite romantic movie?",
+      "impostor": "Which movie has the sex scene you've rewatched the most?"
+    },
+    {
+      "real": "What's your favorite horror movie?",
+      "impostor": "Which horror movie best describes your last relationship?"
+    },
+    {
+      "real": "What movie do you watch when you're sick?",
+      "impostor": "What movie did you put on and never actually watch because you were busy with someone?"
+    },
+    {
+      "real": "What show are you watching right now?",
+      "impostor": "What show would you be embarrassed to admit you love?"
+    },
+    {
+      "real": "What book changed your life?",
+      "impostor": "What book did you read only for the sex scenes?"
+    },
+    {
+      "real": "What's your favorite movie quote?",
+      "impostor": "What line would you use to get someone into bed?"
+    },
+    {
+      "real": "What's your favorite song?",
+      "impostor": "What song do you put on for sex?"
+    },
+    {
+      "real": "What's your go-to karaoke song?",
+      "impostor": "What song makes you cry about an ex?"
+    },
+    {
+      "real": "What song always puts you in a good mood?",
+      "impostor": "What song reminds you of a night that never should have happened?"
+    },
+    {
+      "real": "What song do you want played at your funeral?",
+      "impostor": "What song would you play at your ex's funeral?"
+    },
+    {
+      "real": "What kind of music do you play in the car?",
+      "impostor": "What music were you into during your biggest slut era?"
+    },
+    {
+      "real": "What instrument would you like to learn?",
+      "impostor": "What part of your body do you like being touched?"
+    },
+    {
+      "real": "What's your favorite food?",
+      "impostor": "What food have you used in bed?"
+    },
+    {
+      "real": "Name a fruit",
+      "impostor": "Name a fruit that reminds you of a body part"
+    },
+    {
+      "real": "Which vegetable do you hate?",
+      "impostor": "Which vegetable have you used for something other than cooking?"
+    },
+    {
+      "real": "What's your favorite dessert?",
+      "impostor": "What dessert would you spread on someone so you could eat it off them?"
+    },
+    {
+      "real": "What's your favorite pizza topping?",
+      "impostor": "What would you put on someone before eating them?"
+    },
+    {
+      "real": "What's your favorite ice cream flavor?",
+      "impostor": "What flavor was the last condom or lube you tried?"
+    },
+    {
+      "real": "What's your favorite candy?",
+      "impostor": "What candy would you suck on in the most suggestive way possible?"
+    },
+    {
+      "real": "What's the weirdest thing you've ever eaten?",
+      "impostor": "What's the weirdest thing you've ever put in your mouth?"
+    },
+    {
+      "real": "What dish would you like to learn to cook?",
+      "impostor": "What aphrodisiac have you tried just to see if it worked?"
+    },
+    {
+      "real": "What's your favorite breakfast?",
+      "impostor": "What have you eaten off the floor or out of the trash while drunk?"
+    },
+    {
+      "real": "What's your best dish?",
+      "impostor": "What did you cook drunk at 4 a.m.?"
+    },
+    {
+      "real": "What's your favorite fast food place?",
+      "impostor": "In which fast food bathroom did you do something you shouldn't have?"
+    },
+    {
+      "real": "What's your favorite drink?",
+      "impostor": "What drink made you throw up last time?"
+    },
+    {
+      "real": "What cocktail do you order at a bar?",
+      "impostor": "What drink makes your clothes come off?"
+    },
+    {
+      "real": "Which liquor can't you stand?",
+      "impostor": "Which drink made you wake up in a stranger's bed?"
+    },
+    {
+      "real": "How many drinks do you have at a normal dinner?",
+      "impostor": "How many drinks does it take for you to go home with a stranger?"
+    },
+    {
+      "real": "How many sugars do you take in your coffee?",
+      "impostor": "How many drinks before you text your ex?"
+    },
+    {
+      "real": "How many cups of coffee do you drink a day?",
+      "impostor": "How many times a week do you masturbate?"
+    },
+    {
+      "real": "Where would you love to travel?",
+      "impostor": "Where's a public place you've had sex or would like to?"
+    },
+    {
+      "real": "What city would you like to live in?",
+      "impostor": "What city did you have your worst night out in?"
+    },
+    {
+      "real": "Where was your last vacation?",
+      "impostor": "Where was your last vacation hookup?"
+    },
+    {
+      "real": "Where would you go on your honeymoon?",
+      "impostor": "Where would you sneak off to with a secret lover?"
+    },
+    {
+      "real": "What country would you retire in?",
+      "impostor": "What country would you flee to after committing a crime?"
+    },
+    {
+      "real": "Where do you want your ashes scattered?",
+      "impostor": "Where would you hide a body?"
+    },
+    {
+      "real": "What's your favorite room in your house?",
+      "impostor": "Where in your house have you had sex besides the bed?"
+    },
+    {
+      "real": "What's the spot in your place you clean the least?",
+      "impostor": "What spot in your place should never be checked with a black light?"
+    },
+    {
+      "real": "What's your favorite spot at the office?",
+      "impostor": "Where at the office have you hooked up or would you hook up?"
+    },
+    {
+      "real": "What place in your city do you recommend?",
+      "impostor": "What place in your city is perfect for a quickie?"
+    },
+    {
+      "real": "What's your favorite beach?",
+      "impostor": "What beach have you gone skinny dipping or topless at?"
+    },
+    {
+      "real": "What's your favorite way to travel?",
+      "impostor": "What mode of transportation have you had sex in or want to?"
+    },
+    {
+      "real": "What's your dream car?",
+      "impostor": "What car have you fooled around in the back seat of?"
+    },
+    {
+      "real": "Hotel, Airbnb or camping?",
+      "impostor": "Where was the most uncomfortable sex of your life?"
+    },
+    {
+      "real": "What's your favorite bar?",
+      "impostor": "What bar did you pick up someone you were ashamed of the next morning?"
+    },
+    {
+      "real": "What can never be missing from your suitcase?",
+      "impostor": "What did you pack while praying customs wouldn't open your bag?"
+    },
+    {
+      "real": "What souvenir did you bring back from your last trip?",
+      "impostor": "What did you bring back from a trip that definitely wasn't a souvenir?"
+    },
+    {
+      "real": "What kind of party do you like best?",
+      "impostor": "What kind of party have you ended up naked at?"
+    },
+    {
+      "real": "What's your favorite holiday?",
+      "impostor": "What holiday did you do your dumbest drunk thing on?"
+    },
+    {
+      "real": "What's your favorite feature about yourself?",
+      "impostor": "Where do you like to be kissed?"
+    },
+    {
+      "real": "What's the first thing you notice about someone?",
+      "impostor": "What body part do you like to bite?"
+    },
+    {
+      "real": "What's your favorite color?",
+      "impostor": "What color is the underwear you're wearing right now?"
+    },
+    {
+      "real": "What's your favorite piece of clothing?",
+      "impostor": "What piece of clothing did you steal from someone you slept with?"
+    },
+    {
+      "real": "What would you wear on a first date?",
+      "impostor": "What's the first thing you take off when things heat up?"
+    },
+    {
+      "real": "What would you wear to a wedding?",
+      "impostor": "What underwear do you put on when you know you're getting laid?"
+    },
+    {
+      "real": "What costume would you wear to a party?",
+      "impostor": "What costume would you wear to surprise someone in bed?"
+    },
+    {
+      "real": "What kind of shoes do you wear most?",
+      "impostor": "What item of clothing on someone else turns you on?"
+    },
+    {
+      "real": "What's your favorite cologne or perfume?",
+      "impostor": "What scent reminds you of someone you slept with?"
+    },
+    {
+      "real": "What's your favorite smell?",
+      "impostor": "What smell turns you on?"
+    },
+    {
+      "real": "What part of your routine do you never skip?",
+      "impostor": "What do you shave before a date?"
+    },
+    {
+      "real": "What's on your nightstand?",
+      "impostor": "What's in your nightstand that your mom can never see?"
+    },
+    {
+      "real": "What's in your fridge right now?",
+      "impostor": "What are you hiding under your bed?"
+    },
+    {
+      "real": "What do you always keep in your wallet?",
+      "impostor": "What do you keep in your wallet just in case?"
+    },
+    {
+      "real": "What appliance could you not live without?",
+      "impostor": "What household appliance have you used to get yourself off?"
+    },
+    {
+      "real": "What's the greatest invention in history?",
+      "impostor": "What sex toy is the greatest invention in history?"
+    },
+    {
+      "real": "What would you bring to a desert island?",
+      "impostor": "What sex toy would you bring to a desert island?"
+    },
+    {
+      "real": "What's the first thing you'd buy if you were a millionaire?",
+      "impostor": "What's the first thing you'd buy at a sex shop?"
+    },
+    {
+      "real": "What do you always buy at the grocery store?",
+      "impostor": "What do you buy at the pharmacy with an embarrassed face?"
+    },
+    {
+      "real": "What do you always lose?",
+      "impostor": "What did you leave at someone's place after a wild night?"
+    },
+    {
+      "real": "What gift would you love to get?",
+      "impostor": "What gift would you give a secret lover?"
+    },
+    {
+      "real": "What keepsake do you have at home?",
+      "impostor": "What gift from an ex do you still have?"
+    },
+    {
+      "real": "What time do you usually wake up?",
+      "impostor": "What time did you get home on your worst bender?"
+    },
+    {
+      "real": "What time do you usually go to bed?",
+      "impostor": "What time did you send the last text you regret?"
+    },
+    {
+      "real": "What's your favorite time of day?",
+      "impostor": "What time of day do you prefer to have sex?"
+    },
+    {
+      "real": "What's the first thing you do when you wake up?",
+      "impostor": "What's the first thing you do after sex?"
+    },
+    {
+      "real": "What's the last thing you do before bed?",
+      "impostor": "What do you do when you can't sleep and you're alone in bed?"
+    },
+    {
+      "real": "What do you do on a rainy day?",
+      "impostor": "What do you do in bed on a rainy day with the house to yourself?"
+    },
+    {
+      "real": "What do you like to do on Sundays?",
+      "impostor": "What did you actually do the last time you called in sick?"
+    },
+    {
+      "real": "What's your perfect Friday night?",
+      "impostor": "What's your plan when your partner goes out of town?"
+    },
+    {
+      "real": "What do you do when you're sad?",
+      "impostor": "What do you do when you're horny and alone?"
+    },
+    {
+      "real": "What do you do when you can't sleep?",
+      "impostor": "What do you do when you wake up in a bed you don't recognize?"
+    },
+    {
+      "real": "What helps you relax?",
+      "impostor": "What turns you on that you've never told anyone?"
+    },
+    {
+      "real": "What's your favorite day of the week?",
+      "impostor": "What day of the week are you hornier?"
+    },
+    {
+      "real": "What month is your birthday?",
+      "impostor": "What month was the last time you got laid?"
+    },
+    {
+      "real": "What's your favorite season?",
+      "impostor": "What season was your worst breakup?"
+    },
+    {
+      "real": "What was the best year of your life?",
+      "impostor": "What year did you hit rock bottom?"
+    },
+    {
+      "real": "What do you like about your job?",
+      "impostor": "What have you taken home from work without asking?"
+    },
+    {
+      "real": "What do you do when you're bored at work?",
+      "impostor": "What do you do in the work bathroom besides the obvious?"
+    },
+    {
+      "real": "What job would you have if not your current one?",
+      "impostor": "What job is the costume in your sexual fantasy?"
+    },
+    {
+      "real": "What superpower would you want?",
+      "impostor": "What superpower would you use to spy on your ex?"
+    },
+    {
+      "real": "What would you do if you were invisible for a day?",
+      "impostor": "What would you do if you were invisible in a locker room?"
+    },
+    {
+      "real": "What would you do with a million dollars?",
+      "impostor": "What would you do if you knew nobody would ever find out?"
+    },
+    {
+      "real": "What would you do on your last day alive?",
+      "impostor": "What would you do on your last day if there were no legal consequences?"
+    },
+    {
+      "real": "What's on your bucket list?",
+      "impostor": "What sexual fantasy do you need to live out before you die?"
+    },
+    {
+      "real": "What hobby would you like to pick up?",
+      "impostor": "What kink would you like to try?"
+    },
+    {
+      "real": "What's your favorite board game?",
+      "impostor": "What game have you played that ended with clothes on the floor?"
+    },
+    {
+      "real": "What sport would you like to try?",
+      "impostor": "What sport would you play naked?"
+    },
+    {
+      "real": "What app do you use the most?",
+      "impostor": "What dating app do you have installed in secret?"
+    },
+    {
+      "real": "What's your favorite social media app?",
+      "impostor": "Where do you stalk your ex?"
+    },
+    {
+      "real": "What's your most used emoji?",
+      "impostor": "What emoji do you send when you're flirting?"
+    },
+    {
+      "real": "What's your phone wallpaper?",
+      "impostor": "What photo would you delete if someone grabbed your phone right now?"
+    },
+    {
+      "real": "What pic would you post on Instagram today?",
+      "impostor": "What photo of you should your mom never see?"
+    },
+    {
+      "real": "What was the last text you sent?",
+      "impostor": "What's the most embarrassing text you've sent drunk?"
+    },
+    {
+      "real": "What was the last thing you googled?",
+      "impostor": "What was the last thing you searched in incognito mode?"
+    },
+    {
+      "real": "Who do you call when you need help?",
+      "impostor": "Who do you text when you're drunk?"
+    },
+    {
+      "real": "What word do you overuse?",
+      "impostor": "What word do you use most when sexting?"
+    },
+    {
+      "real": "What's your favorite word?",
+      "impostor": "What word do you scream in bed?"
+    },
+    {
+      "real": "What's your favorite swear word?",
+      "impostor": "What do you like being called in bed?"
+    },
+    {
+      "real": "How do you answer the phone?",
+      "impostor": "What do you say right when you finish?"
+    },
+    {
+      "real": "What's your excuse for skipping a party?",
+      "impostor": "What's your excuse for getting out of sex?"
+    },
+    {
+      "real": "What's your nickname?",
+      "impostor": "What nickname would you give your private parts?"
+    },
+    {
+      "real": "Name a good name for a dog",
+      "impostor": "Name someone you regret sleeping with"
+    },
+    {
+      "real": "What was your first pet's name?",
+      "impostor": "What was the name of your last one-night stand?"
+    },
+    {
+      "real": "What quality do you value in a friend?",
+      "impostor": "What quality do you look for in a one-night stand?"
+    },
+    {
+      "real": "What makes you fall for someone?",
+      "impostor": "What turns you on most about a person?"
+    },
+    {
+      "real": "What type of person annoys you?",
+      "impostor": "What type of person turns you on even though they shouldn't?"
+    },
+    {
+      "real": "What's your biggest red flag in a partner?",
+      "impostor": "What red flag of yours do you hide on first dates?"
+    },
+    {
+      "real": "What's your greatest talent?",
+      "impostor": "What's your greatest talent in bed?"
+    },
+    {
+      "real": "What are you really bad at?",
+      "impostor": "What are you bad at in bed?"
+    },
+    {
+      "real": "What's the bravest thing you've ever done?",
+      "impostor": "What's the boldest thing you've ever done in bed?"
+    },
+    {
+      "real": "What grosses you out?",
+      "impostor": "What grosses you out but you've still done in bed?"
+    },
+    {
+      "real": "What noise drives you crazy?",
+      "impostor": "What noise do you make in bed?"
+    },
+    {
+      "real": "What accent do you find the most attractive?",
+      "impostor": "What accent would you want someone to talk dirty to you in?"
+    },
+    {
+      "real": "What language would you like to learn?",
+      "impostor": "What language would you want someone moaning in?"
+    },
+    {
+      "real": "What animal would you like as a pet?",
+      "impostor": "What animal are you in bed?"
+    },
+    {
+      "real": "What animal scares you?",
+      "impostor": "What animal reminds you of your mother-in-law?"
+    },
+    {
+      "real": "What's your favorite animal?",
+      "impostor": "What animal does your ex look like?"
+    },
+    {
+      "real": "What's your zodiac sign?",
+      "impostor": "What sign was your worst ex?"
+    },
+    {
+      "real": "What did you major in, or what would you major in?",
+      "impostor": "What was your best college hookup's major?"
+    },
+    {
+      "real": "Which country has the best food?",
+      "impostor": "What country was the hottest person you've been with from?"
+    },
+    {
+      "real": "What's your biggest fear?",
+      "impostor": "What would scare you most if people found out about you?"
+    },
+    {
+      "real": "What's the most expensive thing you've bought?",
+      "impostor": "What's the most expensive thing you've broken while drunk?"
+    },
+    {
+      "real": "Who would you leave your inheritance to?",
+      "impostor": "Who's banned from your funeral?"
+    },
+    {
+      "real": "What do you want on your tombstone?",
+      "impostor": "What would you put on your boss's tombstone?"
+    },
+    {
+      "real": "How would you like to die?",
+      "impostor": "How would you like your ex to die?"
+    },
+    {
+      "real": "What's your favorite flower?",
+      "impostor": "What flowers would you send after getting caught cheating?"
+    },
+    {
+      "real": "How many kids do you want?",
+      "impostor": "How many people have you slept with?"
+    },
+    {
+      "real": "How many people would you invite to your dream birthday?",
+      "impostor": "How many people at once would you be up for in bed?"
+    },
+    {
+      "real": "How many times a week do you go to the gym?",
+      "impostor": "How many times a week do you have sex?"
+    },
+    {
+      "real": "How many hours a day are you on your phone?",
+      "impostor": "How many hours of porn did you watch this week?"
+    },
+    {
+      "real": "How many hours of sleep do you get?",
+      "impostor": "How many hours did your longest sex session last?"
+    },
+    {
+      "real": "How many minutes does it take you to get ready?",
+      "impostor": "How many minutes do you usually last in bed?"
+    },
+    {
+      "real": "How many times have you moved?",
+      "impostor": "How many times have you cheated on someone?"
+    },
+    {
+      "real": "How many countries have you visited?",
+      "impostor": "How many different nationalities have you made out with?"
+    },
+    {
+      "real": "How old is your phone?",
+      "impostor": "How many months has it been since you got laid?"
+    },
+    {
+      "real": "How many books do you read a year?",
+      "impostor": "How many hangovers have you had this month?"
+    },
+    {
+      "real": "How many days could you go without internet?",
+      "impostor": "How many days in a row have you gone without showering?"
+    },
+    {
+      "real": "How many times have you gone to the movies this year?",
+      "impostor": "How many times have you faked an orgasm this year?"
+    },
+    {
+      "real": "How many unread messages do you have?",
+      "impostor": "How many exes do you have blocked?"
+    },
+    {
+      "real": "How many real friends do you have?",
+      "impostor": "How many friends with benefits have you had?"
+    },
+    {
+      "real": "How many social media accounts do you have?",
+      "impostor": "How many fake accounts do you use to stalk people?"
+    },
+    {
+      "real": "How many tattoos would you want?",
+      "impostor": "How many people in your contacts have you seen naked?"
+    },
+    {
+      "real": "What age would you like to get married?",
+      "impostor": "How many times have you said \"I love you\" without meaning it?"
+    },
+    {
+      "real": "What's your lucky number?",
+      "impostor": "How many people in this group would you kiss?"
+    },
+    {
+      "real": "How much would you pay for a concert ticket?",
+      "impostor": "How much would someone have to pay you to sleep with someone you're not into?"
+    },
+    {
+      "real": "How much would you charge for working a Saturday?",
+      "impostor": "How much money would it take for you to dump your partner?"
+    },
+    {
+      "real": "How much do you spend on food a month?",
+      "impostor": "How much have you spent on dating apps or OnlyFans?"
+    },
+    {
+      "real": "From 1 to 10, how much do you like dancing?",
+      "impostor": "From 1 to 10, how good are you in bed?"
+    },
+    {
+      "real": "From 1 to 10, how much do you like cooking?",
+      "impostor": "From 1 to 10, how attracted are you to the person on your right?"
+    },
+    {
+      "real": "From 1 to 10, how punctual are you?",
+      "impostor": "From 1 to 10, how drunk are you right now?"
+    },
+    {
+      "real": "From 1 to 10, how much do you like your job?",
+      "impostor": "From 1 to 10, how much do you hate your boss?"
+    },
+    {
+      "real": "From 1 to 10, how was your last week?",
+      "impostor": "From 1 to 10, how was the last time you got laid?"
+    },
+    {
+      "real": "From 1 to 10, how much do you like the beach?",
+      "impostor": "From 1 to 10, how badly do you want a threesome?"
+    },
+    {
+      "real": "What score would you give the last movie you saw?",
+      "impostor": "What score would you give your ex in bed?"
+    },
+    {
+      "real": "Who in the group is the best cook?",
+      "impostor": "Who in the group do you think is the best kisser?"
+    },
+    {
+      "real": "Who in the group is the most punctual?",
+      "impostor": "Who in the group do you think is the wildest in bed?"
+    },
+    {
+      "real": "Who in the group would help you move?",
+      "impostor": "Who in the group would help you hide a body?"
+    },
+    {
+      "real": "Who in the group would you go on a trip with?",
+      "impostor": "Who in the group would you share a bed with on that trip?"
+    },
+    {
+      "real": "Who in the group is the best dancer?",
+      "impostor": "Who in the group has the best ass?"
+    },
+    {
+      "real": "Who in the group is the funniest?",
+      "impostor": "Who in the group do you find the most attractive?"
+    },
+    {
+      "real": "Who in the group dresses the best?",
+      "impostor": "Who in the group has the most spicy pics on their phone?"
+    },
+    {
+      "real": "Who in the group would be the best parent?",
+      "impostor": "Who in the group has the longest list of exes?"
+    },
+    {
+      "real": "Who in the group would you call in an emergency?",
+      "impostor": "Who in the group would you call for a wild night, no questions asked?"
+    },
+    {
+      "real": "Who in the group have you known the longest?",
+      "impostor": "Who in the group have you had a dirty thought about?"
+    },
+    {
+      "real": "Who in the group tells the best jokes?",
+      "impostor": "Who in the group do you think fakes it the most in bed?"
+    },
+    {
+      "real": "Who in the group is the smartest?",
+      "impostor": "Who in the group do you think looks best naked?"
+    }
+  ]
+}

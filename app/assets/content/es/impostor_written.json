@@ -1,0 +1,804 @@
+{
+  "pairs": [
+    {
+      "real": "¿Cuál es tu actor o actriz favorito?",
+      "impostor": "Dime un actor o actriz con quien tengas un crush"
+    },
+    {
+      "real": "¿Qué famoso te gustaría conocer en persona?",
+      "impostor": "¿Con qué famoso tendrías una noche sin que nadie se entere?"
+    },
+    {
+      "real": "¿Qué famoso te gustaría que te siguiera en Instagram?",
+      "impostor": "¿A qué famoso le mandarías nudes si supieras que te contesta?"
+    },
+    {
+      "real": "¿Qué famoso te cae mal?",
+      "impostor": "¿Qué famoso te cae mal pero igual te lo llevarías a la cama?"
+    },
+    {
+      "real": "¿Qué famoso te parece buena persona?",
+      "impostor": "¿Qué famoso crees que es un desastre en la cama?"
+    },
+    {
+      "real": "¿Qué famoso fallecido te habría gustado conocer?",
+      "impostor": "¿Con qué famoso fallecido te habría gustado acostarte?"
+    },
+    {
+      "real": "¿A qué famoso te llevarías a una isla desierta?",
+      "impostor": "¿Con qué famoso repoblarías la humanidad?"
+    },
+    {
+      "real": "¿Qué cantante latino te gusta más?",
+      "impostor": "¿Qué reguetonero o reguetonera te llevarías a la cama?"
+    },
+    {
+      "real": "¿Qué cantante te gustaría ver en concierto?",
+      "impostor": "¿Qué cantante te gustaría que te cantara al oído desnudo/a?"
+    },
+    {
+      "real": "¿Qué deportista admiras?",
+      "impostor": "¿Qué deportista te pone solo con verlo/a en la tele?"
+    },
+    {
+      "real": "¿Qué personaje histórico te gustaría conocer?",
+      "impostor": "¿Con qué personaje histórico te acostarías?"
+    },
+    {
+      "real": "¿Qué político te parece más carismático?",
+      "impostor": "¿Con qué político tendrías un affaire secreto?"
+    },
+    {
+      "real": "¿Qué superhéroe de Marvel te gusta más?",
+      "impostor": "¿Con qué superhéroe de Marvel te acostarías?"
+    },
+    {
+      "real": "¿Qué villano de película te parece el mejor?",
+      "impostor": "¿Qué villano de película te parece sexy?"
+    },
+    {
+      "real": "¿Qué personaje de Friends eres?",
+      "impostor": "¿Con qué personaje de Friends te acostarías?"
+    },
+    {
+      "real": "¿Qué personaje de La casa de papel te gusta más?",
+      "impostor": "¿Con qué personaje de La casa de papel tendrías una noche loca?"
+    },
+    {
+      "real": "¿Qué personaje de Los Simpson eres?",
+      "impostor": "¿Qué personaje de Los Simpson se parece a tu peor ligue?"
+    },
+    {
+      "real": "¿Qué personaje de videojuego te gusta más?",
+      "impostor": "¿A qué personaje de videojuego le darías sin pensarlo?"
+    },
+    {
+      "real": "¿Qué personaje animado te gusta más?",
+      "impostor": "¿Qué personaje animado te parecía sexy y nunca lo admitiste?"
+    },
+    {
+      "real": "¿Qué youtuber o streamer ves más?",
+      "impostor": "¿Qué youtuber o streamer te parece más atractivo/a?"
+    },
+    {
+      "real": "¿A qué famoso te pareces?",
+      "impostor": "¿A qué famoso se parece la persona que más te ha gustado?"
+    },
+    {
+      "real": "¿Qué famoso/a tiene la voz más bonita?",
+      "impostor": "¿Qué famoso/a tiene la voz que más te pone?"
+    },
+    {
+      "real": "¿Qué influencer sigues?",
+      "impostor": "¿A qué influencer le has dado like a una foto en bañador de madrugada?"
+    },
+    {
+      "real": "¿Cuál es tu película favorita?",
+      "impostor": "¿Qué película te pone caliente?"
+    },
+    {
+      "real": "¿Cuál es tu película romántica favorita?",
+      "impostor": "¿Qué película tiene la escena de sexo que más has repetido?"
+    },
+    {
+      "real": "¿Cuál es tu película de terror favorita?",
+      "impostor": "¿Qué película de terror describe tu última relación?"
+    },
+    {
+      "real": "¿Qué película ves cuando estás enfermo/a?",
+      "impostor": "¿Qué película pusiste de fondo y no viste porque estabas ocupado/a con alguien?"
+    },
+    {
+      "real": "¿Qué serie estás viendo ahora?",
+      "impostor": "¿Qué serie te daría vergüenza admitir que te encanta?"
+    },
+    {
+      "real": "¿Qué libro te ha marcado?",
+      "impostor": "¿Qué libro has leído solo por las escenas de sexo?"
+    },
+    {
+      "real": "¿Cuál es tu frase de película favorita?",
+      "impostor": "¿Qué frase dirías para llevarte a alguien a la cama?"
+    },
+    {
+      "real": "¿Cuál es tu canción favorita?",
+      "impostor": "¿Qué canción pones para tener sexo?"
+    },
+    {
+      "real": "¿Cuál es tu canción de karaoke?",
+      "impostor": "¿Qué canción te hace llorar por un ex?"
+    },
+    {
+      "real": "¿Qué canción te pone de buen humor?",
+      "impostor": "¿Qué canción te recuerda una noche que no debió pasar?"
+    },
+    {
+      "real": "¿Qué canción quieres en tu funeral?",
+      "impostor": "¿Qué canción pondrías en el funeral de tu ex?"
+    },
+    {
+      "real": "¿Qué tipo de música pones en el coche?",
+      "impostor": "¿Qué género escuchabas en tu época más promiscua?"
+    },
+    {
+      "real": "¿Qué instrumento te gustaría tocar?",
+      "impostor": "¿Qué parte del cuerpo te gusta que te toquen?"
+    },
+    {
+      "real": "¿Cuál es tu comida favorita?",
+      "impostor": "¿Qué comida has usado alguna vez en la cama?"
+    },
+    {
+      "real": "Nombra una fruta",
+      "impostor": "Nombra una fruta que te recuerde a una parte del cuerpo"
+    },
+    {
+      "real": "¿Qué verdura odias?",
+      "impostor": "¿Qué verdura has usado para algo que no era cocinar?"
+    },
+    {
+      "real": "¿Cuál es tu postre favorito?",
+      "impostor": "¿Qué postre le untarías a alguien en el cuerpo para comértelo?"
+    },
+    {
+      "real": "¿Cuál es tu ingrediente favorito en la pizza?",
+      "impostor": "¿Qué le pondrías encima a alguien antes de comértelo?"
+    },
+    {
+      "real": "¿Cuál es tu helado favorito?",
+      "impostor": "¿De qué sabor era el último condón o lubricante que probaste?"
+    },
+    {
+      "real": "¿Cuál es tu golosina favorita?",
+      "impostor": "¿Qué golosina chuparías de la forma más sugerente posible?"
+    },
+    {
+      "real": "¿Qué es lo más raro que has comido?",
+      "impostor": "¿Qué es lo más raro que te has metido en la boca?"
+    },
+    {
+      "real": "¿Qué te gustaría aprender a cocinar?",
+      "impostor": "¿Qué afrodisíaco has probado para ver si funcionaba?"
+    },
+    {
+      "real": "¿Cuál es tu desayuno favorito?",
+      "impostor": "¿Qué has comido del suelo o de la basura estando borracho/a?"
+    },
+    {
+      "real": "¿Qué sabes cocinar mejor?",
+      "impostor": "¿Qué cocinaste borracho/a a las 4 de la mañana?"
+    },
+    {
+      "real": "¿Cuál es tu restaurante de comida rápida favorito?",
+      "impostor": "¿En qué baño de comida rápida has hecho algo que no debías?"
+    },
+    {
+      "real": "¿Cuál es tu bebida favorita?",
+      "impostor": "¿Con qué bebida acabaste vomitando la última vez?"
+    },
+    {
+      "real": "¿Qué cóctel pides en un bar?",
+      "impostor": "¿Qué trago hace que te quites la ropa?"
+    },
+    {
+      "real": "¿Qué licor no soportas?",
+      "impostor": "¿Qué trago te hizo despertar en una cama ajena?"
+    },
+    {
+      "real": "¿Cuántas copas te tomas en una cena normal?",
+      "impostor": "¿Cuántas copas necesitas para irte a casa con un desconocido?"
+    },
+    {
+      "real": "¿Cuántas cucharadas de azúcar le pones al café?",
+      "impostor": "¿Cuántos tragos necesitas para escribirle a tu ex?"
+    },
+    {
+      "real": "¿Cuántas tazas de café tomas al día?",
+      "impostor": "¿Cuántas veces a la semana te masturbas?"
+    },
+    {
+      "real": "¿Qué lugar te gustaría visitar?",
+      "impostor": "¿En qué lugar público has tenido sexo o te gustaría tenerlo?"
+    },
+    {
+      "real": "¿En qué ciudad te gustaría vivir?",
+      "impostor": "¿En qué ciudad tuviste tu peor noche de fiesta?"
+    },
+    {
+      "real": "¿Dónde fueron tus últimas vacaciones?",
+      "impostor": "¿Dónde fue tu último ligue de vacaciones?"
+    },
+    {
+      "real": "¿Dónde te gustaría pasar tu luna de miel?",
+      "impostor": "¿Dónde te escaparías con un amante secreto?"
+    },
+    {
+      "real": "¿En qué país te gustaría jubilarte?",
+      "impostor": "¿A qué país huirías si cometieras un crimen?"
+    },
+    {
+      "real": "¿Dónde te gustaría que esparcieran tus cenizas?",
+      "impostor": "¿Dónde esconderías un cadáver?"
+    },
+    {
+      "real": "¿Cuál es tu lugar favorito de la casa?",
+      "impostor": "¿En qué parte de la casa has tenido sexo además de la cama?"
+    },
+    {
+      "real": "¿Qué rincón de tu casa limpias menos?",
+      "impostor": "¿Qué rincón de tu casa no debería ver nadie con luz ultravioleta?"
+    },
+    {
+      "real": "¿Cuál es tu lugar favorito de la oficina?",
+      "impostor": "¿En qué lugar de la oficina te has liado o te liarías con alguien?"
+    },
+    {
+      "real": "¿Qué sitio de tu ciudad recomiendas?",
+      "impostor": "¿Qué sitio de tu ciudad es perfecto para un rapidito?"
+    },
+    {
+      "real": "¿Cuál es tu playa favorita?",
+      "impostor": "¿En qué playa has hecho nudismo o topless?"
+    },
+    {
+      "real": "¿Qué medio de transporte prefieres?",
+      "impostor": "¿En qué medio de transporte has tenido sexo o te gustaría?"
+    },
+    {
+      "real": "¿Cuál es tu coche soñado?",
+      "impostor": "¿En qué coche has hecho algo en el asiento de atrás?"
+    },
+    {
+      "real": "¿Qué tipo de alojamiento prefieres en un viaje?",
+      "impostor": "¿Dónde fue el polvo más incómodo de tu vida?"
+    },
+    {
+      "real": "¿Cuál es tu bar favorito?",
+      "impostor": "¿En qué bar ligaste con alguien que te dio vergüenza al día siguiente?"
+    },
+    {
+      "real": "¿Qué no puede faltar en tu maleta?",
+      "impostor": "¿Qué metiste en la maleta rezando para que no la abriera la aduana?"
+    },
+    {
+      "real": "¿Qué recuerdo te trajiste de tu último viaje?",
+      "impostor": "¿Qué te trajiste de un viaje que no era precisamente un souvenir?"
+    },
+    {
+      "real": "¿Qué tipo de fiesta te gusta más?",
+      "impostor": "¿En qué tipo de fiesta has acabado sin ropa?"
+    },
+    {
+      "real": "¿Qué día festivo te gusta más?",
+      "impostor": "¿En qué día festivo hiciste la peor tontería borracho/a?"
+    },
+    {
+      "real": "¿Qué parte de tu cuerpo te gusta más?",
+      "impostor": "¿En qué parte del cuerpo te gusta que te besen?"
+    },
+    {
+      "real": "¿Qué es lo primero que miras en una persona?",
+      "impostor": "¿Qué parte del cuerpo te gusta morder?"
+    },
+    {
+      "real": "¿Cuál es tu color favorito?",
+      "impostor": "¿De qué color es la ropa interior que llevas ahora mismo?"
+    },
+    {
+      "real": "¿Cuál es tu prenda de ropa favorita?",
+      "impostor": "¿Qué prenda le robaste a alguien con quien te acostaste?"
+    },
+    {
+      "real": "¿Qué te pondrías en una primera cita?",
+      "impostor": "¿Qué es lo primero que te quitas cuando la cosa se calienta?"
+    },
+    {
+      "real": "¿Qué te pondrías para ir a una boda?",
+      "impostor": "¿Qué ropa interior te pones cuando sabes que vas a ligar?"
+    },
+    {
+      "real": "¿Qué disfraz llevarías a una fiesta?",
+      "impostor": "¿Qué disfraz te pondrías para sorprender en la cama?"
+    },
+    {
+      "real": "¿Qué tipo de zapatos usas más?",
+      "impostor": "¿Qué prenda te pone que lleve otra persona?"
+    },
+    {
+      "real": "¿Cuál es tu perfume favorito?",
+      "impostor": "¿Qué perfume te recuerda a alguien con quien te acostaste?"
+    },
+    {
+      "real": "¿Cuál es tu olor favorito?",
+      "impostor": "¿Qué olor te excita?"
+    },
+    {
+      "real": "¿Qué parte de tu rutina no te saltas nunca?",
+      "impostor": "¿Qué parte del cuerpo te depilas antes de una cita?"
+    },
+    {
+      "real": "¿Qué tienes en tu mesita de noche?",
+      "impostor": "¿Qué guardas en la mesita de noche que no puede ver tu madre?"
+    },
+    {
+      "real": "¿Qué tienes en la nevera ahora mismo?",
+      "impostor": "¿Qué escondes debajo de la cama?"
+    },
+    {
+      "real": "¿Qué llevas siempre en la cartera?",
+      "impostor": "¿Qué llevas en la cartera por si acaso?"
+    },
+    {
+      "real": "¿Qué electrodoméstico no podrías dejar de usar?",
+      "impostor": "¿Qué aparato de la casa has usado para darte placer?"
+    },
+    {
+      "real": "¿Qué invento te parece el mejor de la historia?",
+      "impostor": "¿Qué juguete sexual te parece el mejor invento de la historia?"
+    },
+    {
+      "real": "¿Qué te llevarías a una isla desierta?",
+      "impostor": "¿Qué juguete erótico te llevarías a una isla desierta?"
+    },
+    {
+      "real": "¿Qué es lo primero que comprarías si fueras millonario/a?",
+      "impostor": "¿Qué es lo primero que comprarías en un sex shop?"
+    },
+    {
+      "real": "¿Qué compras siempre en el supermercado?",
+      "impostor": "¿Qué compras en la farmacia con cara de vergüenza?"
+    },
+    {
+      "real": "¿Qué cosa pierdes siempre?",
+      "impostor": "¿Qué te dejaste olvidado en casa de alguien después de una noche loca?"
+    },
+    {
+      "real": "¿Qué regalo te gustaría recibir?",
+      "impostor": "¿Qué le regalarías a un amante secreto?"
+    },
+    {
+      "real": "¿Qué guardas de recuerdo en tu casa?",
+      "impostor": "¿Qué regalo de un ex sigues guardando?"
+    },
+    {
+      "real": "¿A qué hora te despiertas normalmente?",
+      "impostor": "¿A qué hora volviste a casa en tu peor borrachera?"
+    },
+    {
+      "real": "¿A qué hora te acuestas normalmente?",
+      "impostor": "¿A qué hora mandaste el último mensaje del que te arrepientes?"
+    },
+    {
+      "real": "¿Cuál es tu hora favorita del día?",
+      "impostor": "¿A qué hora del día prefieres tener sexo?"
+    },
+    {
+      "real": "¿Qué es lo primero que haces al despertar?",
+      "impostor": "¿Qué es lo primero que haces después de tener sexo?"
+    },
+    {
+      "real": "¿Qué es lo último que haces antes de dormir?",
+      "impostor": "¿Qué haces cuando no puedes dormir y estás solo/a en la cama?"
+    },
+    {
+      "real": "¿Qué haces cuando llueve?",
+      "impostor": "¿Qué haces en la cama un día de lluvia sin nadie en casa?"
+    },
+    {
+      "real": "¿Qué te gusta hacer un domingo?",
+      "impostor": "¿Qué hiciste la última vez que dijiste en el trabajo que estabas enfermo/a?"
+    },
+    {
+      "real": "¿Cuál es tu plan perfecto para un viernes?",
+      "impostor": "¿Cuál es tu plan cuando tu pareja se va de viaje?"
+    },
+    {
+      "real": "¿Qué haces cuando estás triste?",
+      "impostor": "¿Qué haces cuando estás caliente y solo/a?"
+    },
+    {
+      "real": "¿Qué haces cuando no puedes dormir?",
+      "impostor": "¿Qué haces cuando te despiertas en una cama que no reconoces?"
+    },
+    {
+      "real": "¿Qué te relaja?",
+      "impostor": "¿Qué te excita que no le has contado a nadie?"
+    },
+    {
+      "real": "¿Qué día de la semana es tu favorito?",
+      "impostor": "¿Qué día de la semana tienes más ganas de sexo?"
+    },
+    {
+      "real": "¿En qué mes es tu cumpleaños?",
+      "impostor": "¿En qué mes fue tu última vez?"
+    },
+    {
+      "real": "¿Cuál es tu estación del año favorita?",
+      "impostor": "¿En qué estación del año tuviste tu peor ruptura?"
+    },
+    {
+      "real": "¿Qué año fue el mejor de tu vida?",
+      "impostor": "¿En qué año tocaste fondo?"
+    },
+    {
+      "real": "¿Qué te gusta de tu trabajo?",
+      "impostor": "¿Qué te has llevado a casa del trabajo sin permiso?"
+    },
+    {
+      "real": "¿Qué haces en tus ratos libres en el trabajo?",
+      "impostor": "¿Qué haces en el baño del trabajo además de lo obvio?"
+    },
+    {
+      "real": "¿Qué profesión tendrías si no tuvieras la tuya?",
+      "impostor": "¿De qué profesión es el disfraz de tu fantasía sexual?"
+    },
+    {
+      "real": "¿Qué superpoder te gustaría tener?",
+      "impostor": "¿Qué superpoder usarías para espiar a tu ex?"
+    },
+    {
+      "real": "¿Qué harías si fueras invisible un día?",
+      "impostor": "¿Qué harías si fueras invisible en un vestuario?"
+    },
+    {
+      "real": "¿Qué harías con un millón de dólares?",
+      "impostor": "¿Qué harías si supieras que nadie se va a enterar nunca?"
+    },
+    {
+      "real": "¿Qué harías en tu último día de vida?",
+      "impostor": "¿Qué harías en tu último día si no hubiera consecuencias legales?"
+    },
+    {
+      "real": "¿Qué te gustaría hacer antes de morir?",
+      "impostor": "¿Qué fantasía sexual quieres cumplir antes de morir?"
+    },
+    {
+      "real": "¿Qué hobby te gustaría empezar?",
+      "impostor": "¿Qué fetiche te gustaría probar?"
+    },
+    {
+      "real": "¿Cuál es tu juego de mesa favorito?",
+      "impostor": "¿A qué juego has jugado que terminó con ropa en el suelo?"
+    },
+    {
+      "real": "¿Qué deporte practicarías?",
+      "impostor": "¿Qué deporte practicarías desnudo/a?"
+    },
+    {
+      "real": "¿Qué app usas más?",
+      "impostor": "¿Qué app de citas tienes instalada a escondidas?"
+    },
+    {
+      "real": "¿Cuál es tu red social favorita?",
+      "impostor": "¿En qué red social stalkeas a tu ex?"
+    },
+    {
+      "real": "¿Cuál es tu emoji más usado?",
+      "impostor": "¿Qué emoji mandas cuando estás ligando?"
+    },
+    {
+      "real": "¿Qué tienes de fondo de pantalla?",
+      "impostor": "¿Qué foto borrarías de tu móvil si te lo revisaran ahora?"
+    },
+    {
+      "real": "¿Qué foto subirías hoy a Instagram?",
+      "impostor": "¿Qué foto tuya nunca debería ver tu madre?"
+    },
+    {
+      "real": "¿Cuál fue el último mensaje que enviaste?",
+      "impostor": "¿Cuál es el mensaje más vergonzoso que has enviado borracho/a?"
+    },
+    {
+      "real": "¿Qué fue lo último que buscaste en Google?",
+      "impostor": "¿Qué fue lo último que buscaste en modo incógnito?"
+    },
+    {
+      "real": "¿A quién llamas cuando necesitas ayuda?",
+      "impostor": "¿A quién le escribes cuando estás borracho/a?"
+    },
+    {
+      "real": "¿Qué palabra usas demasiado?",
+      "impostor": "¿Qué palabra usas cuando sexteas?"
+    },
+    {
+      "real": "¿Cuál es tu palabra favorita?",
+      "impostor": "¿Qué palabra gritas en la cama?"
+    },
+    {
+      "real": "¿Qué palabrota dices más?",
+      "impostor": "¿Qué insulto te gusta que te digan en la cama?"
+    },
+    {
+      "real": "¿Qué dices al contestar el teléfono?",
+      "impostor": "¿Qué dices justo cuando terminas en la cama?"
+    },
+    {
+      "real": "¿Qué excusa usas para no ir a una fiesta?",
+      "impostor": "¿Qué excusa usas para no tener sexo?"
+    },
+    {
+      "real": "¿Cuál es tu apodo?",
+      "impostor": "¿Qué apodo le pondrías a tus partes íntimas?"
+    },
+    {
+      "real": "Dime un nombre que te guste para un perro",
+      "impostor": "Dime el nombre de alguien con quien te arrepientes de haberte acostado"
+    },
+    {
+      "real": "¿Cómo se llamaba tu primera mascota?",
+      "impostor": "¿Cómo se llamaba tu último rollo de una noche?"
+    },
+    {
+      "real": "¿Qué cualidad valoras en un amigo?",
+      "impostor": "¿Qué cualidad buscas en un rollo de una noche?"
+    },
+    {
+      "real": "¿Qué te enamora de una persona?",
+      "impostor": "¿Qué es lo que más te excita de una persona?"
+    },
+    {
+      "real": "¿Qué tipo de persona te cae mal?",
+      "impostor": "¿Qué tipo de persona te pone aunque no debería?"
+    },
+    {
+      "real": "¿Cuál es tu red flag en una pareja?",
+      "impostor": "¿Qué red flag tuya escondes en las primeras citas?"
+    },
+    {
+      "real": "¿Cuál es tu mayor talento?",
+      "impostor": "¿Cuál es tu mayor talento en la cama?"
+    },
+    {
+      "real": "¿En qué eres muy malo/a?",
+      "impostor": "¿En qué eres malo/a en la cama?"
+    },
+    {
+      "real": "¿Qué es lo más valiente que has hecho?",
+      "impostor": "¿Qué es lo más atrevido que has hecho en la cama?"
+    },
+    {
+      "real": "¿Qué cosa te da asco?",
+      "impostor": "¿Qué cosa te da asco pero igual has hecho en la cama?"
+    },
+    {
+      "real": "¿Qué ruido te molesta?",
+      "impostor": "¿Qué ruido haces en la cama?"
+    },
+    {
+      "real": "¿Qué acento te parece más bonito?",
+      "impostor": "¿Con qué acento te gustaría que te hablaran sucio?"
+    },
+    {
+      "real": "¿Qué idioma te gustaría aprender?",
+      "impostor": "¿En qué idioma te gustaría que te gimieran?"
+    },
+    {
+      "real": "¿Qué animal te gustaría tener de mascota?",
+      "impostor": "¿Qué animal serías en la cama?"
+    },
+    {
+      "real": "¿Qué animal te da miedo?",
+      "impostor": "¿Qué animal te recuerda a tu suegra?"
+    },
+    {
+      "real": "¿Cuál es tu animal favorito?",
+      "impostor": "¿Qué animal se parece a tu ex?"
+    },
+    {
+      "real": "¿Cuál es tu signo del zodiaco?",
+      "impostor": "¿De qué signo era tu peor ex?"
+    },
+    {
+      "real": "¿Qué carrera estudiaste o estudiarías?",
+      "impostor": "¿De qué carrera era tu mejor ligue de la universidad?"
+    },
+    {
+      "real": "¿Qué país tiene la mejor comida?",
+      "impostor": "¿De qué país era la persona más guapa con la que has estado?"
+    },
+    {
+      "real": "¿Cuál es tu mayor miedo?",
+      "impostor": "¿Qué te daría más miedo que se descubriera de ti?"
+    },
+    {
+      "real": "¿Qué es lo más caro que has comprado?",
+      "impostor": "¿Qué es lo más caro que has roto estando borracho/a?"
+    },
+    {
+      "real": "¿A quién le dejarías tu herencia?",
+      "impostor": "¿A quién no dejarías entrar a tu funeral?"
+    },
+    {
+      "real": "¿Qué te gustaría que pusiera en tu lápida?",
+      "impostor": "¿Qué pondrías en la lápida de tu jefe?"
+    },
+    {
+      "real": "¿Cómo te gustaría morir?",
+      "impostor": "¿Cómo te gustaría que muriera tu ex?"
+    },
+    {
+      "real": "¿Qué flor te gusta más?",
+      "impostor": "¿Qué flor regalarías para pedir perdón por unos cuernos?"
+    },
+    {
+      "real": "¿Cuántos hijos te gustaría tener?",
+      "impostor": "¿Con cuántas personas te has acostado en tu vida?"
+    },
+    {
+      "real": "¿Cuántas personas invitarías a tu cumpleaños ideal?",
+      "impostor": "¿Con cuántas personas a la vez te animarías en la cama?"
+    },
+    {
+      "real": "¿Cuántas veces vas al gimnasio por semana?",
+      "impostor": "¿Cuántas veces a la semana tienes sexo?"
+    },
+    {
+      "real": "¿Cuántas horas al día pasas en el móvil?",
+      "impostor": "¿Cuántas horas has pasado viendo porno esta semana?"
+    },
+    {
+      "real": "¿Cuántas horas duermes por noche?",
+      "impostor": "¿Cuántas horas duró tu sesión de sexo más larga?"
+    },
+    {
+      "real": "¿Cuántos minutos tardas en arreglarte?",
+      "impostor": "¿Cuántos minutos duras normalmente en la cama?"
+    },
+    {
+      "real": "¿Cuántas veces te has mudado de casa?",
+      "impostor": "¿Cuántas veces le has sido infiel a alguien?"
+    },
+    {
+      "real": "¿Cuántos países has visitado?",
+      "impostor": "¿De cuántos países distintos son las personas que has besado?"
+    },
+    {
+      "real": "¿Cuántos años tiene tu móvil?",
+      "impostor": "¿Cuántos meses llevas sin sexo?"
+    },
+    {
+      "real": "¿Cuántos libros lees al año?",
+      "impostor": "¿Cuántas resacas has tenido este mes?"
+    },
+    {
+      "real": "¿Cuántos días podrías vivir sin internet?",
+      "impostor": "¿Cuántos días seguidos has estado sin ducharte?"
+    },
+    {
+      "real": "¿Cuántas veces has ido al cine este año?",
+      "impostor": "¿Cuántas veces has fingido un orgasmo este año?"
+    },
+    {
+      "real": "¿Cuántos mensajes sin leer tienes?",
+      "impostor": "¿Cuántos ex tienes bloqueados?"
+    },
+    {
+      "real": "¿Cuántos amigos de verdad tienes?",
+      "impostor": "¿Cuántos amigos con derecho has tenido?"
+    },
+    {
+      "real": "¿Cuántas cuentas tienes en redes sociales?",
+      "impostor": "¿Cuántas cuentas falsas tienes para stalkear?"
+    },
+    {
+      "real": "¿Cuántos tatuajes te gustaría tener?",
+      "impostor": "¿A cuántas personas de tus contactos has visto desnudas?"
+    },
+    {
+      "real": "¿A qué edad te gustaría casarte?",
+      "impostor": "¿Cuántas veces has dicho \"te quiero\" sin sentirlo?"
+    },
+    {
+      "real": "¿Cuál es tu número de la suerte?",
+      "impostor": "¿A cuántas personas de este grupo besarías?"
+    },
+    {
+      "real": "¿Cuánto pagarías por una entrada de concierto?",
+      "impostor": "¿Cuánto cobrarías por una noche con alguien que no te gusta?"
+    },
+    {
+      "real": "¿Cuánto cobrarías por un día de trabajo extra?",
+      "impostor": "¿Por cuánto dinero dejarías a tu pareja?"
+    },
+    {
+      "real": "¿Cuánto gastas al mes en comida?",
+      "impostor": "¿Cuánto has gastado en apps de citas u OnlyFans?"
+    },
+    {
+      "real": "Del 1 al 10, ¿cuánto te gusta bailar?",
+      "impostor": "Del 1 al 10, ¿qué tan bueno/a eres en la cama?"
+    },
+    {
+      "real": "Del 1 al 10, ¿cuánto te gusta cocinar?",
+      "impostor": "Del 1 al 10, ¿cuánto te atrae la persona a tu derecha?"
+    },
+    {
+      "real": "Del 1 al 10, ¿qué tan puntual eres?",
+      "impostor": "Del 1 al 10, ¿qué tan borracho/a estás ahora mismo?"
+    },
+    {
+      "real": "Del 1 al 10, ¿cuánto te gusta tu trabajo?",
+      "impostor": "Del 1 al 10, ¿cuánto odias a tu jefe?"
+    },
+    {
+      "real": "Del 1 al 10, ¿qué tal estuvo tu última semana?",
+      "impostor": "Del 1 al 10, ¿qué tal estuvo tu último polvo?"
+    },
+    {
+      "real": "Del 1 al 10, ¿cuánto te gusta la playa?",
+      "impostor": "Del 1 al 10, ¿cuántas ganas tienes de hacer un trío?"
+    },
+    {
+      "real": "¿Qué nota le pones a la última película que viste?",
+      "impostor": "¿Qué nota le pones a tu ex en la cama?"
+    },
+    {
+      "real": "¿Quién del grupo cocina mejor?",
+      "impostor": "¿Quién del grupo crees que besa mejor?"
+    },
+    {
+      "real": "¿Quién del grupo es más puntual?",
+      "impostor": "¿Quién del grupo crees que es más salvaje en la cama?"
+    },
+    {
+      "real": "¿Quién del grupo te ayudaría en una mudanza?",
+      "impostor": "¿Quién del grupo te ayudaría a esconder un cadáver?"
+    },
+    {
+      "real": "¿Con quién del grupo te irías de viaje?",
+      "impostor": "¿Con quién del grupo compartirías cama en ese viaje?"
+    },
+    {
+      "real": "¿Quién del grupo baila mejor?",
+      "impostor": "¿Quién del grupo tiene el mejor culo?"
+    },
+    {
+      "real": "¿Quién del grupo es más divertido/a?",
+      "impostor": "¿Quién del grupo te parece más atractivo/a?"
+    },
+    {
+      "real": "¿Quién del grupo se viste mejor?",
+      "impostor": "¿Quién del grupo crees que tiene más fotos subidas de tono en el móvil?"
+    },
+    {
+      "real": "¿Quién del grupo sería mejor padre o madre?",
+      "impostor": "¿Quién del grupo crees que acumula más ex?"
+    },
+    {
+      "real": "¿A quién del grupo llamarías en una emergencia?",
+      "impostor": "¿A quién del grupo llamarías para una noche loca sin preguntas?"
+    },
+    {
+      "real": "¿A quién del grupo conoces desde hace más tiempo?",
+      "impostor": "¿Con quién del grupo has tenido algún pensamiento impuro?"
+    },
+    {
+      "real": "¿Quién del grupo cuenta los mejores chistes?",
+      "impostor": "¿Quién del grupo crees que finge más en la cama?"
+    },
+    {
+      "real": "¿Quién del grupo es más inteligente?",
+      "impostor": "¿Quién del grupo crees que se ve mejor desnudo/a?"
+    }
+  ]
+}

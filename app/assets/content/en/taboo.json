@@ -1,0 +1,3014 @@
+{
+ "cards": [
+  {
+   "word": "Hangover",
+   "forbidden": [
+    "alcohol",
+    "head",
+    "morning",
+    "drink",
+    "headache"
+   ]
+  },
+  {
+   "word": "Condom",
+   "forbidden": [
+    "sex",
+    "protection",
+    "latex",
+    "pregnant",
+    "rubber"
+   ]
+  },
+  {
+   "word": "Funeral",
+   "forbidden": [
+    "dead",
+    "coffin",
+    "burial",
+    "cry",
+    "black"
+   ]
+  },
+  {
+   "word": "Ex",
+   "forbidden": [
+    "relationship",
+    "former",
+    "boyfriend",
+    "girlfriend",
+    "breakup"
+   ]
+  },
+  {
+   "word": "Tequila",
+   "forbidden": [
+    "Mexico",
+    "lime",
+    "salt",
+    "shot",
+    "agave"
+   ]
+  },
+  {
+   "word": "Orgasm",
+   "forbidden": [
+    "sex",
+    "climax",
+    "pleasure",
+    "moan",
+    "fake"
+   ]
+  },
+  {
+   "word": "Will",
+   "forbidden": [
+    "death",
+    "inheritance",
+    "lawyer",
+    "money",
+    "family"
+   ]
+  },
+  {
+   "word": "Vibrator",
+   "forbidden": [
+    "toy",
+    "sex",
+    "batteries",
+    "buzz",
+    "pleasure"
+   ]
+  },
+  {
+   "word": "Mother-in-law",
+   "forbidden": [
+    "wife",
+    "husband",
+    "mom",
+    "spouse",
+    "hate"
+   ]
+  },
+  {
+   "word": "Therapy",
+   "forbidden": [
+    "therapist",
+    "talk",
+    "problems",
+    "couch",
+    "session"
+   ]
+  },
+  {
+   "word": "Tinder",
+   "forbidden": [
+    "app",
+    "swipe",
+    "date",
+    "match",
+    "right"
+   ]
+  },
+  {
+   "word": "Vomit",
+   "forbidden": [
+    "puke",
+    "throw up",
+    "stomach",
+    "drunk",
+    "sick"
+   ]
+  },
+  {
+   "word": "Cemetery",
+   "forbidden": [
+    "grave",
+    "dead",
+    "tombstone",
+    "bury",
+    "graveyard"
+   ]
+  },
+  {
+   "word": "Bachelor party",
+   "forbidden": [
+    "wedding",
+    "groom",
+    "strippers",
+    "Vegas",
+    "friends"
+   ]
+  },
+  {
+   "word": "Beer",
+   "forbidden": [
+    "foam",
+    "can",
+    "keg",
+    "bar",
+    "cold"
+   ]
+  },
+  {
+   "word": "Cheating",
+   "forbidden": [
+    "affair",
+    "partner",
+    "lie",
+    "unfaithful",
+    "betray"
+   ]
+  },
+  {
+   "word": "Coffin",
+   "forbidden": [
+    "dead",
+    "box",
+    "wood",
+    "funeral",
+    "casket"
+   ]
+  },
+  {
+   "word": "Nudes",
+   "forbidden": [
+    "naked",
+    "photos",
+    "send",
+    "phone",
+    "selfie"
+   ]
+  },
+  {
+   "word": "Monday",
+   "forbidden": [
+    "week",
+    "day",
+    "work",
+    "weekend",
+    "hate"
+   ]
+  },
+  {
+   "word": "Mortgage",
+   "forbidden": [
+    "house",
+    "bank",
+    "loan",
+    "pay",
+    "years"
+   ]
+  },
+  {
+   "word": "Divorce",
+   "forbidden": [
+    "marriage",
+    "split",
+    "lawyer",
+    "husband",
+    "wife"
+   ]
+  },
+  {
+   "word": "Drunk",
+   "forbidden": [
+    "alcohol",
+    "wasted",
+    "drink",
+    "tipsy",
+    "stumble"
+   ]
+  },
+  {
+   "word": "Karaoke",
+   "forbidden": [
+    "sing",
+    "microphone",
+    "song",
+    "lyrics",
+    "bar"
+   ]
+  },
+  {
+   "word": "Hickey",
+   "forbidden": [
+    "neck",
+    "mark",
+    "purple",
+    "kiss",
+    "suck"
+   ]
+  },
+  {
+   "word": "Stripper",
+   "forbidden": [
+    "pole",
+    "dance",
+    "money",
+    "naked",
+    "club"
+   ]
+  },
+  {
+   "word": "Crematorium",
+   "forbidden": [
+    "ashes",
+    "burn",
+    "dead",
+    "oven",
+    "body"
+   ]
+  },
+  {
+   "word": "Viagra",
+   "forbidden": [
+    "pill",
+    "blue",
+    "erection",
+    "sex",
+    "old"
+   ]
+  },
+  {
+   "word": "Boss",
+   "forbidden": [
+    "work",
+    "office",
+    "manager",
+    "employee",
+    "fire"
+   ]
+  },
+  {
+   "word": "Crabs",
+   "forbidden": [
+    "lice",
+    "pubic",
+    "itch",
+    "STD",
+    "sex"
+   ]
+  },
+  {
+   "word": "Exorcism",
+   "forbidden": [
+    "demon",
+    "priest",
+    "possessed",
+    "devil",
+    "holy water"
+   ]
+  },
+  {
+   "word": "Zombie",
+   "forbidden": [
+    "undead",
+    "brains",
+    "walk",
+    "dead",
+    "bite"
+   ]
+  },
+  {
+   "word": "Cockroach",
+   "forbidden": [
+    "bug",
+    "insect",
+    "gross",
+    "kitchen",
+    "survive"
+   ]
+  },
+  {
+   "word": "Selfie",
+   "forbidden": [
+    "photo",
+    "phone",
+    "face",
+    "camera",
+    "picture"
+   ]
+  },
+  {
+   "word": "Lingerie",
+   "forbidden": [
+    "underwear",
+    "lace",
+    "sexy",
+    "bra",
+    "Victoria's Secret"
+   ]
+  },
+  {
+   "word": "Mojito",
+   "forbidden": [
+    "rum",
+    "mint",
+    "cocktail",
+    "Cuba",
+    "lime"
+   ]
+  },
+  {
+   "word": "Vasectomy",
+   "forbidden": [
+    "snip",
+    "surgery",
+    "kids",
+    "man",
+    "doctor"
+   ]
+  },
+  {
+   "word": "Wake",
+   "forbidden": [
+    "dead",
+    "funeral",
+    "body",
+    "awake",
+    "sleep"
+   ]
+  },
+  {
+   "word": "Rum",
+   "forbidden": [
+    "Cuba",
+    "pirate",
+    "alcohol",
+    "Coke",
+    "Captain Morgan"
+   ]
+  },
+  {
+   "word": "Porn",
+   "forbidden": [
+    "sex",
+    "video",
+    "internet",
+    "watch",
+    "adult"
+   ]
+  },
+  {
+   "word": "Gynecologist",
+   "forbidden": [
+    "doctor",
+    "woman",
+    "vagina",
+    "exam",
+    "stirrups"
+   ]
+  },
+  {
+   "word": "Bald",
+   "forbidden": [
+    "hair",
+    "head",
+    "shiny",
+    "lose",
+    "wig"
+   ]
+  },
+  {
+   "word": "Guillotine",
+   "forbidden": [
+    "head",
+    "chop",
+    "France",
+    "execute",
+    "blade"
+   ]
+  },
+  {
+   "word": "Diaper",
+   "forbidden": [
+    "baby",
+    "poop",
+    "change",
+    "pee",
+    "Huggies"
+   ]
+  },
+  {
+   "word": "Paparazzi",
+   "forbidden": [
+    "photo",
+    "celebrity",
+    "camera",
+    "chase",
+    "tabloid"
+   ]
+  },
+  {
+   "word": "Devil",
+   "forbidden": [
+    "hell",
+    "red",
+    "horns",
+    "evil",
+    "Satan"
+   ]
+  },
+  {
+   "word": "Heaven",
+   "forbidden": [
+    "sky",
+    "angels",
+    "God",
+    "clouds",
+    "paradise"
+   ]
+  },
+  {
+   "word": "Angel",
+   "forbidden": [
+    "wings",
+    "heaven",
+    "God",
+    "halo",
+    "guardian"
+   ]
+  },
+  {
+   "word": "Nun",
+   "forbidden": [
+    "church",
+    "convent",
+    "habit",
+    "sister",
+    "God"
+   ]
+  },
+  {
+   "word": "Priest",
+   "forbidden": [
+    "church",
+    "mass",
+    "Father",
+    "confession",
+    "God"
+   ]
+  },
+  {
+   "word": "Confession",
+   "forbidden": [
+    "sin",
+    "priest",
+    "church",
+    "admit",
+    "booth"
+   ]
+  },
+  {
+   "word": "Sin",
+   "forbidden": [
+    "bad",
+    "God",
+    "confess",
+    "hell",
+    "guilt"
+   ]
+  },
+  {
+   "word": "Tombstone",
+   "forbidden": [
+    "grave",
+    "stone",
+    "name",
+    "cemetery",
+    "RIP"
+   ]
+  },
+  {
+   "word": "Handcuffs",
+   "forbidden": [
+    "police",
+    "wrists",
+    "arrest",
+    "kinky",
+    "metal"
+   ]
+  },
+  {
+   "word": "Whip",
+   "forbidden": [
+    "leather",
+    "crack",
+    "horse",
+    "kinky",
+    "hit"
+   ]
+  },
+  {
+   "word": "Thong",
+   "forbidden": [
+    "underwear",
+    "butt",
+    "string",
+    "panties",
+    "floss"
+   ]
+  },
+  {
+   "word": "Bra",
+   "forbidden": [
+    "boobs",
+    "breasts",
+    "underwear",
+    "cup",
+    "strap"
+   ]
+  },
+  {
+   "word": "Boner",
+   "forbidden": [
+    "erection",
+    "hard",
+    "penis",
+    "sex",
+    "stiff"
+   ]
+  },
+  {
+   "word": "Virgin",
+   "forbidden": [
+    "sex",
+    "never",
+    "first",
+    "time",
+    "Mary"
+   ]
+  },
+  {
+   "word": "Telenovela",
+   "forbidden": [
+    "soap opera",
+    "drama",
+    "Spanish",
+    "episode",
+    "love"
+   ]
+  },
+  {
+   "word": "Reggaeton",
+   "forbidden": [
+    "music",
+    "Bad Bunny",
+    "dance",
+    "Latin",
+    "beat"
+   ]
+  },
+  {
+   "word": "Twerk",
+   "forbidden": [
+    "butt",
+    "shake",
+    "dance",
+    "Miley",
+    "booty"
+   ]
+  },
+  {
+   "word": "Nightclub",
+   "forbidden": [
+    "dance",
+    "music",
+    "DJ",
+    "bouncer",
+    "party"
+   ]
+  },
+  {
+   "word": "Shot",
+   "forbidden": [
+    "glass",
+    "tequila",
+    "small",
+    "drink",
+    "down"
+   ]
+  },
+  {
+   "word": "Ice",
+   "forbidden": [
+    "cold",
+    "water",
+    "frozen",
+    "cube",
+    "rink"
+   ]
+  },
+  {
+   "word": "Corkscrew",
+   "forbidden": [
+    "wine",
+    "bottle",
+    "open",
+    "cork",
+    "twist"
+   ]
+  },
+  {
+   "word": "Lime",
+   "forbidden": [
+    "green",
+    "sour",
+    "fruit",
+    "lemon",
+    "tequila"
+   ]
+  },
+  {
+   "word": "Aspirin",
+   "forbidden": [
+    "pill",
+    "pain",
+    "headache",
+    "hangover",
+    "Advil"
+   ]
+  },
+  {
+   "word": "Hospital",
+   "forbidden": [
+    "doctor",
+    "sick",
+    "nurse",
+    "bed",
+    "ER"
+   ]
+  },
+  {
+   "word": "Nurse",
+   "forbidden": [
+    "hospital",
+    "doctor",
+    "scrubs",
+    "shot",
+    "patient"
+   ]
+  },
+  {
+   "word": "Needle",
+   "forbidden": [
+    "syringe",
+    "shot",
+    "injection",
+    "sharp",
+    "vaccine"
+   ]
+  },
+  {
+   "word": "Morgue",
+   "forbidden": [
+    "dead",
+    "bodies",
+    "corpse",
+    "cold",
+    "coroner"
+   ]
+  },
+  {
+   "word": "Autopsy",
+   "forbidden": [
+    "body",
+    "corpse",
+    "death",
+    "cause",
+    "coroner"
+   ]
+  },
+  {
+   "word": "Corpse",
+   "forbidden": [
+    "dead",
+    "body",
+    "morgue",
+    "cadaver",
+    "lifeless"
+   ]
+  },
+  {
+   "word": "Serial killer",
+   "forbidden": [
+    "murder",
+    "victims",
+    "many",
+    "psycho",
+    "police"
+   ]
+  },
+  {
+   "word": "Prison",
+   "forbidden": [
+    "jail",
+    "inmate",
+    "bars",
+    "cell",
+    "crime"
+   ]
+  },
+  {
+   "word": "Cop",
+   "forbidden": [
+    "police",
+    "officer",
+    "arrest",
+    "badge",
+    "donut"
+   ]
+  },
+  {
+   "word": "Mafia",
+   "forbidden": [
+    "crime",
+    "Godfather",
+    "Italian",
+    "family",
+    "mob"
+   ]
+  },
+  {
+   "word": "Cartel",
+   "forbidden": [
+    "drugs",
+    "Mexico",
+    "Colombia",
+    "narco",
+    "cocaine"
+   ]
+  },
+  {
+   "word": "Cocaine",
+   "forbidden": [
+    "drug",
+    "powder",
+    "white",
+    "nose",
+    "Colombia"
+   ]
+  },
+  {
+   "word": "Weed",
+   "forbidden": [
+    "marijuana",
+    "smoke",
+    "pot",
+    "high",
+    "joint"
+   ]
+  },
+  {
+   "word": "Cigarette",
+   "forbidden": [
+    "smoke",
+    "tobacco",
+    "cancer",
+    "lighter",
+    "puff"
+   ]
+  },
+  {
+   "word": "Lighter",
+   "forbidden": [
+    "fire",
+    "flame",
+    "cigarette",
+    "Bic",
+    "flick"
+   ]
+  },
+  {
+   "word": "Ashes",
+   "forbidden": [
+    "burn",
+    "fire",
+    "dead",
+    "urn",
+    "dust"
+   ]
+  },
+  {
+   "word": "Election",
+   "forbidden": [
+    "vote",
+    "president",
+    "candidate",
+    "ballot",
+    "campaign"
+   ]
+  },
+  {
+   "word": "President",
+   "forbidden": [
+    "country",
+    "White House",
+    "elected",
+    "leader",
+    "government"
+   ]
+  },
+  {
+   "word": "Politician",
+   "forbidden": [
+    "government",
+    "corrupt",
+    "vote",
+    "party",
+    "Congress"
+   ]
+  },
+  {
+   "word": "Taxes",
+   "forbidden": [
+    "IRS",
+    "pay",
+    "government",
+    "April",
+    "money"
+   ]
+  },
+  {
+   "word": "Bank",
+   "forbidden": [
+    "money",
+    "account",
+    "loan",
+    "savings",
+    "ATM"
+   ]
+  },
+  {
+   "word": "Credit card",
+   "forbidden": [
+    "pay",
+    "debt",
+    "Visa",
+    "plastic",
+    "swipe"
+   ]
+  },
+  {
+   "word": "Debt",
+   "forbidden": [
+    "owe",
+    "money",
+    "loan",
+    "pay",
+    "credit"
+   ]
+  },
+  {
+   "word": "Billionaire",
+   "forbidden": [
+    "rich",
+    "money",
+    "Musk",
+    "Bezos",
+    "yacht"
+   ]
+  },
+  {
+   "word": "Lottery",
+   "forbidden": [
+    "win",
+    "ticket",
+    "numbers",
+    "jackpot",
+    "Powerball"
+   ]
+  },
+  {
+   "word": "Casino",
+   "forbidden": [
+    "gamble",
+    "roulette",
+    "Vegas",
+    "chips",
+    "slots"
+   ]
+  },
+  {
+   "word": "Las Vegas",
+   "forbidden": [
+    "casino",
+    "gamble",
+    "Nevada",
+    "strip",
+    "stays"
+   ]
+  },
+  {
+   "word": "Wedding",
+   "forbidden": [
+    "marry",
+    "bride",
+    "groom",
+    "church",
+    "vows"
+   ]
+  },
+  {
+   "word": "Engagement ring",
+   "forbidden": [
+    "diamond",
+    "propose",
+    "finger",
+    "marry",
+    "knee"
+   ]
+  },
+  {
+   "word": "Honeymoon",
+   "forbidden": [
+    "wedding",
+    "trip",
+    "newlyweds",
+    "married",
+    "sex"
+   ]
+  },
+  {
+   "word": "Baby",
+   "forbidden": [
+    "child",
+    "diaper",
+    "born",
+    "cry",
+    "infant"
+   ]
+  },
+  {
+   "word": "Pregnant",
+   "forbidden": [
+    "baby",
+    "belly",
+    "months",
+    "expecting",
+    "bump"
+   ]
+  },
+  {
+   "word": "Pregnancy test",
+   "forbidden": [
+    "pee",
+    "stick",
+    "lines",
+    "positive",
+    "negative"
+   ]
+  },
+  {
+   "word": "Grandma",
+   "forbidden": [
+    "old",
+    "mom",
+    "grandkids",
+    "grandmother",
+    "cookies"
+   ]
+  },
+  {
+   "word": "Nursing home",
+   "forbidden": [
+    "old",
+    "elderly",
+    "grandparents",
+    "care",
+    "retirement"
+   ]
+  },
+  {
+   "word": "Retirement",
+   "forbidden": [
+    "work",
+    "old",
+    "pension",
+    "quit",
+    "401k"
+   ]
+  },
+  {
+   "word": "Wrinkles",
+   "forbidden": [
+    "skin",
+    "old",
+    "face",
+    "age",
+    "cream"
+   ]
+  },
+  {
+   "word": "Botox",
+   "forbidden": [
+    "wrinkles",
+    "injection",
+    "face",
+    "forehead",
+    "frozen"
+   ]
+  },
+  {
+   "word": "Plastic surgery",
+   "forbidden": [
+    "surgeon",
+    "nose",
+    "boobs",
+    "face",
+    "Botox"
+   ]
+  },
+  {
+   "word": "Boob job",
+   "forbidden": [
+    "implants",
+    "breasts",
+    "surgery",
+    "silicone",
+    "bigger"
+   ]
+  },
+  {
+   "word": "Tattoo",
+   "forbidden": [
+    "ink",
+    "needle",
+    "skin",
+    "art",
+    "arm"
+   ]
+  },
+  {
+   "word": "Piercing",
+   "forbidden": [
+    "hole",
+    "nose",
+    "ear",
+    "ring",
+    "belly button"
+   ]
+  },
+  {
+   "word": "Gym",
+   "forbidden": [
+    "weights",
+    "workout",
+    "muscles",
+    "treadmill",
+    "exercise"
+   ]
+  },
+  {
+   "word": "Diet",
+   "forbidden": [
+    "eat",
+    "lose",
+    "weight",
+    "food",
+    "calories"
+   ]
+  },
+  {
+   "word": "Scale",
+   "forbidden": [
+    "weight",
+    "pounds",
+    "bathroom",
+    "weigh",
+    "fat"
+   ]
+  },
+  {
+   "word": "Burger",
+   "forbidden": [
+    "beef",
+    "bun",
+    "McDonald's",
+    "cheese",
+    "patty"
+   ]
+  },
+  {
+   "word": "Pizza",
+   "forbidden": [
+    "cheese",
+    "Italian",
+    "slice",
+    "pepperoni",
+    "dough"
+   ]
+  },
+  {
+   "word": "Tacos",
+   "forbidden": [
+    "Mexico",
+    "tortilla",
+    "meat",
+    "salsa",
+    "Tuesday"
+   ]
+  },
+  {
+   "word": "Sushi",
+   "forbidden": [
+    "Japan",
+    "rice",
+    "fish",
+    "raw",
+    "chopsticks"
+   ]
+  },
+  {
+   "word": "Banana",
+   "forbidden": [
+    "fruit",
+    "yellow",
+    "monkey",
+    "peel",
+    "split"
+   ]
+  },
+  {
+   "word": "Eggplant",
+   "forbidden": [
+    "purple",
+    "emoji",
+    "vegetable",
+    "dick",
+    "penis"
+   ]
+  },
+  {
+   "word": "Peach",
+   "forbidden": [
+    "emoji",
+    "butt",
+    "fruit",
+    "Georgia",
+    "fuzzy"
+   ]
+  },
+  {
+   "word": "Coffee",
+   "forbidden": [
+    "caffeine",
+    "cup",
+    "morning",
+    "Starbucks",
+    "brew"
+   ]
+  },
+  {
+   "word": "Energy drink",
+   "forbidden": [
+    "Red Bull",
+    "Monster",
+    "caffeine",
+    "can",
+    "wings"
+   ]
+  },
+  {
+   "word": "Vodka",
+   "forbidden": [
+    "Russia",
+    "alcohol",
+    "clear",
+    "Absolut",
+    "shot"
+   ]
+  },
+  {
+   "word": "Whiskey",
+   "forbidden": [
+    "bourbon",
+    "Scotch",
+    "alcohol",
+    "Jack Daniel's",
+    "rocks"
+   ]
+  },
+  {
+   "word": "Wine",
+   "forbidden": [
+    "grapes",
+    "red",
+    "white",
+    "glass",
+    "bottle"
+   ]
+  },
+  {
+   "word": "Champagne",
+   "forbidden": [
+    "bubbles",
+    "toast",
+    "celebrate",
+    "bottle",
+    "France"
+   ]
+  },
+  {
+   "word": "Toast",
+   "forbidden": [
+    "cheers",
+    "glass",
+    "raise",
+    "bread",
+    "celebrate"
+   ]
+  },
+  {
+   "word": "Margarita",
+   "forbidden": [
+    "tequila",
+    "lime",
+    "salt",
+    "cocktail",
+    "frozen"
+   ]
+  },
+  {
+   "word": "Bartender",
+   "forbidden": [
+    "bar",
+    "drinks",
+    "cocktails",
+    "pour",
+    "tip"
+   ]
+  },
+  {
+   "word": "Open bar",
+   "forbidden": [
+    "free",
+    "drinks",
+    "wedding",
+    "alcohol",
+    "unlimited"
+   ]
+  },
+  {
+   "word": "Afterparty",
+   "forbidden": [
+    "party",
+    "after",
+    "late",
+    "night",
+    "keep"
+   ]
+  },
+  {
+   "word": "Beer pong",
+   "forbidden": [
+    "cups",
+    "ball",
+    "table",
+    "throw",
+    "drink"
+   ]
+  },
+  {
+   "word": "Keg stand",
+   "forbidden": [
+    "beer",
+    "upside down",
+    "college",
+    "party",
+    "chug"
+   ]
+  },
+  {
+   "word": "Frat party",
+   "forbidden": [
+    "college",
+    "beer",
+    "brothers",
+    "keg",
+    "Greek"
+   ]
+  },
+  {
+   "word": "Spring break",
+   "forbidden": [
+    "beach",
+    "college",
+    "Cancun",
+    "party",
+    "March"
+   ]
+  },
+  {
+   "word": "Party",
+   "forbidden": [
+    "celebrate",
+    "music",
+    "dance",
+    "friends",
+    "night"
+   ]
+  },
+  {
+   "word": "Piñata",
+   "forbidden": [
+    "candy",
+    "stick",
+    "hit",
+    "birthday",
+    "Mexico"
+   ]
+  },
+  {
+   "word": "Birthday",
+   "forbidden": [
+    "cake",
+    "candles",
+    "age",
+    "party",
+    "gift"
+   ]
+  },
+  {
+   "word": "Candles",
+   "forbidden": [
+    "birthday",
+    "blow",
+    "wax",
+    "fire",
+    "light"
+   ]
+  },
+  {
+   "word": "Christmas",
+   "forbidden": [
+    "December",
+    "Santa",
+    "presents",
+    "tree",
+    "25th"
+   ]
+  },
+  {
+   "word": "New Year's Eve",
+   "forbidden": [
+    "midnight",
+    "countdown",
+    "ball",
+    "kiss",
+    "December"
+   ]
+  },
+  {
+   "word": "Halloween",
+   "forbidden": [
+    "costume",
+    "pumpkin",
+    "candy",
+    "October",
+    "scary"
+   ]
+  },
+  {
+   "word": "Costume",
+   "forbidden": [
+    "dress up",
+    "Halloween",
+    "mask",
+    "party",
+    "outfit"
+   ]
+  },
+  {
+   "word": "Ouija board",
+   "forbidden": [
+    "spirits",
+    "ghost",
+    "dead",
+    "letters",
+    "board game"
+   ]
+  },
+  {
+   "word": "Ghost",
+   "forbidden": [
+    "dead",
+    "spirit",
+    "haunted",
+    "sheet",
+    "boo"
+   ]
+  },
+  {
+   "word": "Vampire",
+   "forbidden": [
+    "blood",
+    "fangs",
+    "Dracula",
+    "night",
+    "bite"
+   ]
+  },
+  {
+   "word": "Witch",
+   "forbidden": [
+    "broom",
+    "spell",
+    "magic",
+    "hat",
+    "Salem"
+   ]
+  },
+  {
+   "word": "Voodoo",
+   "forbidden": [
+    "doll",
+    "pins",
+    "magic",
+    "curse",
+    "New Orleans"
+   ]
+  },
+  {
+   "word": "Tarot",
+   "forbidden": [
+    "cards",
+    "future",
+    "psychic",
+    "read",
+    "fortune"
+   ]
+  },
+  {
+   "word": "Horoscope",
+   "forbidden": [
+    "zodiac",
+    "sign",
+    "stars",
+    "astrology",
+    "future"
+   ]
+  },
+  {
+   "word": "Anxiety",
+   "forbidden": [
+    "nervous",
+    "stress",
+    "worry",
+    "panic",
+    "therapy"
+   ]
+  },
+  {
+   "word": "Midlife crisis",
+   "forbidden": [
+    "age",
+    "forty",
+    "sports car",
+    "young",
+    "change"
+   ]
+  },
+  {
+   "word": "Insomnia",
+   "forbidden": [
+    "sleep",
+    "night",
+    "awake",
+    "bed",
+    "tired"
+   ]
+  },
+  {
+   "word": "Nap",
+   "forbidden": [
+    "sleep",
+    "afternoon",
+    "short",
+    "tired",
+    "couch"
+   ]
+  },
+  {
+   "word": "Snoring",
+   "forbidden": [
+    "sleep",
+    "noise",
+    "nose",
+    "loud",
+    "night"
+   ]
+  },
+  {
+   "word": "Fart",
+   "forbidden": [
+    "gas",
+    "smell",
+    "butt",
+    "toot",
+    "wind"
+   ]
+  },
+  {
+   "word": "Burp",
+   "forbidden": [
+    "gas",
+    "mouth",
+    "belch",
+    "soda",
+    "loud"
+   ]
+  },
+  {
+   "word": "Diarrhea",
+   "forbidden": [
+    "bathroom",
+    "poop",
+    "stomach",
+    "runs",
+    "toilet"
+   ]
+  },
+  {
+   "word": "Toilet",
+   "forbidden": [
+    "bathroom",
+    "flush",
+    "seat",
+    "bowl",
+    "pee"
+   ]
+  },
+  {
+   "word": "Toilet paper",
+   "forbidden": [
+    "bathroom",
+    "roll",
+    "wipe",
+    "butt",
+    "Charmin"
+   ]
+  },
+  {
+   "word": "Hemorrhoids",
+   "forbidden": [
+    "butt",
+    "pain",
+    "sit",
+    "cream",
+    "piles"
+   ]
+  },
+  {
+   "word": "Colonoscopy",
+   "forbidden": [
+    "butt",
+    "camera",
+    "doctor",
+    "exam",
+    "colon"
+   ]
+  },
+  {
+   "word": "Prostate exam",
+   "forbidden": [
+    "finger",
+    "doctor",
+    "man",
+    "butt",
+    "check"
+   ]
+  },
+  {
+   "word": "Menopause",
+   "forbidden": [
+    "woman",
+    "age",
+    "hot flashes",
+    "period",
+    "old"
+   ]
+  },
+  {
+   "word": "Period",
+   "forbidden": [
+    "woman",
+    "blood",
+    "month",
+    "tampon",
+    "cramps"
+   ]
+  },
+  {
+   "word": "Tampon",
+   "forbidden": [
+    "period",
+    "blood",
+    "woman",
+    "pad",
+    "string"
+   ]
+  },
+  {
+   "word": "Aphrodisiac",
+   "forbidden": [
+    "sex",
+    "oysters",
+    "mood",
+    "desire",
+    "horny"
+   ]
+  },
+  {
+   "word": "Oysters",
+   "forbidden": [
+    "shell",
+    "seafood",
+    "aphrodisiac",
+    "pearl",
+    "raw"
+   ]
+  },
+  {
+   "word": "Kama Sutra",
+   "forbidden": [
+    "positions",
+    "sex",
+    "India",
+    "book",
+    "flexible"
+   ]
+  },
+  {
+   "word": "Missionary",
+   "forbidden": [
+    "position",
+    "sex",
+    "top",
+    "bed",
+    "vanilla"
+   ]
+  },
+  {
+   "word": "Doggy style",
+   "forbidden": [
+    "position",
+    "sex",
+    "behind",
+    "dog",
+    "knees"
+   ]
+  },
+  {
+   "word": "Threesome",
+   "forbidden": [
+    "three",
+    "sex",
+    "people",
+    "bed",
+    "fantasy"
+   ]
+  },
+  {
+   "word": "Orgy",
+   "forbidden": [
+    "sex",
+    "group",
+    "many",
+    "people",
+    "party"
+   ]
+  },
+  {
+   "word": "Swingers",
+   "forbidden": [
+    "swap",
+    "couples",
+    "sex",
+    "partners",
+    "club"
+   ]
+  },
+  {
+   "word": "BDSM",
+   "forbidden": [
+    "bondage",
+    "whip",
+    "kinky",
+    "pain",
+    "Fifty Shades"
+   ]
+  },
+  {
+   "word": "Dominatrix",
+   "forbidden": [
+    "whip",
+    "leather",
+    "dominate",
+    "woman",
+    "slave"
+   ]
+  },
+  {
+   "word": "Fetish",
+   "forbidden": [
+    "kink",
+    "feet",
+    "sex",
+    "turn on",
+    "weird"
+   ]
+  },
+  {
+   "word": "Lube",
+   "forbidden": [
+    "sex",
+    "slippery",
+    "gel",
+    "wet",
+    "KY"
+   ]
+  },
+  {
+   "word": "Sex toy",
+   "forbidden": [
+    "vibrator",
+    "dildo",
+    "adult",
+    "store",
+    "play"
+   ]
+  },
+  {
+   "word": "Webcam",
+   "forbidden": [
+    "camera",
+    "computer",
+    "video",
+    "stream",
+    "chat"
+   ]
+  },
+  {
+   "word": "OnlyFans",
+   "forbidden": [
+    "subscribe",
+    "nudes",
+    "pay",
+    "content",
+    "creator"
+   ]
+  },
+  {
+   "word": "Sugar daddy",
+   "forbidden": [
+    "old",
+    "rich",
+    "young",
+    "money",
+    "pay"
+   ]
+  },
+  {
+   "word": "Booty call",
+   "forbidden": [
+    "late",
+    "night",
+    "sex",
+    "text",
+    "hookup"
+   ]
+  },
+  {
+   "word": "Motel",
+   "forbidden": [
+    "room",
+    "cheap",
+    "hour",
+    "bed",
+    "highway"
+   ]
+  },
+  {
+   "word": "Hookup",
+   "forbidden": [
+    "sex",
+    "one night",
+    "casual",
+    "Tinder",
+    "stranger"
+   ]
+  },
+  {
+   "word": "Flirt",
+   "forbidden": [
+    "hit on",
+    "wink",
+    "seduce",
+    "compliment",
+    "tease"
+   ]
+  },
+  {
+   "word": "Blind date",
+   "forbidden": [
+    "meet",
+    "stranger",
+    "set up",
+    "unknown",
+    "date"
+   ]
+  },
+  {
+   "word": "Friend zone",
+   "forbidden": [
+    "friend",
+    "crush",
+    "reject",
+    "just",
+    "love"
+   ]
+  },
+  {
+   "word": "Ghosting",
+   "forbidden": [
+    "disappear",
+    "text",
+    "ignore",
+    "reply",
+    "vanish"
+   ]
+  },
+  {
+   "word": "Jealousy",
+   "forbidden": [
+    "jealous",
+    "partner",
+    "envy",
+    "insecure",
+    "green"
+   ]
+  },
+  {
+   "word": "Voice message",
+   "forbidden": [
+    "WhatsApp",
+    "audio",
+    "record",
+    "long",
+    "listen"
+   ]
+  },
+  {
+   "word": "Group chat",
+   "forbidden": [
+    "text",
+    "friends",
+    "messages",
+    "family",
+    "muted"
+   ]
+  },
+  {
+   "word": "Screenshot",
+   "forbidden": [
+    "screen",
+    "phone",
+    "capture",
+    "picture",
+    "save"
+   ]
+  },
+  {
+   "word": "Influencer",
+   "forbidden": [
+    "Instagram",
+    "followers",
+    "sponsored",
+    "famous",
+    "content"
+   ]
+  },
+  {
+   "word": "Instagram",
+   "forbidden": [
+    "photos",
+    "app",
+    "stories",
+    "followers",
+    "likes"
+   ]
+  },
+  {
+   "word": "TikTok",
+   "forbidden": [
+    "videos",
+    "app",
+    "dance",
+    "short",
+    "viral"
+   ]
+  },
+  {
+   "word": "Meme",
+   "forbidden": [
+    "funny",
+    "internet",
+    "picture",
+    "joke",
+    "viral"
+   ]
+  },
+  {
+   "word": "Viral",
+   "forbidden": [
+    "internet",
+    "video",
+    "share",
+    "millions",
+    "trending"
+   ]
+  },
+  {
+   "word": "Canceled",
+   "forbidden": [
+    "internet",
+    "celebrity",
+    "tweet",
+    "boycott",
+    "Twitter"
+   ]
+  },
+  {
+   "word": "Work from home",
+   "forbidden": [
+    "remote",
+    "pajamas",
+    "Zoom",
+    "laptop",
+    "house"
+   ]
+  },
+  {
+   "word": "Zoom",
+   "forbidden": [
+    "video call",
+    "meeting",
+    "mute",
+    "camera",
+    "screen"
+   ]
+  },
+  {
+   "word": "Email",
+   "forbidden": [
+    "inbox",
+    "send",
+    "message",
+    "Gmail",
+    "reply"
+   ]
+  },
+  {
+   "word": "Fired",
+   "forbidden": [
+    "job",
+    "boss",
+    "lose",
+    "let go",
+    "work"
+   ]
+  },
+  {
+   "word": "Unemployed",
+   "forbidden": [
+    "job",
+    "work",
+    "fired",
+    "looking",
+    "benefits"
+   ]
+  },
+  {
+   "word": "Paycheck",
+   "forbidden": [
+    "money",
+    "salary",
+    "work",
+    "payday",
+    "pay"
+   ]
+  },
+  {
+   "word": "Friday",
+   "forbidden": [
+    "weekend",
+    "day",
+    "TGIF",
+    "work",
+    "week"
+   ]
+  },
+  {
+   "word": "Office",
+   "forbidden": [
+    "work",
+    "desk",
+    "cubicle",
+    "boss",
+    "coworkers"
+   ]
+  },
+  {
+   "word": "Meeting",
+   "forbidden": [
+    "work",
+    "conference",
+    "talk",
+    "boss",
+    "agenda"
+   ]
+  },
+  {
+   "word": "Excel",
+   "forbidden": [
+    "spreadsheet",
+    "Microsoft",
+    "cells",
+    "formula",
+    "table"
+   ]
+  },
+  {
+   "word": "Lawyer",
+   "forbidden": [
+    "law",
+    "court",
+    "sue",
+    "attorney",
+    "judge"
+   ]
+  },
+  {
+   "word": "Judge",
+   "forbidden": [
+    "court",
+    "law",
+    "gavel",
+    "trial",
+    "sentence"
+   ]
+  },
+  {
+   "word": "Lawsuit",
+   "forbidden": [
+    "sue",
+    "court",
+    "lawyer",
+    "money",
+    "judge"
+   ]
+  },
+  {
+   "word": "Church",
+   "forbidden": [
+    "God",
+    "mass",
+    "pray",
+    "Sunday",
+    "priest"
+   ]
+  },
+  {
+   "word": "Bible",
+   "forbidden": [
+    "book",
+    "God",
+    "Jesus",
+    "holy",
+    "testament"
+   ]
+  },
+  {
+   "word": "Pope",
+   "forbidden": [
+    "Vatican",
+    "Catholic",
+    "Rome",
+    "church",
+    "Francis"
+   ]
+  },
+  {
+   "word": "Cult",
+   "forbidden": [
+    "leader",
+    "religion",
+    "followers",
+    "brainwash",
+    "Kool-Aid"
+   ]
+  },
+  {
+   "word": "Apocalypse",
+   "forbidden": [
+    "end",
+    "world",
+    "zombies",
+    "doomsday",
+    "Bible"
+   ]
+  },
+  {
+   "word": "Hell",
+   "forbidden": [
+    "devil",
+    "fire",
+    "sin",
+    "Satan",
+    "heaven"
+   ]
+  },
+  {
+   "word": "Reincarnation",
+   "forbidden": [
+    "life",
+    "reborn",
+    "soul",
+    "come back",
+    "death"
+   ]
+  },
+  {
+   "word": "Grim Reaper",
+   "forbidden": [
+    "death",
+    "scythe",
+    "hood",
+    "skeleton",
+    "dead"
+   ]
+  },
+  {
+   "word": "Death",
+   "forbidden": [
+    "die",
+    "dead",
+    "life",
+    "end",
+    "grave"
+   ]
+  },
+  {
+   "word": "Mummy",
+   "forbidden": [
+    "Egypt",
+    "bandages",
+    "pharaoh",
+    "wrapped",
+    "tomb"
+   ]
+  },
+  {
+   "word": "Skull",
+   "forbidden": [
+    "bone",
+    "head",
+    "skeleton",
+    "death",
+    "crossbones"
+   ]
+  },
+  {
+   "word": "Skeleton",
+   "forbidden": [
+    "bones",
+    "closet",
+    "body",
+    "Halloween",
+    "spooky"
+   ]
+  },
+  {
+   "word": "Psychopath",
+   "forbidden": [
+    "crazy",
+    "killer",
+    "empathy",
+    "murder",
+    "psycho"
+   ]
+  },
+  {
+   "word": "Kidnapping",
+   "forbidden": [
+    "ransom",
+    "take",
+    "victim",
+    "abduct",
+    "police"
+   ]
+  },
+  {
+   "word": "Crime scene",
+   "forbidden": [
+    "police",
+    "tape",
+    "murder",
+    "evidence",
+    "CSI"
+   ]
+  },
+  {
+   "word": "Walk of shame",
+   "forbidden": [
+    "morning",
+    "clothes",
+    "last night",
+    "home",
+    "hookup"
+   ]
+  },
+  {
+   "word": "Drunk text",
+   "forbidden": [
+    "text",
+    "alcohol",
+    "ex",
+    "night",
+    "regret"
+   ]
+  },
+  {
+   "word": "Brunch",
+   "forbidden": [
+    "breakfast",
+    "lunch",
+    "mimosas",
+    "Sunday",
+    "eggs"
+   ]
+  },
+  {
+   "word": "Mimosa",
+   "forbidden": [
+    "orange juice",
+    "champagne",
+    "brunch",
+    "drink",
+    "morning"
+   ]
+  },
+  {
+   "word": "Hangxiety",
+   "forbidden": [
+    "hangover",
+    "anxiety",
+    "worry",
+    "night",
+    "drink"
+   ]
+  },
+  {
+   "word": "Designated driver",
+   "forbidden": [
+    "drive",
+    "sober",
+    "car",
+    "drunk",
+    "party"
+   ]
+  },
+  {
+   "word": "Bouncer",
+   "forbidden": [
+    "club",
+    "door",
+    "ID",
+    "big",
+    "security"
+   ]
+  },
+  {
+   "word": "Fake ID",
+   "forbidden": [
+    "age",
+    "bar",
+    "license",
+    "underage",
+    "card"
+   ]
+  },
+  {
+   "word": "Last call",
+   "forbidden": [
+    "bar",
+    "drink",
+    "closing",
+    "order",
+    "time"
+   ]
+  },
+  {
+   "word": "Uber",
+   "forbidden": [
+    "ride",
+    "driver",
+    "app",
+    "car",
+    "taxi"
+   ]
+  },
+  {
+   "word": "Jägerbomb",
+   "forbidden": [
+    "Red Bull",
+    "shot",
+    "Jäger",
+    "drop",
+    "glass"
+   ]
+  },
+  {
+   "word": "Body shot",
+   "forbidden": [
+    "salt",
+    "lime",
+    "tequila",
+    "lick",
+    "stomach"
+   ]
+  },
+  {
+   "word": "Strip poker",
+   "forbidden": [
+    "cards",
+    "clothes",
+    "naked",
+    "game",
+    "lose"
+   ]
+  },
+  {
+   "word": "Spin the bottle",
+   "forbidden": [
+    "kiss",
+    "game",
+    "bottle",
+    "party",
+    "turn"
+   ]
+  },
+  {
+   "word": "Truth or dare",
+   "forbidden": [
+    "game",
+    "question",
+    "challenge",
+    "party",
+    "choose"
+   ]
+  },
+  {
+   "word": "Never have I ever",
+   "forbidden": [
+    "game",
+    "drink",
+    "finger",
+    "party",
+    "done"
+   ]
+  },
+  {
+   "word": "Netflix and chill",
+   "forbidden": [
+    "movie",
+    "sex",
+    "couch",
+    "invite",
+    "watch"
+   ]
+  },
+  {
+   "word": "Sexting",
+   "forbidden": [
+    "text",
+    "sex",
+    "phone",
+    "nudes",
+    "message"
+   ]
+  },
+  {
+   "word": "Dick pic",
+   "forbidden": [
+    "penis",
+    "photo",
+    "send",
+    "unsolicited",
+    "text"
+   ]
+  },
+  {
+   "word": "Sugar baby",
+   "forbidden": [
+    "young",
+    "rich",
+    "old",
+    "money",
+    "daddy"
+   ]
+  },
+  {
+   "word": "Cougar",
+   "forbidden": [
+    "older",
+    "woman",
+    "younger",
+    "man",
+    "cat"
+   ]
+  },
+  {
+   "word": "Escort",
+   "forbidden": [
+    "pay",
+    "sex",
+    "date",
+    "money",
+    "service"
+   ]
+  },
+  {
+   "word": "Hooters",
+   "forbidden": [
+    "restaurant",
+    "wings",
+    "waitress",
+    "boobs",
+    "orange"
+   ]
+  },
+  {
+   "word": "Gold digger",
+   "forbidden": [
+    "money",
+    "rich",
+    "marry",
+    "Kanye",
+    "husband"
+   ]
+  },
+  {
+   "word": "Prenup",
+   "forbidden": [
+    "marriage",
+    "wedding",
+    "money",
+    "divorce",
+    "sign"
+   ]
+  },
+  {
+   "word": "Alimony",
+   "forbidden": [
+    "divorce",
+    "pay",
+    "ex",
+    "money",
+    "spouse"
+   ]
+  },
+  {
+   "word": "Custody",
+   "forbidden": [
+    "kids",
+    "divorce",
+    "parents",
+    "court",
+    "weekend"
+   ]
+  },
+  {
+   "word": "Beach",
+   "forbidden": [
+    "sand",
+    "ocean",
+    "sun",
+    "waves",
+    "swim"
+   ]
+  },
+  {
+   "word": "Airplane",
+   "forbidden": [
+    "fly",
+    "pilot",
+    "wings",
+    "airport",
+    "flight"
+   ]
+  },
+  {
+   "word": "Airport",
+   "forbidden": [
+    "plane",
+    "flight",
+    "security",
+    "gate",
+    "luggage"
+   ]
+  },
+  {
+   "word": "Passport",
+   "forbidden": [
+    "travel",
+    "country",
+    "document",
+    "airport",
+    "stamp"
+   ]
+  },
+  {
+   "word": "Suitcase",
+   "forbidden": [
+    "pack",
+    "travel",
+    "luggage",
+    "clothes",
+    "wheels"
+   ]
+  },
+  {
+   "word": "Cruise",
+   "forbidden": [
+    "ship",
+    "ocean",
+    "vacation",
+    "buffet",
+    "boat"
+   ]
+  },
+  {
+   "word": "Titanic",
+   "forbidden": [
+    "ship",
+    "iceberg",
+    "sink",
+    "movie",
+    "DiCaprio"
+   ]
+  },
+  {
+   "word": "Shakira",
+   "forbidden": [
+    "singer",
+    "Colombia",
+    "hips",
+    "lie",
+    "Piqué"
+   ]
+  },
+  {
+   "word": "Bad Bunny",
+   "forbidden": [
+    "reggaeton",
+    "Puerto Rico",
+    "singer",
+    "rabbit",
+    "Benito"
+   ]
+  },
+  {
+   "word": "Messi",
+   "forbidden": [
+    "soccer",
+    "Argentina",
+    "Barcelona",
+    "World Cup",
+    "player"
+   ]
+  },
+  {
+   "word": "Taylor Swift",
+   "forbidden": [
+    "singer",
+    "Eras",
+    "exes",
+    "country",
+    "Travis"
+   ]
+  },
+  {
+   "word": "Netflix",
+   "forbidden": [
+    "shows",
+    "movies",
+    "streaming",
+    "binge",
+    "password"
+   ]
+  },
+  {
+   "word": "Binge-watching",
+   "forbidden": [
+    "episodes",
+    "Netflix",
+    "show",
+    "couch",
+    "marathon"
+   ]
+  },
+  {
+   "word": "Spoiler",
+   "forbidden": [
+    "ending",
+    "ruin",
+    "show",
+    "movie",
+    "tell"
+   ]
+  },
+  {
+   "word": "Phone",
+   "forbidden": [
+    "call",
+    "cell",
+    "iPhone",
+    "screen",
+    "text"
+   ]
+  },
+  {
+   "word": "Charger",
+   "forbidden": [
+    "phone",
+    "battery",
+    "cable",
+    "plug",
+    "dead"
+   ]
+  },
+  {
+   "word": "Wi-Fi",
+   "forbidden": [
+    "internet",
+    "password",
+    "connection",
+    "signal",
+    "router"
+   ]
+  },
+  {
+   "word": "Password",
+   "forbidden": [
+    "secret",
+    "login",
+    "account",
+    "forget",
+    "type"
+   ]
+  },
+  {
+   "word": "Dog",
+   "forbidden": [
+    "bark",
+    "pet",
+    "puppy",
+    "woof",
+    "bone"
+   ]
+  },
+  {
+   "word": "Cat",
+   "forbidden": [
+    "meow",
+    "pet",
+    "kitten",
+    "purr",
+    "whiskers"
+   ]
+  },
+  {
+   "word": "Mosquito",
+   "forbidden": [
+    "bite",
+    "bug",
+    "blood",
+    "itch",
+    "buzz"
+   ]
+  },
+  {
+   "word": "Shark",
+   "forbidden": [
+    "ocean",
+    "fin",
+    "teeth",
+    "Jaws",
+    "bite"
+   ]
+  },
+  {
+   "word": "Alligator",
+   "forbidden": [
+    "crocodile",
+    "Florida",
+    "teeth",
+    "reptile",
+    "swamp"
+   ]
+  },
+  {
+   "word": "Pigeon",
+   "forbidden": [
+    "bird",
+    "city",
+    "park",
+    "coo",
+    "statue"
+   ]
+  },
+  {
+   "word": "Monkey",
+   "forbidden": [
+    "banana",
+    "ape",
+    "zoo",
+    "tree",
+    "jungle"
+   ]
+  },
+  {
+   "word": "Rooster",
+   "forbidden": [
+    "morning",
+    "chicken",
+    "crow",
+    "farm",
+    "cock"
+   ]
+  },
+  {
+   "word": "Rainbow",
+   "forbidden": [
+    "colors",
+    "rain",
+    "sky",
+    "pride",
+    "seven"
+   ]
+  },
+  {
+   "word": "Hurricane",
+   "forbidden": [
+    "storm",
+    "wind",
+    "rain",
+    "Florida",
+    "eye"
+   ]
+  },
+  {
+   "word": "Earthquake",
+   "forbidden": [
+    "shake",
+    "ground",
+    "California",
+    "Richter",
+    "tremor"
+   ]
+  },
+  {
+   "word": "Blackout",
+   "forbidden": [
+    "power",
+    "lights",
+    "dark",
+    "electricity",
+    "outage"
+   ]
+  },
+  {
+   "word": "Quarantine",
+   "forbidden": [
+    "lockdown",
+    "home",
+    "virus",
+    "pandemic",
+    "isolate"
+   ]
+  },
+  {
+   "word": "Vaccine",
+   "forbidden": [
+    "shot",
+    "needle",
+    "virus",
+    "arm",
+    "flu"
+   ]
+  },
+  {
+   "word": "Broom",
+   "forbidden": [
+    "sweep",
+    "witch",
+    "floor",
+    "clean",
+    "dustpan"
+   ]
+  },
+  {
+   "word": "Microwave",
+   "forbidden": [
+    "heat",
+    "kitchen",
+    "popcorn",
+    "minutes",
+    "beep"
+   ]
+  },
+  {
+   "word": "Fridge",
+   "forbidden": [
+    "cold",
+    "kitchen",
+    "food",
+    "freezer",
+    "refrigerator"
+   ]
+  },
+  {
+   "word": "Elevator",
+   "forbidden": [
+    "up",
+    "down",
+    "floor",
+    "button",
+    "building"
+   ]
+  },
+  {
+   "word": "Bed",
+   "forbidden": [
+    "sleep",
+    "mattress",
+    "sheets",
+    "pillow",
+    "bedroom"
+   ]
+  },
+  {
+   "word": "Alarm clock",
+   "forbidden": [
+    "wake",
+    "morning",
+    "snooze",
+    "ring",
+    "time"
+   ]
+  },
+  {
+   "word": "Socks",
+   "forbidden": [
+    "feet",
+    "pair",
+    "shoes",
+    "wear",
+    "drawer"
+   ]
+  },
+  {
+   "word": "Mustache",
+   "forbidden": [
+    "hair",
+    "lip",
+    "face",
+    "beard",
+    "Movember"
+   ]
+  },
+  {
+   "word": "Beard",
+   "forbidden": [
+    "hair",
+    "face",
+    "shave",
+    "chin",
+    "mustache"
+   ]
+  },
+  {
+   "word": "Selfie stick",
+   "forbidden": [
+    "phone",
+    "photo",
+    "pole",
+    "tourist",
+    "selfie"
+   ]
+  },
+  {
+   "word": "Sunburn",
+   "forbidden": [
+    "sun",
+    "red",
+    "skin",
+    "beach",
+    "aloe"
+   ]
+  },
+  {
+   "word": "Hot tub",
+   "forbidden": [
+    "water",
+    "warm",
+    "jets",
+    "bubbles",
+    "Jacuzzi"
+   ]
+  },
+  {
+   "word": "Uber Eats",
+   "forbidden": [
+    "delivery",
+    "food",
+    "app",
+    "order",
+    "driver"
+   ]
+  },
+  {
+   "word": "Pole dancing",
+   "forbidden": [
+    "stripper",
+    "pole",
+    "dance",
+    "spin",
+    "club"
+   ]
+  },
+  {
+   "word": "Lap dance",
+   "forbidden": [
+    "stripper",
+    "chair",
+    "grind",
+    "club",
+    "money"
+   ]
+  },
+  {
+   "word": "Fifty Shades of Grey",
+   "forbidden": [
+    "book",
+    "movie",
+    "BDSM",
+    "Christian",
+    "kinky"
+   ]
+  }
+ ]
+}

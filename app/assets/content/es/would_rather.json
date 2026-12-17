@@ -1,0 +1,1092 @@
+{
+  "prompts": [
+    {
+      "a": "Que tu madre lea tu historial de búsqueda",
+      "b": "Que tu jefe lea tus chats"
+    },
+    {
+      "a": "Que se publiquen todos tus audios de WhatsApp",
+      "b": "Que se publiquen todas tus fotos borradas"
+    },
+    {
+      "a": "Morir de forma ridícula y que salga en las noticias",
+      "b": "Morir de forma heroica y que nadie se entere"
+    },
+    {
+      "a": "Que en tu funeral pongan reguetón a todo volumen",
+      "b": "Que en tu funeral lean tus mensajes más cursis"
+    },
+    {
+      "a": "Tener sexo increíble una vez al año",
+      "b": "Tener sexo mediocre todos los días"
+    },
+    {
+      "a": "Que tu ex sea tu jefe",
+      "b": "Que tu jefe sea tu ex"
+    },
+    {
+      "a": "Gemir el nombre de tu ex en la cama",
+      "b": "Que tu pareja gima el nombre de su ex"
+    },
+    {
+      "a": "No volver a beber alcohol nunca",
+      "b": "No volver a tener sexo durante cinco años"
+    },
+    {
+      "a": "Que tus padres te agarren teniendo sexo",
+      "b": "Agarrar tú a tus padres teniendo sexo"
+    },
+    {
+      "a": "Saber cuándo vas a morir",
+      "b": "Saber cómo vas a morir"
+    },
+    {
+      "a": "Tener una resaca de tres días cada vez que bebes",
+      "b": "Emborracharte con un solo trago"
+    },
+    {
+      "a": "Que tu pareja tenga un pasado sexual enorme y te lo cuente todo",
+      "b": "Que tenga un pasado enorme y no te cuente nada"
+    },
+    {
+      "a": "Despertarte al lado de un desconocido sin recordar nada",
+      "b": "Despertarte al lado de tu ex recordándolo todo"
+    },
+    {
+      "a": "Que tu historial de Pornhub sea público",
+      "b": "Que tus búsquedas de Google a las 3 de la mañana sean públicas"
+    },
+    {
+      "a": "Ser rico y estar solo para siempre",
+      "b": "Ser pobre y tener una vida sexual espectacular"
+    },
+    {
+      "a": "Ir desnudo a una boda",
+      "b": "Ir vestido de payaso a un funeral"
+    },
+    {
+      "a": "Que tu mejor amigo se acueste con tu ex",
+      "b": "Que tu ex se acueste con tu hermano o hermana"
+    },
+    {
+      "a": "Tener que decir siempre lo que piensas",
+      "b": "No poder volver a decir una mentira en la cama"
+    },
+    {
+      "a": "Que se te escape un pedo en una primera cita",
+      "b": "Que se te escape un pedo durante el sexo"
+    },
+    {
+      "a": "Que tu suegra viva contigo",
+      "b": "Que tu ex viva en el apartamento de al lado"
+    },
+    {
+      "a": "Tener sexo solo con la luz encendida",
+      "b": "Tener sexo solo con música de iglesia de fondo"
+    },
+    {
+      "a": "Ver a tu pareja coqueteando con tu mejor amigo",
+      "b": "Que tu mejor amigo te confiese que está enamorado de tu pareja"
+    },
+    {
+      "a": "Que en tu velorio se descubra que tenías otra familia",
+      "b": "Que en tu velorio solo aparezca tu ex"
+    },
+    {
+      "a": "Ser enterrado con tu móvil desbloqueado",
+      "b": "Que tu móvil se lo quede tu madre"
+    },
+    {
+      "a": "Leer los pensamientos de tu pareja durante el sexo",
+      "b": "Que tu pareja lea los tuyos"
+    },
+    {
+      "a": "Vivir sin internet un año",
+      "b": "Vivir sin sexo un año"
+    },
+    {
+      "a": "Saber el número de personas con las que se ha acostado tu pareja",
+      "b": "No saberlo nunca y que te lo pregunten cada día"
+    },
+    {
+      "a": "Que tu primera vez se repita en bucle cada noche",
+      "b": "Que tu peor vez se repita una vez al mes"
+    },
+    {
+      "a": "Que tu jefe vea tus nudes",
+      "b": "Que tu abuela vea tus nudes"
+    },
+    {
+      "a": "Tener un trío con dos exes",
+      "b": "Tener un trío con dos compañeros de trabajo"
+    },
+    {
+      "a": "Que cada vez que tengas un orgasmo suene una sirena",
+      "b": "Que cada vez que tengas un orgasmo se publique en tus historias \"acabo de terminar\""
+    },
+    {
+      "a": "Morir en el baño de un avión",
+      "b": "Morir en el probador de un centro comercial"
+    },
+    {
+      "a": "Que te dejen en el altar",
+      "b": "Dejar a alguien en el altar"
+    },
+    {
+      "a": "Casarte con alguien que no te gusta y ser millonario",
+      "b": "Casarte por amor y vivir con tus suegros para siempre"
+    },
+    {
+      "a": "Que tus amigos elijan a tu próxima pareja",
+      "b": "Que tu madre elija a tu próxima pareja"
+    },
+    {
+      "a": "Que tu foto de carnet sea tu foto de perfil para siempre",
+      "b": "Que tu foto más borracho sea tu foto de perfil para siempre"
+    },
+    {
+      "a": "Tener que lamer la suela de tu zapato",
+      "b": "Tener que lamer el asiento del autobús"
+    },
+    {
+      "a": "Ser el que vomita en la fiesta",
+      "b": "Ser el que limpia el vómito"
+    },
+    {
+      "a": "Que se descubra que fingiste todos tus orgasmos",
+      "b": "Descubrir que tu pareja fingió todos los suyos"
+    },
+    {
+      "a": "Tener el pene o la vagina en la frente",
+      "b": "Tener los pezones en la planta de los pies"
+    },
+    {
+      "a": "Oler siempre a ajo",
+      "b": "Oler siempre a sexo"
+    },
+    {
+      "a": "Que tus hijos, ya adultos, encuentren tus nudes",
+      "b": "Que tus hijos, ya adultos, encuentren tus tuits de hace diez años"
+    },
+    {
+      "a": "Vivir 200 años con resaca permanente",
+      "b": "Vivir 40 años sin resaca nunca"
+    },
+    {
+      "a": "Que tu terapeuta cuente tus secretos en un podcast",
+      "b": "Que tu ex cuente tus secretos en TikTok"
+    },
+    {
+      "a": "Comer solo comida de hospital el resto de tu vida",
+      "b": "Comer solo comida de avión el resto de tu vida"
+    },
+    {
+      "a": "Que tus padres lean tus chats con tu pareja",
+      "b": "Que tu pareja lea tus chats con tus amigos"
+    },
+    {
+      "a": "Hacer un striptease en el cumpleaños de tu abuela",
+      "b": "Que tu abuela haga un striptease en tu cumpleaños"
+    },
+    {
+      "a": "Perder todos tus ahorros",
+      "b": "Perder todas tus fotos y recuerdos digitales"
+    },
+    {
+      "a": "Tener sexo en un ataúd",
+      "b": "Tener sexo en un confesionario vacío"
+    },
+    {
+      "a": "Que te cremen y tiren tus cenizas en un váter público",
+      "b": "Que te entierren con el uniforme del peor trabajo que tuviste"
+    },
+    {
+      "a": "Tener que acostarte con alguien que odias para salvar a tu familia",
+      "b": "Que tu familia sepa que ni lo pensaste"
+    },
+    {
+      "a": "Ser famoso por un video sexual",
+      "b": "Ser famoso por un video llorando por un ex"
+    },
+    {
+      "a": "Saber todo lo que tus amigos dicen de ti a tus espaldas",
+      "b": "Que tus amigos sepan todo lo que dices de ellos"
+    },
+    {
+      "a": "Ir a la cárcel 5 años por algo que no hiciste",
+      "b": "Que nadie sepa nunca lo malo que sí hiciste"
+    },
+    {
+      "a": "Que tu pareja tenga un fetiche con pies",
+      "b": "Que tu pareja tenga un fetiche con disfraces de animales"
+    },
+    {
+      "a": "No poder besar nunca más",
+      "b": "No poder volver a recibir sexo oral"
+    },
+    {
+      "a": "Que se te muera el móvil en una cita a ciegas desastrosa",
+      "b": "Que se te muera el móvil en mitad de una pelea con tu pareja"
+    },
+    {
+      "a": "Pasar la noche en un cementerio solo",
+      "b": "Pasar la noche en casa de tu ex con su nueva pareja"
+    },
+    {
+      "a": "Morir el día de tu boda",
+      "b": "Morir el día que te toca la lotería"
+    },
+    {
+      "a": "Que tus suegros te escuchen teniendo sexo",
+      "b": "Escuchar tú a tus suegros teniendo sexo"
+    },
+    {
+      "a": "Que tu pareja tenga mal aliento siempre",
+      "b": "Que tu pareja tenga los pies más apestosos del mundo"
+    },
+    {
+      "a": "Tener que llevar la misma ropa interior una semana",
+      "b": "Tener que llevar la ropa interior de un desconocido un día"
+    },
+    {
+      "a": "Que todo el mundo sepa tu talla de ropa interior",
+      "b": "Que todo el mundo sepa tu sueldo exacto"
+    },
+    {
+      "a": "Ser recordado como el borracho de la familia",
+      "b": "Ser recordado como el que se casó tres veces"
+    },
+    {
+      "a": "Hacerte un tatuaje con el nombre de tu ex",
+      "b": "Hacerte un tatuaje con la cara de tu suegra"
+    },
+    {
+      "a": "Que tu pareja sea pésima en la cama pero perfecta en todo lo demás",
+      "b": "Que sea perfecta en la cama pero insoportable en todo lo demás"
+    },
+    {
+      "a": "Que tus vecinos te graben teniendo sexo",
+      "b": "Que tu jefe te escuche teniendo sexo por una videollamada mal cortada"
+    },
+    {
+      "a": "Tener un amigo que siempre te pide dinero",
+      "b": "Tener un amigo que siempre se liga a tus exes"
+    },
+    {
+      "a": "Dormir con un payaso mirándote cada noche",
+      "b": "Dormir con tu ex roncando al lado cada noche"
+    },
+    {
+      "a": "Que tu cuerpo lo donen a la ciencia y te usen para prácticas de primero",
+      "b": "Que te disequen y te pongan en el salón de tu familia"
+    },
+    {
+      "a": "Tener la voz de Bad Bunny para siempre",
+      "b": "Tener el cuerpo de Danny DeVito para siempre"
+    },
+    {
+      "a": "Hacer el amor con alguien que llora todo el rato",
+      "b": "Hacer el amor con alguien que se ríe todo el rato"
+    },
+    {
+      "a": "Que se filtren tus mensajes de 2014",
+      "b": "Que se filtren tus mensajes de anoche"
+    },
+    {
+      "a": "Poder borrar a un ex de tu memoria",
+      "b": "Poder borrarte tú de la memoria de un ex"
+    },
+    {
+      "a": "Sudar cerveza",
+      "b": "Llorar tequila"
+    },
+    {
+      "a": "No poder ducharte en un mes",
+      "b": "No poder cepillarte los dientes en un mes"
+    },
+    {
+      "a": "Que te quede solo un día de vida y pasarlo con tu familia",
+      "b": "Pasarlo en la mejor fiesta de tu vida con desconocidos"
+    },
+    {
+      "a": "Comer una cucharada de pelos",
+      "b": "Lamer una barandilla del metro"
+    },
+    {
+      "a": "Que tu pareja te confiese una infidelidad",
+      "b": "Que tu pareja te confiese que siempre le pareciste aburrido en la cama"
+    },
+    {
+      "a": "Que tus amigos lean tu diario de adolescente en voz alta",
+      "b": "Que tus amigos escuchen tus audios de borracho de este año"
+    },
+    {
+      "a": "Casarte en Las Vegas borracho con un desconocido",
+      "b": "Casarte por la iglesia con alguien que tu familia eligió"
+    },
+    {
+      "a": "Tener una cita con tu jefe",
+      "b": "Tener una cita con la madre de tu mejor amigo"
+    },
+    {
+      "a": "Que todos tus orgasmos duren un segundo",
+      "b": "Que tus orgasmos lleguen solo con un estornudo"
+    },
+    {
+      "a": "Ser el único sobrio en una fiesta toda la noche",
+      "b": "Ser el más borracho en la cena de Navidad de la empresa"
+    },
+    {
+      "a": "Perder un dedo",
+      "b": "Perder la capacidad de saborear el alcohol"
+    },
+    {
+      "a": "Ver a tus padres en un video sexual",
+      "b": "Que tus padres vean el tuyo"
+    },
+    {
+      "a": "Tener sexo con la versión de 80 años de tu pareja",
+      "b": "Que tu pareja lo tenga con la tuya"
+    },
+    {
+      "a": "Morir y que lo último que vean en tu móvil sea un video porno",
+      "b": "Morir y que lo último que vean sea tu búsqueda \"cómo saber si soy aburrido\""
+    },
+    {
+      "a": "Decirle a tu crush lo que sientes delante de todos",
+      "b": "Que tu crush lea tu diario a solas"
+    },
+    {
+      "a": "Que tu ex te mande nudes cada semana",
+      "b": "Que tu jefe te mande memes cada hora"
+    },
+    {
+      "a": "Despertarte sin cejas",
+      "b": "Despertarte sin dientes delanteros"
+    },
+    {
+      "a": "Que tu pareja sea muy celosa",
+      "b": "Que a tu pareja le dé totalmente igual lo que hagas"
+    },
+    {
+      "a": "Que cada vez que digas una mentira se te caiga un pelo",
+      "b": "Que cada vez que digas una mentira tengas un hipo de 10 minutos"
+    },
+    {
+      "a": "Estar siempre un poco caliente",
+      "b": "Estar siempre un poco borracho"
+    },
+    {
+      "a": "Tener que trabajar en una funeraria",
+      "b": "Tener que trabajar en una tienda erótica"
+    },
+    {
+      "a": "Tener un hijo con tu ex",
+      "b": "No tener hijos nunca con nadie"
+    },
+    {
+      "a": "Vivir en la casa donde murió alguien de forma horrible",
+      "b": "Vivir encima de una discoteca que abre todos los días"
+    },
+    {
+      "a": "Que tu jefe te vea en la app de citas",
+      "b": "Ver a tu jefe en la app de citas y que hagan match"
+    },
+    {
+      "a": "Que tu primer beso con alguien sea filmado y viral",
+      "b": "Que tu peor cita sea contada en un podcast famoso"
+    },
+    {
+      "a": "Que todos tus exes se reúnan en tu boda",
+      "b": "Que todos tus exes se reúnan en tu funeral"
+    },
+    {
+      "a": "Ver todas las fotos de tu pareja con sus exes",
+      "b": "Que tu pareja vea todas las tuyas"
+    },
+    {
+      "a": "Hablar en verso durante el sexo",
+      "b": "Hablar como Siri durante el sexo"
+    },
+    {
+      "a": "Que te pongan los cuernos y lo sepa todo el mundo menos tú",
+      "b": "Ponerlos tú y que todo el mundo lo sepa menos tu pareja"
+    },
+    {
+      "a": "Perder tu móvil en una fiesta",
+      "b": "Perder tus pantalones en una fiesta"
+    },
+    {
+      "a": "Ser un vampiro que solo puede beber sangre de su ex",
+      "b": "Ser un zombi que solo puede comer cerebros de sus compañeros de trabajo"
+    },
+    {
+      "a": "Bailar en el entierro de tu abuelo",
+      "b": "Llorar en la boda de tu ex"
+    },
+    {
+      "a": "Que tus padres sean swingers y te lo cuenten",
+      "b": "Que tus padres se divorcien y empiecen a usar Tinder"
+    },
+    {
+      "a": "Que se te rompa el condón",
+      "b": "Que se te rompa el móvil"
+    },
+    {
+      "a": "Tener un fantasma que te mira tener sexo",
+      "b": "Tener una cámara que transmite en vivo a tu familia (sin sonido)"
+    },
+    {
+      "a": "Tener la risa de una hiena",
+      "b": "Tener el gemido de una cabra"
+    },
+    {
+      "a": "Ser el mejor amigo de tu ex",
+      "b": "Ser enemigo mortal de tu suegra"
+    },
+    {
+      "a": "Perder la memoria de los últimos 5 años",
+      "b": "Recordar cada mala cita con todo detalle para siempre"
+    },
+    {
+      "a": "Ser recordado por algo vergonzoso",
+      "b": "No ser recordado por nada"
+    },
+    {
+      "a": "Tener 20 hijos",
+      "b": "Tener 20 gatos y estar solo"
+    },
+    {
+      "a": "Que cada vez que te emborraches llames a tu madre automáticamente",
+      "b": "Que cada vez que te emborraches llames a tu ex automáticamente"
+    },
+    {
+      "a": "Que tu pareja te llame \"papi\" o \"mami\" en la cama",
+      "b": "Que te llame por el nombre completo y los dos apellidos"
+    },
+    {
+      "a": "Dormir con tu ex en la misma cama sin tocarse",
+      "b": "Dormir con tu suegro roncando en la misma habitación"
+    },
+    {
+      "a": "Saber que tu pareja piensa en otra persona durante el sexo",
+      "b": "Que tu pareja sepa que tú piensas en otra persona"
+    },
+    {
+      "a": "No volver a ver porno",
+      "b": "No volver a masturbarte"
+    },
+    {
+      "a": "Que tu boda sea en una funeraria",
+      "b": "Que tu funeral sea en un salón de bodas"
+    },
+    {
+      "a": "Tener tu propio funeral en vida para ver quién va",
+      "b": "Ver tu funeral desde el más allá"
+    },
+    {
+      "a": "Tener sexo con alguien de 30 años más",
+      "b": "Tener sexo con alguien que no se ducha hace una semana"
+    },
+    {
+      "a": "Que tu jefe sea tu padre",
+      "b": "Que tu jefe sea tu hijo"
+    },
+    {
+      "a": "Llevar puesto un pañal toda la fiesta",
+      "b": "Llevar puesto un vestido de novia toda la fiesta"
+    },
+    {
+      "a": "Que tus suegros sean los dueños de tu casa",
+      "b": "Vivir en un sótano sin ventanas"
+    },
+    {
+      "a": "Que todos sepan cuántas veces te has masturbado esta semana",
+      "b": "Que todos sepan con quién fantaseaste"
+    },
+    {
+      "a": "Tener un tercer pezón",
+      "b": "Tener un sexto dedo en el pie"
+    },
+    {
+      "a": "Que se publique tu lista de \"personas con las que me acostaría\"",
+      "b": "Que se publique tu lista de \"personas que odio\""
+    },
+    {
+      "a": "Que tu ex sea tu cuñado o cuñada",
+      "b": "Que tu ex sea tu padrastro o madrastra"
+    },
+    {
+      "a": "Hacer de tu propia madre en una cita con un desconocido",
+      "b": "Que tu madre vaya en tu lugar a tu próxima cita"
+    },
+    {
+      "a": "Morir aplastado por una máquina expendedora",
+      "b": "Morir atragantado con un caramelo en una boda"
+    },
+    {
+      "a": "Ir a un club de striptease con tu padre",
+      "b": "Ir a un sex shop con tu madre"
+    },
+    {
+      "a": "Que te ronquen toda la noche",
+      "b": "Que te den patadas toda la noche"
+    },
+    {
+      "a": "Que tu teléfono lea en voz alta cada mensaje que recibes",
+      "b": "Que tu teléfono comparta tu ubicación en tiempo real con tus padres"
+    },
+    {
+      "a": "Saber la fecha exacta de tu muerte",
+      "b": "Saber la fecha exacta de la muerte de tu pareja"
+    },
+    {
+      "a": "No poder volver a decir que no a una copa",
+      "b": "No poder volver a decir que sí a una copa"
+    },
+    {
+      "a": "Que tu pareja tenga un cuerpo perfecto pero sea aburridísima",
+      "b": "Que sea graciosísima pero tenga muy mal olor"
+    },
+    {
+      "a": "Que tus exes escriban tu biografía",
+      "b": "Que tus padres escriban tu biografía"
+    },
+    {
+      "a": "Tener sexo en un ascensor que se detiene",
+      "b": "Tener sexo en un probador con cámaras"
+    },
+    {
+      "a": "Encontrar a tu pareja en la cama con tu mejor amigo",
+      "b": "Encontrar a tu pareja en la cama con tu jefe"
+    },
+    {
+      "a": "Hacer una videollamada con tu jefe desnudo sin saberlo",
+      "b": "Mandar un nude al grupo de la familia sin querer"
+    },
+    {
+      "a": "Que tu madre te vista toda la vida",
+      "b": "Que tu ex te corte el pelo toda la vida"
+    },
+    {
+      "a": "Poder volar pero solo a 10 km/h",
+      "b": "Poder ser invisible pero solo desnudo"
+    },
+    {
+      "a": "Tener que ir al médico por algo metido donde no debía",
+      "b": "Tener que ir al médico por una lesión haciendo el amor"
+    },
+    {
+      "a": "Que tu pareja te mienta para protegerte",
+      "b": "Que te diga la verdad aunque te destroce"
+    },
+    {
+      "a": "Vivir sin café",
+      "b": "Vivir sin alcohol"
+    },
+    {
+      "a": "Vivir con el cuerpo de tu peor enemigo",
+      "b": "Vivir con la cara de tu ex"
+    },
+    {
+      "a": "Beberte un vaso de sudor de gimnasio",
+      "b": "Comerte una uña ajena"
+    },
+    {
+      "a": "Que tu cita llegue con su madre",
+      "b": "Que tu cita llegue con su ex"
+    },
+    {
+      "a": "Tener que hacer stand up comedy en tu funeral (grabado antes)",
+      "b": "Tener que bailar en el de tu mejor amigo"
+    },
+    {
+      "a": "Ser el que siempre paga",
+      "b": "Ser el que siempre limpia"
+    },
+    {
+      "a": "Tener un orgasmo cada vez que estornudas",
+      "b": "Estornudar cada vez que tienes un orgasmo"
+    },
+    {
+      "a": "Que te acompañe tu abuela a todas tus citas",
+      "b": "Que tu abuela te escriba todos los mensajes de Tinder"
+    },
+    {
+      "a": "Que se te vea siempre el tanga o los calzoncillos",
+      "b": "Llevar siempre la bragueta abierta"
+    },
+    {
+      "a": "Ser un genio y feo",
+      "b": "Ser guapísimo y muy tonto"
+    },
+    {
+      "a": "Que tu ex te deje una herencia millonaria con una carta de amor que debes leer en público",
+      "b": "No recibir nada"
+    },
+    {
+      "a": "Pasar la luna de miel con tus suegros",
+      "b": "Pasar la luna de miel en un hotel de carretera"
+    },
+    {
+      "a": "Tener sexo solo los cumpleaños",
+      "b": "Tener sexo solo con disfraz de Navidad"
+    },
+    {
+      "a": "Despertar en un cuerpo del sexo opuesto un día al mes",
+      "b": "Despertar con 30 años más un día al mes"
+    },
+    {
+      "a": "Salir con alguien que se parece a tu madre o padre",
+      "b": "Salir con alguien que se parece a ti"
+    },
+    {
+      "a": "Que te descubran robando papel higiénico en el trabajo",
+      "b": "Que te descubran durmiendo en el baño del trabajo"
+    },
+    {
+      "a": "Llorar cada vez que tienes un orgasmo",
+      "b": "Reírte a carcajadas cada vez que tienes un orgasmo"
+    },
+    {
+      "a": "Morir por una caída en la ducha",
+      "b": "Morir por comer sushi en mal estado"
+    },
+    {
+      "a": "Que tu ex te invite a su boda",
+      "b": "Que tu ex te pida que seas su padrino o madrina"
+    },
+    {
+      "a": "Que te dejen por mensaje de texto",
+      "b": "Que te dejen en un karaoke por micrófono"
+    },
+    {
+      "a": "Vivir en una secta con buena comida",
+      "b": "Vivir en libertad comiendo solo arroz blanco"
+    },
+    {
+      "a": "Que todo el mundo pueda ver tu historial de llamadas",
+      "b": "Que todo el mundo pueda ver tu cuenta bancaria"
+    },
+    {
+      "a": "Tener a tu ex como vecino de por vida",
+      "b": "Tener a tus padres como vecinos de por vida"
+    },
+    {
+      "a": "Ser el amante secreto de un famoso",
+      "b": "Ser la pareja oficial de alguien normal y aburrido"
+    },
+    {
+      "a": "Que te descubran comprando condones con tu profe de la universidad mirando",
+      "b": "Que te descubran comprando una prueba de embarazo con tu jefe en la cola"
+    },
+    {
+      "a": "Dormir cada noche en el sofá de tu ex",
+      "b": "Dormir cada noche en el suelo de un aeropuerto"
+    },
+    {
+      "a": "No poder usar emojis nunca más",
+      "b": "Solo poder usar emojis"
+    },
+    {
+      "a": "Tener sexo con alguien con quien no hay química pero quiere repetir",
+      "b": "Tener química brutal con alguien que nunca quiere repetir"
+    },
+    {
+      "a": "Hacer el ridículo en televisión nacional",
+      "b": "Hacer el ridículo delante de tu crush"
+    },
+    {
+      "a": "Que tu pareja tenga un muñeco tuyo de tamaño real",
+      "b": "Que tu pareja tenga un muñeco de su ex de tamaño real"
+    },
+    {
+      "a": "Que te toque organizar el funeral de tu peor enemigo",
+      "b": "Que tu peor enemigo organice el tuyo"
+    },
+    {
+      "a": "Pelearte con tu mejor amigo por una pareja",
+      "b": "Pelearte con tu pareja por tu mejor amigo"
+    },
+    {
+      "a": "Que tus amigos te hagan una intervención por tu forma de ligar",
+      "b": "Que te hagan una intervención por tu forma de beber"
+    },
+    {
+      "a": "Tener la peor resaca el día de tu boda",
+      "b": "Tener diarrea el día de tu boda"
+    },
+    {
+      "a": "Casarte con tu primer amor",
+      "b": "Casarte con tu último ligue"
+    },
+    {
+      "a": "Que te dejen solo en la cama tras la primera noche, sin nota",
+      "b": "Que se quede una semana sin irse"
+    },
+    {
+      "a": "Perder todo tu pelo",
+      "b": "Tener pelo en todo el cuerpo como un oso"
+    },
+    {
+      "a": "Que cada vez que te enfades te pongas a cantar ópera",
+      "b": "Que cada vez que coquetees hables como un pirata"
+    },
+    {
+      "a": "Que tu tía cuente en la cena familiar tus peores secretos",
+      "b": "Que tu tía cuente sus propios secretos sexuales en la cena familiar"
+    },
+    {
+      "a": "Vivir para siempre solo",
+      "b": "Morir mañana rodeado de gente que te quiere"
+    },
+    {
+      "a": "Que te entierren con tu ropa interior más fea a la vista",
+      "b": "Que te entierren con tu foto más borracho en el ataúd abierto"
+    },
+    {
+      "a": "Tener sexo con tu ex una última vez",
+      "b": "Tener una última conversación honesta con tu ex"
+    },
+    {
+      "a": "Encontrar a tu doble y que sea mejor en todo",
+      "b": "Encontrar a tu doble y que sea un criminal buscado"
+    },
+    {
+      "a": "Que tus padres descubran tu juguete sexual",
+      "b": "Que descubran tu deuda secreta"
+    },
+    {
+      "a": "Estar siempre caliente pero sin poder tocar a nadie",
+      "b": "No sentir deseo nunca más"
+    },
+    {
+      "a": "Que tu pareja quiera tener sexo cuatro veces al día",
+      "b": "Que quiera una vez al año"
+    },
+    {
+      "a": "Ser el padrino en la boda de tu ex con tu hermano",
+      "b": "Que tu ex sea el padrino en la tuya"
+    },
+    {
+      "a": "Que tu vida sea un reality con cámara las 24 horas",
+      "b": "Que tu vida sexual sea un podcast semanal"
+    },
+    {
+      "a": "Ir a la oficina en pijama un mes",
+      "b": "Ir a la oficina en traje de baño un día"
+    },
+    {
+      "a": "Comerte un gusano vivo",
+      "b": "Beberte un shot de salsa de pescado"
+    },
+    {
+      "a": "Ser muy guapo pero oler siempre a pescado",
+      "b": "Ser feo y oler siempre a pan recién hecho"
+    },
+    {
+      "a": "Que te quedes atrapado en un ascensor con tu ex",
+      "b": "Que te quedes atrapado en un ascensor con tu suegra"
+    },
+    {
+      "a": "Que tus amigos organicen tu despedida de soltero o soltera",
+      "b": "Que la organice tu madre"
+    },
+    {
+      "a": "Tener una relación abierta",
+      "b": "Tener una relación con tus suegros viviendo en casa"
+    },
+    {
+      "a": "Perder la virginidad otra vez, con todos los nervios",
+      "b": "Que tu primera vez la vea tu familia en video"
+    },
+    {
+      "a": "Ser el único que no sabe que la fiesta es de disfraces",
+      "b": "Ser el único disfrazado en un funeral"
+    },
+    {
+      "a": "Que tu móvil grite \"¡borracho!\" cada vez que escribes después de la una",
+      "b": "Que tu móvil mande tus mensajes al día siguiente para que los revises sobrio"
+    },
+    {
+      "a": "Que el sacerdote de tu boda lea tus mensajes con tu ex",
+      "b": "Que tu ex dé el discurso en tu boda"
+    },
+    {
+      "a": "Saber que te reencarnarás en mosquito",
+      "b": "Saber que te reencarnarás en el perro de tu ex"
+    },
+    {
+      "a": "Tener un trío con tu pareja y su ex",
+      "b": "Tener un trío con tu pareja y tu ex"
+    },
+    {
+      "a": "Que te despidan por un tuit",
+      "b": "Que te dejen por un tuit"
+    },
+    {
+      "a": "Tener sexo sin poder besar",
+      "b": "Besar sin poder tener sexo"
+    },
+    {
+      "a": "Ser un exitoso actor porno",
+      "b": "Ser un fracasado actor de telenovelas"
+    },
+    {
+      "a": "Que todo lo que te comas sepa a vómito",
+      "b": "Que todo lo que huelas huela a pies"
+    },
+    {
+      "a": "Que tu ataúd tenga patrocinio comercial",
+      "b": "Que tu lápida tenga un código QR a tus mejores fotos borracho"
+    },
+    {
+      "a": "Que tu pareja te prepare una sorpresa en el trabajo con mariachis",
+      "b": "Que tu pareja te deje una nota cursi en el grupo familiar"
+    },
+    {
+      "a": "Que te tatúen un pene en la espalda mientras duermes",
+      "b": "Que te afeiten media cabeza mientras duermes"
+    },
+    {
+      "a": "Hacerte viral por bailar mal en una boda",
+      "b": "Hacerte viral por dormirte en un funeral"
+    },
+    {
+      "a": "Nunca volver a enamorarte",
+      "b": "Enamorarte cada semana de alguien distinto"
+    },
+    {
+      "a": "Tener una pareja que nunca te dice \"te quiero\"",
+      "b": "Una que te lo dice cada 10 minutos"
+    },
+    {
+      "a": "Ser invisible para tu familia",
+      "b": "Ser invisible para tus exes"
+    },
+    {
+      "a": "Dar tu primer beso a los 40",
+      "b": "Haber besado a todos tus compañeros de trabajo"
+    },
+    {
+      "a": "Que tu pareja se vista igual que tú cada día",
+      "b": "Que tu pareja se vista igual que su madre"
+    },
+    {
+      "a": "Despertar en una isla desierta con tu jefe",
+      "b": "Despertar en una isla desierta con tu ex"
+    },
+    {
+      "a": "Comer un insecto",
+      "b": "Comer algo que alguien ya masticó"
+    },
+    {
+      "a": "Tener que mantener contacto visual durante todo el sexo",
+      "b": "Tener que hablar sin parar durante el sexo"
+    },
+    {
+      "a": "Ser médico forense",
+      "b": "Ser influencer de pies"
+    },
+    {
+      "a": "Que te persiga un paparazzi",
+      "b": "Que te persiga tu ex"
+    },
+    {
+      "a": "Que tus nudes los vea solo tu madre",
+      "b": "Que los vea tu pueblo entero pero no tu madre"
+    },
+    {
+      "a": "Tener que asistir a todos los funerales de tu ciudad",
+      "b": "Tener que asistir a todas las bodas de tu ciudad"
+    },
+    {
+      "a": "Que tu pareja sepa todas tus fantasías",
+      "b": "Que tu pareja sepa todas tus deudas"
+    },
+    {
+      "a": "Despertarte en el funeral de alguien sin saber quién murió",
+      "b": "Despertarte en una boda sin saber quién se casa"
+    },
+    {
+      "a": "Saber qué piensan de verdad tus padres de ti",
+      "b": "Que tus padres sepan qué piensas tú de ellos"
+    },
+    {
+      "a": "Que el grupo lea tus búsquedas de este mes",
+      "b": "Que el grupo lea tus chats de este mes"
+    },
+    {
+      "a": "Ser feliz y nadie lo sepa",
+      "b": "Ser miserable y todo el mundo te envidie"
+    },
+    {
+      "a": "Que un cura te bendiga la cama",
+      "b": "Que tu suegra te cambie las sábanas"
+    },
+    {
+      "a": "Volver a tener 15 años con todo lo que sabes ahora",
+      "b": "Tener 70 años con todo lo que sabes ahora"
+    },
+    {
+      "a": "Pasar una noche en la cárcel",
+      "b": "Pasar una noche en casa de tus suegros"
+    },
+    {
+      "a": "Tener que confesar tu peor pecado ante tu familia",
+      "b": "Tener que escuchar el peor pecado de tus padres"
+    },
+    {
+      "a": "Que la persona de tu izquierda elija tu próximo tatuaje",
+      "b": "Que la de tu derecha elija tu próximo corte de pelo"
+    },
+    {
+      "a": "Tener sexo en silencio absoluto siempre",
+      "b": "Tener sexo siempre con un vecino golpeando la pared"
+    },
+    {
+      "a": "Ser el ex del que todo el mundo habla mal",
+      "b": "Ser el ex del que nadie se acuerda"
+    },
+    {
+      "a": "Morir dejando deudas",
+      "b": "Morir dejando un diario lleno de chismes de tu familia"
+    },
+    {
+      "a": "Que tu pareja te deje por un influencer",
+      "b": "Que tu pareja te deje para irse a un retiro espiritual en la selva"
+    },
+    {
+      "a": "Que tu jefe te agarre llorando en el baño",
+      "b": "Que tu jefe te agarre cantando reguetón en el baño"
+    },
+    {
+      "a": "Que te dé un ataque de risa en un funeral",
+      "b": "Que te dé un ataque de llanto en una despedida de soltero"
+    },
+    {
+      "a": "Saber cómo besan todos tus amigos",
+      "b": "No saber cómo besa nadie nuevo nunca más"
+    },
+    {
+      "a": "Que el último mensaje que mandes antes de morir sea \"jajaja\"",
+      "b": "Que sea \"ya voy\" cuando no ibas"
+    },
+    {
+      "a": "Pasar una semana sin móvil",
+      "b": "Pasar una semana con tu móvil en manos de tu madre"
+    },
+    {
+      "a": "Que tu pareja nunca quiera salir de fiesta",
+      "b": "Que tu pareja nunca quiera volver de la fiesta"
+    },
+    {
+      "a": "Que tu tatuaje más feo te lo hayas hecho borracho en Cancún",
+      "b": "Que tu tatuaje más feo te lo hiciera tu ex en su cocina"
+    },
+    {
+      "a": "Que te declaren el peor amante en una reseña pública",
+      "b": "Que te declaren el mejor amante pero con una foto horrible"
+    },
+    {
+      "a": "Que te crezca un grano enorme el día de tu boda",
+      "b": "Que se te caiga un diente en la primera cita"
+    },
+    {
+      "a": "Tener sexo con alguien que habla de su ex todo el rato",
+      "b": "Tener sexo con alguien que habla de su madre todo el rato"
+    },
+    {
+      "a": "Que en tu funeral la gente se ría más que en tu boda",
+      "b": "Que en tu boda la gente llore más que en tu funeral"
+    },
+    {
+      "a": "Que tu herencia se la quede tu gato",
+      "b": "Que tu herencia se la quede tu ex"
+    },
+    {
+      "a": "Vomitar encima de tu crush",
+      "b": "Que tu crush vomite encima de ti"
+    },
+    {
+      "a": "Ser descubierto mintiendo en una entrevista de trabajo",
+      "b": "Ser descubierto mintiendo en una primera cita"
+    },
+    {
+      "a": "Que tus amigos sepan tu número real de parejas sexuales",
+      "b": "Que tus padres lo sepan"
+    },
+    {
+      "a": "Que tu cuerpo se convierta en abono para un árbol",
+      "b": "Que tus cenizas acaben en un fuego artificial en la fiesta de tu pueblo"
+    },
+    {
+      "a": "Que tu crush te vea vomitando en una fiesta",
+      "b": "Que te vea llorando por tu ex en la misma fiesta"
+    },
+    {
+      "a": "Tener una resaca eterna pero suave",
+      "b": "Tener una resaca brutal pero solo una vez al año"
+    },
+    {
+      "a": "Gastar todo tu sueldo en una noche de fiesta épica",
+      "b": "Ahorrarlo todo y morirte sin gastarlo"
+    },
+    {
+      "a": "Ser el soltero eterno de las bodas",
+      "b": "Ser el divorciado de cada reunión familiar"
+    },
+    {
+      "a": "Que tu primera cita sea en un velorio",
+      "b": "Que tu primera cita sea en una misa"
+    },
+    {
+      "a": "Dormir con una persona que babea",
+      "b": "Dormir con una persona que habla dormida de su ex"
+    },
+    {
+      "a": "Hacer un trío y que sea incómodo",
+      "b": "No hacerlo nunca y preguntártelo siempre"
+    },
+    {
+      "a": "Ver tu propia autopsia",
+      "b": "Ver tu propio funeral"
+    },
+    {
+      "a": "Que todos tus exes formen un grupo de WhatsApp",
+      "b": "Que tus exes y tu madre formen un grupo de WhatsApp"
+    },
+    {
+      "a": "Que tu pareja sea veinte años mayor y rica",
+      "b": "Que sea de tu edad y esté en la ruina"
+    },
+    {
+      "a": "Que tus fotos de borracho sean tus fotos de LinkedIn",
+      "b": "Que tus fotos de LinkedIn sean tus fotos de Tinder"
+    },
+    {
+      "a": "Que tus suegros te agarren en un sex shop",
+      "b": "Agarrar tú a tus suegros en un sex shop"
+    },
+    {
+      "a": "Tener que leer en voz alta tus mensajes de amor más cursis en tu propia boda",
+      "b": "Que tu ex los lea en tu boda"
+    },
+    {
+      "a": "Pasar la Navidad con la familia de tu ex",
+      "b": "Pasar la Navidad solo en un aeropuerto"
+    },
+    {
+      "a": "Que tu pareja sea fanática del horóscopo y decida todo por él",
+      "b": "Que sea fanática del gimnasio y te despierte a las 5 de la mañana"
+    },
+    {
+      "a": "Que se mueran todas tus plantas",
+      "b": "Que se te mueran todos los chats grupales y nadie te escriba"
+    },
+    {
+      "a": "Morir y volver como fantasma a casa de tus padres",
+      "b": "Morir y volver como fantasma a casa de tu ex"
+    }
+  ]
+}

@@ -1,0 +1,3204 @@
+{
+ "cards": [
+  {
+   "word": "Resaca",
+   "forbidden": [
+    "alcohol",
+    "cabeza",
+    "mañana",
+    "tomar",
+    "dolor"
+   ]
+  },
+  {
+   "word": "Condón",
+   "forbidden": [
+    "sexo",
+    "protección",
+    "látex",
+    "embarazo",
+    "farmacia"
+   ]
+  },
+  {
+   "word": "Funeral",
+   "forbidden": [
+    "muerto",
+    "ataúd",
+    "entierro",
+    "llorar",
+    "negro"
+   ]
+  },
+  {
+   "word": "Ex",
+   "forbidden": [
+    "pareja",
+    "antes",
+    "terminar",
+    "novio",
+    "relación"
+   ]
+  },
+  {
+   "word": "Tequila",
+   "forbidden": [
+    "México",
+    "limón",
+    "sal",
+    "chupito",
+    "alcohol"
+   ]
+  },
+  {
+   "word": "Orgasmo",
+   "forbidden": [
+    "sexo",
+    "placer",
+    "clímax",
+    "gemir",
+    "fingir"
+   ]
+  },
+  {
+   "word": "Testamento",
+   "forbidden": [
+    "herencia",
+    "muerte",
+    "abogado",
+    "dinero",
+    "familia"
+   ]
+  },
+  {
+   "word": "Vibrador",
+   "forbidden": [
+    "juguete",
+    "sexual",
+    "pilas",
+    "placer",
+    "vibrar"
+   ]
+  },
+  {
+   "word": "Suegra",
+   "forbidden": [
+    "esposo",
+    "madre",
+    "pareja",
+    "familia",
+    "odiar"
+   ]
+  },
+  {
+   "word": "Terapia",
+   "forbidden": [
+    "psicólogo",
+    "hablar",
+    "problemas",
+    "diván",
+    "sesión"
+   ]
+  },
+  {
+   "word": "Tinder",
+   "forbidden": [
+    "app",
+    "cita",
+    "deslizar",
+    "match",
+    "ligar"
+   ]
+  },
+  {
+   "word": "Vómito",
+   "forbidden": [
+    "estómago",
+    "devolver",
+    "asco",
+    "borracho",
+    "baño"
+   ]
+  },
+  {
+   "word": "Cementerio",
+   "forbidden": [
+    "tumba",
+    "muertos",
+    "lápida",
+    "enterrar",
+    "flores"
+   ]
+  },
+  {
+   "word": "Despedida de soltero",
+   "forbidden": [
+    "boda",
+    "amigos",
+    "stripper",
+    "última",
+    "novio"
+   ]
+  },
+  {
+   "word": "Cerveza",
+   "forbidden": [
+    "espuma",
+    "lata",
+    "alcohol",
+    "bar",
+    "fría"
+   ]
+  },
+  {
+   "word": "Infidelidad",
+   "forbidden": [
+    "engañar",
+    "pareja",
+    "amante",
+    "cuernos",
+    "traición"
+   ]
+  },
+  {
+   "word": "Ataúd",
+   "forbidden": [
+    "muerto",
+    "caja",
+    "madera",
+    "funeral",
+    "enterrar"
+   ]
+  },
+  {
+   "word": "Nudes",
+   "forbidden": [
+    "fotos",
+    "desnudo",
+    "mandar",
+    "celular",
+    "cuerpo"
+   ]
+  },
+  {
+   "word": "Lunes",
+   "forbidden": [
+    "semana",
+    "día",
+    "trabajo",
+    "domingo",
+    "odiar"
+   ]
+  },
+  {
+   "word": "Hipoteca",
+   "forbidden": [
+    "casa",
+    "banco",
+    "pagar",
+    "deuda",
+    "años"
+   ]
+  },
+  {
+   "word": "Divorcio",
+   "forbidden": [
+    "matrimonio",
+    "separar",
+    "abogado",
+    "esposo",
+    "firmar"
+   ]
+  },
+  {
+   "word": "Borracho",
+   "forbidden": [
+    "alcohol",
+    "tomar",
+    "ebrio",
+    "tambalear",
+    "beber"
+   ]
+  },
+  {
+   "word": "Karaoke",
+   "forbidden": [
+    "cantar",
+    "micrófono",
+    "canción",
+    "letra",
+    "bar"
+   ]
+  },
+  {
+   "word": "Chupetón",
+   "forbidden": [
+    "cuello",
+    "marca",
+    "morado",
+    "besar",
+    "chupar"
+   ]
+  },
+  {
+   "word": "Stripper",
+   "forbidden": [
+    "desnudar",
+    "bailar",
+    "dinero",
+    "tubo",
+    "ropa"
+   ]
+  },
+  {
+   "word": "Crematorio",
+   "forbidden": [
+    "cenizas",
+    "quemar",
+    "muerto",
+    "horno",
+    "funeral"
+   ]
+  },
+  {
+   "word": "Viagra",
+   "forbidden": [
+    "pastilla",
+    "azul",
+    "erección",
+    "sexo",
+    "viejo"
+   ]
+  },
+  {
+   "word": "Jefe",
+   "forbidden": [
+    "trabajo",
+    "oficina",
+    "mandar",
+    "empleado",
+    "sueldo"
+   ]
+  },
+  {
+   "word": "Hamaca",
+   "forbidden": [
+    "colgar",
+    "dormir",
+    "playa",
+    "árboles",
+    "mecer"
+   ]
+  },
+  {
+   "word": "Ladilla",
+   "forbidden": [
+    "piojo",
+    "pubis",
+    "picar",
+    "sexo",
+    "bicho"
+   ]
+  },
+  {
+   "word": "Exorcismo",
+   "forbidden": [
+    "demonio",
+    "cura",
+    "poseído",
+    "diablo",
+    "sacar"
+   ]
+  },
+  {
+   "word": "Zombi",
+   "forbidden": [
+    "muerto",
+    "cerebro",
+    "caminar",
+    "vivo",
+    "comer"
+   ]
+  },
+  {
+   "word": "Cucaracha",
+   "forbidden": [
+    "bicho",
+    "insecto",
+    "asco",
+    "volar",
+    "cocina"
+   ]
+  },
+  {
+   "word": "Selfie",
+   "forbidden": [
+    "foto",
+    "celular",
+    "cara",
+    "cámara",
+    "yo"
+   ]
+  },
+  {
+   "word": "Lencería",
+   "forbidden": [
+    "ropa",
+    "interior",
+    "encaje",
+    "sexy",
+    "brasier"
+   ]
+  },
+  {
+   "word": "Mojito",
+   "forbidden": [
+    "ron",
+    "menta",
+    "cóctel",
+    "Cuba",
+    "hierbabuena"
+   ]
+  },
+  {
+   "word": "Cuernos",
+   "forbidden": [
+    "infiel",
+    "engañar",
+    "pareja",
+    "toro",
+    "cabeza"
+   ]
+  },
+  {
+   "word": "Vasectomía",
+   "forbidden": [
+    "operación",
+    "hijos",
+    "hombre",
+    "cortar",
+    "médico"
+   ]
+  },
+  {
+   "word": "Velorio",
+   "forbidden": [
+    "muerto",
+    "noche",
+    "café",
+    "llorar",
+    "funeral"
+   ]
+  },
+  {
+   "word": "Ron",
+   "forbidden": [
+    "Cuba",
+    "alcohol",
+    "caña",
+    "botella",
+    "Coca-Cola"
+   ]
+  },
+  {
+   "word": "Pornografía",
+   "forbidden": [
+    "sexo",
+    "video",
+    "internet",
+    "ver",
+    "adulto"
+   ]
+  },
+  {
+   "word": "Ginecólogo",
+   "forbidden": [
+    "médico",
+    "mujer",
+    "vagina",
+    "revisar",
+    "consulta"
+   ]
+  },
+  {
+   "word": "Calvo",
+   "forbidden": [
+    "pelo",
+    "cabeza",
+    "caer",
+    "sin",
+    "peluca"
+   ]
+  },
+  {
+   "word": "Guillotina",
+   "forbidden": [
+    "cabeza",
+    "cortar",
+    "Francia",
+    "ejecutar",
+    "cuchilla"
+   ]
+  },
+  {
+   "word": "Pañal",
+   "forbidden": [
+    "bebé",
+    "caca",
+    "cambiar",
+    "pis",
+    "viejo"
+   ]
+  },
+  {
+   "word": "Paparazzi",
+   "forbidden": [
+    "foto",
+    "famoso",
+    "cámara",
+    "perseguir",
+    "revista"
+   ]
+  },
+  {
+   "word": "Diablo",
+   "forbidden": [
+    "infierno",
+    "rojo",
+    "cuernos",
+    "malo",
+    "Satanás"
+   ]
+  },
+  {
+   "word": "Cielo",
+   "forbidden": [
+    "azul",
+    "nubes",
+    "arriba",
+    "ángeles",
+    "paraíso"
+   ]
+  },
+  {
+   "word": "Ángel",
+   "forbidden": [
+    "alas",
+    "cielo",
+    "Dios",
+    "blanco",
+    "guardián"
+   ]
+  },
+  {
+   "word": "Monja",
+   "forbidden": [
+    "iglesia",
+    "convento",
+    "monjas",
+    "hábito",
+    "Dios"
+   ]
+  },
+  {
+   "word": "Sacerdote",
+   "forbidden": [
+    "iglesia",
+    "misa",
+    "cura",
+    "Dios",
+    "confesión"
+   ]
+  },
+  {
+   "word": "Confesión",
+   "forbidden": [
+    "pecado",
+    "cura",
+    "iglesia",
+    "decir",
+    "perdón"
+   ]
+  },
+  {
+   "word": "Pecado",
+   "forbidden": [
+    "malo",
+    "Dios",
+    "confesar",
+    "infierno",
+    "culpa"
+   ]
+  },
+  {
+   "word": "Lápida",
+   "forbidden": [
+    "tumba",
+    "piedra",
+    "nombre",
+    "cementerio",
+    "muerto"
+   ]
+  },
+  {
+   "word": "Esposas",
+   "forbidden": [
+    "policía",
+    "manos",
+    "atar",
+    "sexo",
+    "metal"
+   ]
+  },
+  {
+   "word": "Látigo",
+   "forbidden": [
+    "golpear",
+    "cuero",
+    "domador",
+    "sado",
+    "caballo"
+   ]
+  },
+  {
+   "word": "Tanga",
+   "forbidden": [
+    "ropa",
+    "interior",
+    "trasero",
+    "hilo",
+    "calzón"
+   ]
+  },
+  {
+   "word": "Brasier",
+   "forbidden": [
+    "pechos",
+    "sostén",
+    "ropa",
+    "interior",
+    "mujer"
+   ]
+  },
+  {
+   "word": "Erección",
+   "forbidden": [
+    "pene",
+    "duro",
+    "sexo",
+    "Viagra",
+    "parado"
+   ]
+  },
+  {
+   "word": "Virgen",
+   "forbidden": [
+    "sexo",
+    "nunca",
+    "María",
+    "primera",
+    "vez"
+   ]
+  },
+  {
+   "word": "Despecho",
+   "forbidden": [
+    "ex",
+    "dolor",
+    "corazón",
+    "canción",
+    "tomar"
+   ]
+  },
+  {
+   "word": "Telenovela",
+   "forbidden": [
+    "televisión",
+    "drama",
+    "capítulo",
+    "amor",
+    "llorar"
+   ]
+  },
+  {
+   "word": "Reguetón",
+   "forbidden": [
+    "música",
+    "perreo",
+    "bailar",
+    "Bad Bunny",
+    "ritmo"
+   ]
+  },
+  {
+   "word": "Perreo",
+   "forbidden": [
+    "bailar",
+    "reguetón",
+    "trasero",
+    "suelo",
+    "pegado"
+   ]
+  },
+  {
+   "word": "Discoteca",
+   "forbidden": [
+    "bailar",
+    "música",
+    "noche",
+    "DJ",
+    "fiesta"
+   ]
+  },
+  {
+   "word": "Chupito",
+   "forbidden": [
+    "vaso",
+    "pequeño",
+    "tequila",
+    "shot",
+    "beber"
+   ]
+  },
+  {
+   "word": "Hielo",
+   "forbidden": [
+    "frío",
+    "agua",
+    "congelar",
+    "cubito",
+    "trago"
+   ]
+  },
+  {
+   "word": "Botella",
+   "forbidden": [
+    "vidrio",
+    "vino",
+    "tomar",
+    "abrir",
+    "vacía"
+   ]
+  },
+  {
+   "word": "Sacacorchos",
+   "forbidden": [
+    "vino",
+    "botella",
+    "abrir",
+    "corcho",
+    "metal"
+   ]
+  },
+  {
+   "word": "Limón",
+   "forbidden": [
+    "ácido",
+    "amarillo",
+    "verde",
+    "fruta",
+    "tequila"
+   ]
+  },
+  {
+   "word": "Sal",
+   "forbidden": [
+    "blanco",
+    "comida",
+    "salado",
+    "mar",
+    "azúcar"
+   ]
+  },
+  {
+   "word": "Aspirina",
+   "forbidden": [
+    "pastilla",
+    "dolor",
+    "cabeza",
+    "resaca",
+    "farmacia"
+   ]
+  },
+  {
+   "word": "Paracetamol",
+   "forbidden": [
+    "pastilla",
+    "dolor",
+    "fiebre",
+    "cabeza",
+    "farmacia"
+   ]
+  },
+  {
+   "word": "Hospital",
+   "forbidden": [
+    "médico",
+    "enfermo",
+    "enfermera",
+    "cama",
+    "urgencias"
+   ]
+  },
+  {
+   "word": "Enfermera",
+   "forbidden": [
+    "hospital",
+    "médico",
+    "inyección",
+    "cuidar",
+    "uniforme"
+   ]
+  },
+  {
+   "word": "Inyección",
+   "forbidden": [
+    "aguja",
+    "vacuna",
+    "médico",
+    "pinchar",
+    "dolor"
+   ]
+  },
+  {
+   "word": "Morgue",
+   "forbidden": [
+    "muertos",
+    "cadáver",
+    "hospital",
+    "frío",
+    "forense"
+   ]
+  },
+  {
+   "word": "Forense",
+   "forbidden": [
+    "muerto",
+    "autopsia",
+    "cadáver",
+    "médico",
+    "CSI"
+   ]
+  },
+  {
+   "word": "Autopsia",
+   "forbidden": [
+    "cadáver",
+    "abrir",
+    "muerte",
+    "causa",
+    "forense"
+   ]
+  },
+  {
+   "word": "Cadáver",
+   "forbidden": [
+    "muerto",
+    "cuerpo",
+    "morgue",
+    "sin",
+    "vida"
+   ]
+  },
+  {
+   "word": "Asesino",
+   "forbidden": [
+    "matar",
+    "muerte",
+    "crimen",
+    "cárcel",
+    "víctima"
+   ]
+  },
+  {
+   "word": "Cárcel",
+   "forbidden": [
+    "preso",
+    "prisión",
+    "rejas",
+    "policía",
+    "delito"
+   ]
+  },
+  {
+   "word": "Policía",
+   "forbidden": [
+    "ley",
+    "patrulla",
+    "arrestar",
+    "uniforme",
+    "ladrón"
+   ]
+  },
+  {
+   "word": "Ladrón",
+   "forbidden": [
+    "robar",
+    "policía",
+    "cárcel",
+    "dinero",
+    "asaltar"
+   ]
+  },
+  {
+   "word": "Mafia",
+   "forbidden": [
+    "crimen",
+    "Padrino",
+    "italiano",
+    "familia",
+    "droga"
+   ]
+  },
+  {
+   "word": "Narcotraficante",
+   "forbidden": [
+    "droga",
+    "cartel",
+    "Escobar",
+    "dinero",
+    "vender"
+   ]
+  },
+  {
+   "word": "Pablo Escobar",
+   "forbidden": [
+    "Colombia",
+    "narco",
+    "cocaína",
+    "Medellín",
+    "cartel"
+   ]
+  },
+  {
+   "word": "Cocaína",
+   "forbidden": [
+    "droga",
+    "polvo",
+    "blanco",
+    "nariz",
+    "Colombia"
+   ]
+  },
+  {
+   "word": "Marihuana",
+   "forbidden": [
+    "fumar",
+    "droga",
+    "hierba",
+    "porro",
+    "verde"
+   ]
+  },
+  {
+   "word": "Porro",
+   "forbidden": [
+    "marihuana",
+    "fumar",
+    "hierba",
+    "droga",
+    "liar"
+   ]
+  },
+  {
+   "word": "Cigarro",
+   "forbidden": [
+    "fumar",
+    "humo",
+    "tabaco",
+    "cáncer",
+    "encendedor"
+   ]
+  },
+  {
+   "word": "Encendedor",
+   "forbidden": [
+    "fuego",
+    "cigarro",
+    "llama",
+    "prender",
+    "mechero"
+   ]
+  },
+  {
+   "word": "Cenicero",
+   "forbidden": [
+    "ceniza",
+    "cigarro",
+    "fumar",
+    "colilla",
+    "plato"
+   ]
+  },
+  {
+   "word": "Cenizas",
+   "forbidden": [
+    "quemar",
+    "fuego",
+    "muerto",
+    "polvo",
+    "urna"
+   ]
+  },
+  {
+   "word": "Urna",
+   "forbidden": [
+    "cenizas",
+    "votar",
+    "muerto",
+    "caja",
+    "elecciones"
+   ]
+  },
+  {
+   "word": "Elecciones",
+   "forbidden": [
+    "votar",
+    "presidente",
+    "candidato",
+    "campaña",
+    "política"
+   ]
+  },
+  {
+   "word": "Presidente",
+   "forbidden": [
+    "país",
+    "gobierno",
+    "elecciones",
+    "político",
+    "mandar"
+   ]
+  },
+  {
+   "word": "Político",
+   "forbidden": [
+    "gobierno",
+    "corrupto",
+    "votar",
+    "partido",
+    "presidente"
+   ]
+  },
+  {
+   "word": "Corrupción",
+   "forbidden": [
+    "dinero",
+    "político",
+    "robar",
+    "soborno",
+    "gobierno"
+   ]
+  },
+  {
+   "word": "Impuestos",
+   "forbidden": [
+    "pagar",
+    "gobierno",
+    "dinero",
+    "Hacienda",
+    "declaración"
+   ]
+  },
+  {
+   "word": "Dinero",
+   "forbidden": [
+    "billete",
+    "plata",
+    "pagar",
+    "banco",
+    "rico"
+   ]
+  },
+  {
+   "word": "Banco",
+   "forbidden": [
+    "dinero",
+    "cuenta",
+    "préstamo",
+    "ahorrar",
+    "cajero"
+   ]
+  },
+  {
+   "word": "Tarjeta de crédito",
+   "forbidden": [
+    "pagar",
+    "banco",
+    "deuda",
+    "plástico",
+    "comprar"
+   ]
+  },
+  {
+   "word": "Deuda",
+   "forbidden": [
+    "deber",
+    "dinero",
+    "pagar",
+    "banco",
+    "préstamo"
+   ]
+  },
+  {
+   "word": "Pobreza",
+   "forbidden": [
+    "dinero",
+    "pobre",
+    "sin",
+    "hambre",
+    "rico"
+   ]
+  },
+  {
+   "word": "Millonario",
+   "forbidden": [
+    "rico",
+    "dinero",
+    "millón",
+    "lujo",
+    "Bezos"
+   ]
+  },
+  {
+   "word": "Lotería",
+   "forbidden": [
+    "ganar",
+    "número",
+    "premio",
+    "billete",
+    "suerte"
+   ]
+  },
+  {
+   "word": "Casino",
+   "forbidden": [
+    "apostar",
+    "ruleta",
+    "dinero",
+    "Las Vegas",
+    "fichas"
+   ]
+  },
+  {
+   "word": "Las Vegas",
+   "forbidden": [
+    "casino",
+    "Estados Unidos",
+    "apostar",
+    "boda",
+    "ciudad"
+   ]
+  },
+  {
+   "word": "Boda",
+   "forbidden": [
+    "casarse",
+    "novia",
+    "novio",
+    "iglesia",
+    "anillo"
+   ]
+  },
+  {
+   "word": "Anillo",
+   "forbidden": [
+    "dedo",
+    "boda",
+    "compromiso",
+    "oro",
+    "diamante"
+   ]
+  },
+  {
+   "word": "Luna de miel",
+   "forbidden": [
+    "boda",
+    "viaje",
+    "recién",
+    "casados",
+    "sexo"
+   ]
+  },
+  {
+   "word": "Bebé",
+   "forbidden": [
+    "niño",
+    "pañal",
+    "nacer",
+    "llorar",
+    "pequeño"
+   ]
+  },
+  {
+   "word": "Embarazo",
+   "forbidden": [
+    "bebé",
+    "barriga",
+    "meses",
+    "mujer",
+    "nacer"
+   ]
+  },
+  {
+   "word": "Prueba de embarazo",
+   "forbidden": [
+    "positivo",
+    "negativo",
+    "rayas",
+    "bebé",
+    "orinar"
+   ]
+  },
+  {
+   "word": "Parto",
+   "forbidden": [
+    "bebé",
+    "nacer",
+    "hospital",
+    "dolor",
+    "madre"
+   ]
+  },
+  {
+   "word": "Abuela",
+   "forbidden": [
+    "vieja",
+    "madre",
+    "nietos",
+    "familia",
+    "cocinar"
+   ]
+  },
+  {
+   "word": "Abuelo",
+   "forbidden": [
+    "viejo",
+    "padre",
+    "nietos",
+    "familia",
+    "anciano"
+   ]
+  },
+  {
+   "word": "Asilo",
+   "forbidden": [
+    "viejos",
+    "ancianos",
+    "abuelo",
+    "residencia",
+    "cuidar"
+   ]
+  },
+  {
+   "word": "Jubilación",
+   "forbidden": [
+    "trabajo",
+    "viejo",
+    "pensión",
+    "retiro",
+    "dejar"
+   ]
+  },
+  {
+   "word": "Pensión",
+   "forbidden": [
+    "dinero",
+    "viejo",
+    "jubilado",
+    "mes",
+    "cobrar"
+   ]
+  },
+  {
+   "word": "Arrugas",
+   "forbidden": [
+    "piel",
+    "viejo",
+    "cara",
+    "crema",
+    "edad"
+   ]
+  },
+  {
+   "word": "Bótox",
+   "forbidden": [
+    "arrugas",
+    "inyección",
+    "cara",
+    "cirugía",
+    "labios"
+   ]
+  },
+  {
+   "word": "Cirugía plástica",
+   "forbidden": [
+    "operación",
+    "cara",
+    "bótox",
+    "nariz",
+    "tetas"
+   ]
+  },
+  {
+   "word": "Implantes",
+   "forbidden": [
+    "silicona",
+    "pechos",
+    "operación",
+    "cirugía",
+    "tetas"
+   ]
+  },
+  {
+   "word": "Silicona",
+   "forbidden": [
+    "implantes",
+    "pechos",
+    "operar",
+    "cirugía",
+    "material"
+   ]
+  },
+  {
+   "word": "Tatuaje",
+   "forbidden": [
+    "tinta",
+    "piel",
+    "aguja",
+    "dibujo",
+    "tatuador"
+   ]
+  },
+  {
+   "word": "Piercing",
+   "forbidden": [
+    "agujero",
+    "nariz",
+    "ombligo",
+    "arete",
+    "metal"
+   ]
+  },
+  {
+   "word": "Gimnasio",
+   "forbidden": [
+    "pesas",
+    "músculos",
+    "ejercicio",
+    "entrenar",
+    "cinta"
+   ]
+  },
+  {
+   "word": "Dieta",
+   "forbidden": [
+    "comer",
+    "adelgazar",
+    "peso",
+    "gordo",
+    "comida"
+   ]
+  },
+  {
+   "word": "Báscula",
+   "forbidden": [
+    "peso",
+    "kilos",
+    "pesar",
+    "gordo",
+    "baño"
+   ]
+  },
+  {
+   "word": "Hamburguesa",
+   "forbidden": [
+    "carne",
+    "pan",
+    "McDonald's",
+    "comida rápida",
+    "queso"
+   ]
+  },
+  {
+   "word": "Pizza",
+   "forbidden": [
+    "italiana",
+    "queso",
+    "masa",
+    "pepperoni",
+    "horno"
+   ]
+  },
+  {
+   "word": "Tacos",
+   "forbidden": [
+    "México",
+    "tortilla",
+    "carne",
+    "salsa",
+    "comida"
+   ]
+  },
+  {
+   "word": "Sushi",
+   "forbidden": [
+    "Japón",
+    "arroz",
+    "pescado",
+    "crudo",
+    "palillos"
+   ]
+  },
+  {
+   "word": "Arepa",
+   "forbidden": [
+    "Venezuela",
+    "Colombia",
+    "maíz",
+    "rellenar",
+    "harina"
+   ]
+  },
+  {
+   "word": "Empanada",
+   "forbidden": [
+    "masa",
+    "relleno",
+    "frita",
+    "carne",
+    "horno"
+   ]
+  },
+  {
+   "word": "Plátano",
+   "forbidden": [
+    "fruta",
+    "amarillo",
+    "banana",
+    "mono",
+    "pelar"
+   ]
+  },
+  {
+   "word": "Pepino",
+   "forbidden": [
+    "verde",
+    "ensalada",
+    "vegetal",
+    "largo",
+    "vinagre"
+   ]
+  },
+  {
+   "word": "Berenjena",
+   "forbidden": [
+    "morado",
+    "vegetal",
+    "emoji",
+    "pene",
+    "largo"
+   ]
+  },
+  {
+   "word": "Durazno",
+   "forbidden": [
+    "fruta",
+    "emoji",
+    "trasero",
+    "melocotón",
+    "naranja"
+   ]
+  },
+  {
+   "word": "Chocolate",
+   "forbidden": [
+    "cacao",
+    "dulce",
+    "marrón",
+    "barra",
+    "comer"
+   ]
+  },
+  {
+   "word": "Café",
+   "forbidden": [
+    "negro",
+    "taza",
+    "despertar",
+    "cafeína",
+    "mañana"
+   ]
+  },
+  {
+   "word": "Cafeína",
+   "forbidden": [
+    "café",
+    "despertar",
+    "energía",
+    "bebida",
+    "dormir"
+   ]
+  },
+  {
+   "word": "Energizante",
+   "forbidden": [
+    "Red Bull",
+    "bebida",
+    "energía",
+    "lata",
+    "taurina"
+   ]
+  },
+  {
+   "word": "Red Bull",
+   "forbidden": [
+    "alas",
+    "bebida",
+    "energía",
+    "lata",
+    "vodka"
+   ]
+  },
+  {
+   "word": "Vodka",
+   "forbidden": [
+    "Rusia",
+    "alcohol",
+    "transparente",
+    "botella",
+    "Absolut"
+   ]
+  },
+  {
+   "word": "Whisky",
+   "forbidden": [
+    "escocés",
+    "alcohol",
+    "hielo",
+    "botella",
+    "bourbon"
+   ]
+  },
+  {
+   "word": "Vino",
+   "forbidden": [
+    "uva",
+    "tinto",
+    "blanco",
+    "copa",
+    "botella"
+   ]
+  },
+  {
+   "word": "Champaña",
+   "forbidden": [
+    "burbujas",
+    "brindar",
+    "celebrar",
+    "botella",
+    "Francia"
+   ]
+  },
+  {
+   "word": "Brindis",
+   "forbidden": [
+    "copa",
+    "salud",
+    "levantar",
+    "celebrar",
+    "chocar"
+   ]
+  },
+  {
+   "word": "Sangría",
+   "forbidden": [
+    "vino",
+    "frutas",
+    "España",
+    "jarra",
+    "rojo"
+   ]
+  },
+  {
+   "word": "Piña colada",
+   "forbidden": [
+    "piña",
+    "coco",
+    "ron",
+    "cóctel",
+    "playa"
+   ]
+  },
+  {
+   "word": "Margarita",
+   "forbidden": [
+    "tequila",
+    "limón",
+    "sal",
+    "cóctel",
+    "flor"
+   ]
+  },
+  {
+   "word": "Cantina",
+   "forbidden": [
+    "bar",
+    "México",
+    "tomar",
+    "tequila",
+    "mariachi"
+   ]
+  },
+  {
+   "word": "Bartender",
+   "forbidden": [
+    "bar",
+    "tragos",
+    "cócteles",
+    "barra",
+    "servir"
+   ]
+  },
+  {
+   "word": "Barra libre",
+   "forbidden": [
+    "tomar",
+    "gratis",
+    "alcohol",
+    "fiesta",
+    "boda"
+   ]
+  },
+  {
+   "word": "After party",
+   "forbidden": [
+    "fiesta",
+    "después",
+    "noche",
+    "mañana",
+    "seguir"
+   ]
+  },
+  {
+   "word": "Cruda",
+   "forbidden": [
+    "resaca",
+    "México",
+    "tomar",
+    "mañana",
+    "dolor"
+   ]
+  },
+  {
+   "word": "Guayabo",
+   "forbidden": [
+    "resaca",
+    "Colombia",
+    "tomar",
+    "mañana",
+    "dolor"
+   ]
+  },
+  {
+   "word": "Ratón",
+   "forbidden": [
+    "resaca",
+    "Venezuela",
+    "animal",
+    "queso",
+    "mañana"
+   ]
+  },
+  {
+   "word": "Ibuprofeno",
+   "forbidden": [
+    "pastilla",
+    "dolor",
+    "inflamación",
+    "farmacia",
+    "cabeza"
+   ]
+  },
+  {
+   "word": "Hielera",
+   "forbidden": [
+    "cerveza",
+    "hielo",
+    "frío",
+    "playa",
+    "nevera"
+   ]
+  },
+  {
+   "word": "Fiesta",
+   "forbidden": [
+    "celebrar",
+    "música",
+    "bailar",
+    "amigos",
+    "noche"
+   ]
+  },
+  {
+   "word": "Piñata",
+   "forbidden": [
+    "romper",
+    "dulces",
+    "palo",
+    "cumpleaños",
+    "niños"
+   ]
+  },
+  {
+   "word": "Cumpleaños",
+   "forbidden": [
+    "años",
+    "torta",
+    "velas",
+    "regalo",
+    "fiesta"
+   ]
+  },
+  {
+   "word": "Torta",
+   "forbidden": [
+    "pastel",
+    "cumpleaños",
+    "velas",
+    "dulce",
+    "cortar"
+   ]
+  },
+  {
+   "word": "Velas",
+   "forbidden": [
+    "cumpleaños",
+    "soplar",
+    "fuego",
+    "cera",
+    "luz"
+   ]
+  },
+  {
+   "word": "Regalo",
+   "forbidden": [
+    "cumpleaños",
+    "dar",
+    "envolver",
+    "Navidad",
+    "sorpresa"
+   ]
+  },
+  {
+   "word": "Navidad",
+   "forbidden": [
+    "diciembre",
+    "regalos",
+    "árbol",
+    "Papá Noel",
+    "25"
+   ]
+  },
+  {
+   "word": "Año Nuevo",
+   "forbidden": [
+    "uvas",
+    "enero",
+    "medianoche",
+    "celebrar",
+    "31"
+   ]
+  },
+  {
+   "word": "Uvas",
+   "forbidden": [
+    "fruta",
+    "Año Nuevo",
+    "doce",
+    "vino",
+    "racimo"
+   ]
+  },
+  {
+   "word": "Halloween",
+   "forbidden": [
+    "disfraz",
+    "calabaza",
+    "dulces",
+    "octubre",
+    "miedo"
+   ]
+  },
+  {
+   "word": "Disfraz",
+   "forbidden": [
+    "vestir",
+    "Halloween",
+    "carnaval",
+    "máscara",
+    "fiesta"
+   ]
+  },
+  {
+   "word": "Carnaval",
+   "forbidden": [
+    "disfraz",
+    "fiesta",
+    "Brasil",
+    "desfile",
+    "samba"
+   ]
+  },
+  {
+   "word": "Ouija",
+   "forbidden": [
+    "tablero",
+    "espíritus",
+    "muertos",
+    "fantasma",
+    "letras"
+   ]
+  },
+  {
+   "word": "Fantasma",
+   "forbidden": [
+    "muerto",
+    "espíritu",
+    "sábana",
+    "asustar",
+    "casa"
+   ]
+  },
+  {
+   "word": "Vampiro",
+   "forbidden": [
+    "sangre",
+    "colmillos",
+    "Drácula",
+    "noche",
+    "ataúd"
+   ]
+  },
+  {
+   "word": "Drácula",
+   "forbidden": [
+    "vampiro",
+    "Transilvania",
+    "sangre",
+    "conde",
+    "colmillos"
+   ]
+  },
+  {
+   "word": "Bruja",
+   "forbidden": [
+    "escoba",
+    "magia",
+    "hechizo",
+    "sombrero",
+    "verruga"
+   ]
+  },
+  {
+   "word": "Brujería",
+   "forbidden": [
+    "magia",
+    "bruja",
+    "hechizo",
+    "vudú",
+    "maldición"
+   ]
+  },
+  {
+   "word": "Vudú",
+   "forbidden": [
+    "muñeco",
+    "alfiler",
+    "magia",
+    "Haití",
+    "maldición"
+   ]
+  },
+  {
+   "word": "Tarot",
+   "forbidden": [
+    "cartas",
+    "futuro",
+    "adivinar",
+    "bruja",
+    "leer"
+   ]
+  },
+  {
+   "word": "Horóscopo",
+   "forbidden": [
+    "signo",
+    "zodiaco",
+    "estrellas",
+    "futuro",
+    "astrología"
+   ]
+  },
+  {
+   "word": "Mercurio retrógrado",
+   "forbidden": [
+    "planeta",
+    "horóscopo",
+    "culpa",
+    "astrología",
+    "mal"
+   ]
+  },
+  {
+   "word": "Ansiedad",
+   "forbidden": [
+    "nervios",
+    "estrés",
+    "miedo",
+    "terapia",
+    "pastillas"
+   ]
+  },
+  {
+   "word": "Crisis existencial",
+   "forbidden": [
+    "vida",
+    "sentido",
+    "preguntas",
+    "edad",
+    "existir"
+   ]
+  },
+  {
+   "word": "Insomnio",
+   "forbidden": [
+    "dormir",
+    "noche",
+    "despierto",
+    "sueño",
+    "cama"
+   ]
+  },
+  {
+   "word": "Siesta",
+   "forbidden": [
+    "dormir",
+    "tarde",
+    "almuerzo",
+    "descansar",
+    "sofá"
+   ]
+  },
+  {
+   "word": "Ronquido",
+   "forbidden": [
+    "dormir",
+    "ruido",
+    "nariz",
+    "pareja",
+    "noche"
+   ]
+  },
+  {
+   "word": "Pedo",
+   "forbidden": [
+    "gas",
+    "olor",
+    "trasero",
+    "ruido",
+    "tirarse"
+   ]
+  },
+  {
+   "word": "Eructo",
+   "forbidden": [
+    "gas",
+    "boca",
+    "ruido",
+    "cerveza",
+    "comer"
+   ]
+  },
+  {
+   "word": "Diarrea",
+   "forbidden": [
+    "baño",
+    "estómago",
+    "caca",
+    "líquida",
+    "correr"
+   ]
+  },
+  {
+   "word": "Estreñimiento",
+   "forbidden": [
+    "baño",
+    "caca",
+    "no",
+    "salir",
+    "fibra"
+   ]
+  },
+  {
+   "word": "Inodoro",
+   "forbidden": [
+    "baño",
+    "váter",
+    "taza",
+    "cadena",
+    "sentarse"
+   ]
+  },
+  {
+   "word": "Papel higiénico",
+   "forbidden": [
+    "baño",
+    "rollo",
+    "limpiar",
+    "trasero",
+    "inodoro"
+   ]
+  },
+  {
+   "word": "Hemorroides",
+   "forbidden": [
+    "trasero",
+    "dolor",
+    "sentarse",
+    "almorranas",
+    "crema"
+   ]
+  },
+  {
+   "word": "Colonoscopia",
+   "forbidden": [
+    "médico",
+    "trasero",
+    "cámara",
+    "examen",
+    "intestino"
+   ]
+  },
+  {
+   "word": "Próstata",
+   "forbidden": [
+    "hombre",
+    "dedo",
+    "médico",
+    "examen",
+    "glándula"
+   ]
+  },
+  {
+   "word": "Menopausia",
+   "forbidden": [
+    "mujer",
+    "edad",
+    "regla",
+    "calores",
+    "vieja"
+   ]
+  },
+  {
+   "word": "Regla",
+   "forbidden": [
+    "mujer",
+    "menstruación",
+    "sangre",
+    "mes",
+    "toalla"
+   ]
+  },
+  {
+   "word": "Toalla higiénica",
+   "forbidden": [
+    "regla",
+    "mujer",
+    "sangre",
+    "tampón",
+    "baño"
+   ]
+  },
+  {
+   "word": "Tampón",
+   "forbidden": [
+    "regla",
+    "mujer",
+    "algodón",
+    "sangre",
+    "toalla"
+   ]
+  },
+  {
+   "word": "Afrodisíaco",
+   "forbidden": [
+    "sexo",
+    "deseo",
+    "ostras",
+    "comida",
+    "excitar"
+   ]
+  },
+  {
+   "word": "Ostras",
+   "forbidden": [
+    "mar",
+    "marisco",
+    "concha",
+    "afrodisíaco",
+    "perla"
+   ]
+  },
+  {
+   "word": "Sexo oral",
+   "forbidden": [
+    "boca",
+    "lengua",
+    "pareja",
+    "lamer",
+    "placer"
+   ]
+  },
+  {
+   "word": "Kamasutra",
+   "forbidden": [
+    "posiciones",
+    "sexo",
+    "India",
+    "libro",
+    "postura"
+   ]
+  },
+  {
+   "word": "Misionero",
+   "forbidden": [
+    "posición",
+    "sexo",
+    "encima",
+    "cama",
+    "clásico"
+   ]
+  },
+  {
+   "word": "Perrito",
+   "forbidden": [
+    "posición",
+    "sexo",
+    "animal",
+    "atrás",
+    "perro"
+   ]
+  },
+  {
+   "word": "Trío",
+   "forbidden": [
+    "tres",
+    "sexo",
+    "personas",
+    "cama",
+    "fantasía"
+   ]
+  },
+  {
+   "word": "Orgía",
+   "forbidden": [
+    "sexo",
+    "muchas",
+    "personas",
+    "grupo",
+    "fiesta"
+   ]
+  },
+  {
+   "word": "Swinger",
+   "forbidden": [
+    "intercambio",
+    "parejas",
+    "sexo",
+    "club",
+    "cambiar"
+   ]
+  },
+  {
+   "word": "Sadomasoquismo",
+   "forbidden": [
+    "dolor",
+    "látigo",
+    "esposas",
+    "sexo",
+    "cuero"
+   ]
+  },
+  {
+   "word": "Dominatrix",
+   "forbidden": [
+    "látigo",
+    "cuero",
+    "dominar",
+    "mujer",
+    "esclavo"
+   ]
+  },
+  {
+   "word": "Fetiche",
+   "forbidden": [
+    "sexo",
+    "pies",
+    "gusto",
+    "raro",
+    "excitar"
+   ]
+  },
+  {
+   "word": "Lubricante",
+   "forbidden": [
+    "sexo",
+    "gel",
+    "resbalar",
+    "deslizar",
+    "húmedo"
+   ]
+  },
+  {
+   "word": "Sex shop",
+   "forbidden": [
+    "tienda",
+    "juguetes",
+    "sexo",
+    "comprar",
+    "vibrador"
+   ]
+  },
+  {
+   "word": "Webcam",
+   "forbidden": [
+    "cámara",
+    "computadora",
+    "video",
+    "internet",
+    "OnlyFans"
+   ]
+  },
+  {
+   "word": "OnlyFans",
+   "forbidden": [
+    "fotos",
+    "pagar",
+    "desnudo",
+    "suscripción",
+    "contenido"
+   ]
+  },
+  {
+   "word": "Sugar daddy",
+   "forbidden": [
+    "viejo",
+    "rico",
+    "dinero",
+    "joven",
+    "pagar"
+   ]
+  },
+  {
+   "word": "Amante",
+   "forbidden": [
+    "infiel",
+    "pareja",
+    "secreto",
+    "engañar",
+    "otro"
+   ]
+  },
+  {
+   "word": "Motel",
+   "forbidden": [
+    "habitación",
+    "sexo",
+    "hora",
+    "cama",
+    "pareja"
+   ]
+  },
+  {
+   "word": "Ligue",
+   "forbidden": [
+    "conocer",
+    "coquetear",
+    "noche",
+    "levante",
+    "cita"
+   ]
+  },
+  {
+   "word": "Coquetear",
+   "forbidden": [
+    "ligar",
+    "seducir",
+    "mirar",
+    "guiñar",
+    "flirtear"
+   ]
+  },
+  {
+   "word": "Cita a ciegas",
+   "forbidden": [
+    "conocer",
+    "no",
+    "ver",
+    "desconocido",
+    "cita"
+   ]
+  },
+  {
+   "word": "Friendzone",
+   "forbidden": [
+    "amigo",
+    "zona",
+    "amor",
+    "rechazar",
+    "solo"
+   ]
+  },
+  {
+   "word": "Ghosting",
+   "forbidden": [
+    "desaparecer",
+    "fantasma",
+    "mensajes",
+    "ignorar",
+    "responder"
+   ]
+  },
+  {
+   "word": "Celos",
+   "forbidden": [
+    "pareja",
+    "envidia",
+    "celoso",
+    "desconfiar",
+    "novio"
+   ]
+  },
+  {
+   "word": "Mensaje de voz",
+   "forbidden": [
+    "WhatsApp",
+    "audio",
+    "grabar",
+    "largo",
+    "escuchar"
+   ]
+  },
+  {
+   "word": "WhatsApp",
+   "forbidden": [
+    "mensajes",
+    "app",
+    "chat",
+    "grupo",
+    "verde"
+   ]
+  },
+  {
+   "word": "Grupo familiar",
+   "forbidden": [
+    "WhatsApp",
+    "familia",
+    "mensajes",
+    "tía",
+    "cadena"
+   ]
+  },
+  {
+   "word": "Captura de pantalla",
+   "forbidden": [
+    "foto",
+    "pantalla",
+    "celular",
+    "chat",
+    "guardar"
+   ]
+  },
+  {
+   "word": "Influencer",
+   "forbidden": [
+    "Instagram",
+    "seguidores",
+    "redes",
+    "fama",
+    "publicidad"
+   ]
+  },
+  {
+   "word": "Instagram",
+   "forbidden": [
+    "fotos",
+    "app",
+    "redes",
+    "stories",
+    "seguidores"
+   ]
+  },
+  {
+   "word": "TikTok",
+   "forbidden": [
+    "videos",
+    "bailes",
+    "app",
+    "cortos",
+    "viral"
+   ]
+  },
+  {
+   "word": "Meme",
+   "forbidden": [
+    "imagen",
+    "gracioso",
+    "internet",
+    "viral",
+    "chiste"
+   ]
+  },
+  {
+   "word": "Viral",
+   "forbidden": [
+    "internet",
+    "video",
+    "compartir",
+    "millones",
+    "redes"
+   ]
+  },
+  {
+   "word": "Cancelar",
+   "forbidden": [
+    "redes",
+    "famoso",
+    "internet",
+    "tuit",
+    "boicot"
+   ]
+  },
+  {
+   "word": "Teletrabajo",
+   "forbidden": [
+    "casa",
+    "trabajar",
+    "computadora",
+    "pijama",
+    "Zoom"
+   ]
+  },
+  {
+   "word": "Zoom",
+   "forbidden": [
+    "videollamada",
+    "reunión",
+    "cámara",
+    "micrófono",
+    "pantalla"
+   ]
+  },
+  {
+   "word": "Correo electrónico",
+   "forbidden": [
+    "email",
+    "mensaje",
+    "bandeja",
+    "enviar",
+    "arroba"
+   ]
+  },
+  {
+   "word": "Despido",
+   "forbidden": [
+    "trabajo",
+    "echar",
+    "jefe",
+    "carta",
+    "desempleo"
+   ]
+  },
+  {
+   "word": "Desempleo",
+   "forbidden": [
+    "trabajo",
+    "sin",
+    "paro",
+    "buscar",
+    "despido"
+   ]
+  },
+  {
+   "word": "Sueldo",
+   "forbidden": [
+    "dinero",
+    "trabajo",
+    "mes",
+    "pagar",
+    "salario"
+   ]
+  },
+  {
+   "word": "Viernes",
+   "forbidden": [
+    "semana",
+    "día",
+    "fin",
+    "trabajo",
+    "sábado"
+   ]
+  },
+  {
+   "word": "Oficina",
+   "forbidden": [
+    "trabajo",
+    "escritorio",
+    "computadora",
+    "jefe",
+    "compañeros"
+   ]
+  },
+  {
+   "word": "Reunión",
+   "forbidden": [
+    "juntar",
+    "trabajo",
+    "hablar",
+    "jefe",
+    "sala"
+   ]
+  },
+  {
+   "word": "Excel",
+   "forbidden": [
+    "tabla",
+    "celdas",
+    "Microsoft",
+    "fórmulas",
+    "hoja"
+   ]
+  },
+  {
+   "word": "Abogado",
+   "forbidden": [
+    "ley",
+    "juicio",
+    "tribunal",
+    "defender",
+    "juez"
+   ]
+  },
+  {
+   "word": "Juez",
+   "forbidden": [
+    "juicio",
+    "ley",
+    "tribunal",
+    "martillo",
+    "sentencia"
+   ]
+  },
+  {
+   "word": "Juicio",
+   "forbidden": [
+    "tribunal",
+    "juez",
+    "abogado",
+    "culpable",
+    "inocente"
+   ]
+  },
+  {
+   "word": "Iglesia",
+   "forbidden": [
+    "misa",
+    "cura",
+    "Dios",
+    "rezar",
+    "domingo"
+   ]
+  },
+  {
+   "word": "Misa",
+   "forbidden": [
+    "iglesia",
+    "cura",
+    "domingo",
+    "rezar",
+    "hostia"
+   ]
+  },
+  {
+   "word": "Biblia",
+   "forbidden": [
+    "libro",
+    "Dios",
+    "Jesús",
+    "religión",
+    "sagrado"
+   ]
+  },
+  {
+   "word": "Papa",
+   "forbidden": [
+    "Vaticano",
+    "iglesia",
+    "Roma",
+    "católico",
+    "Francisco"
+   ]
+  },
+  {
+   "word": "Diezmo",
+   "forbidden": [
+    "iglesia",
+    "dinero",
+    "dar",
+    "pastor",
+    "diez"
+   ]
+  },
+  {
+   "word": "Secta",
+   "forbidden": [
+    "religión",
+    "líder",
+    "grupo",
+    "creer",
+    "culto"
+   ]
+  },
+  {
+   "word": "Apocalipsis",
+   "forbidden": [
+    "fin",
+    "mundo",
+    "Biblia",
+    "destruir",
+    "zombi"
+   ]
+  },
+  {
+   "word": "Infierno",
+   "forbidden": [
+    "diablo",
+    "fuego",
+    "pecado",
+    "castigo",
+    "cielo"
+   ]
+  },
+  {
+   "word": "Purgatorio",
+   "forbidden": [
+    "cielo",
+    "infierno",
+    "almas",
+    "esperar",
+    "pecado"
+   ]
+  },
+  {
+   "word": "Reencarnación",
+   "forbidden": [
+    "vida",
+    "volver",
+    "nacer",
+    "alma",
+    "muerte"
+   ]
+  },
+  {
+   "word": "Muerte",
+   "forbidden": [
+    "morir",
+    "vida",
+    "fin",
+    "guadaña",
+    "muerto"
+   ]
+  },
+  {
+   "word": "Eutanasia",
+   "forbidden": [
+    "morir",
+    "muerte",
+    "médico",
+    "dolor",
+    "decidir"
+   ]
+  },
+  {
+   "word": "Momia",
+   "forbidden": [
+    "Egipto",
+    "vendas",
+    "faraón",
+    "muerto",
+    "pirámide"
+   ]
+  },
+  {
+   "word": "Calavera",
+   "forbidden": [
+    "hueso",
+    "cabeza",
+    "esqueleto",
+    "muerte",
+    "cráneo"
+   ]
+  },
+  {
+   "word": "Esqueleto",
+   "forbidden": [
+    "huesos",
+    "cuerpo",
+    "calavera",
+    "muerto",
+    "armario"
+   ]
+  },
+  {
+   "word": "Asesino en serie",
+   "forbidden": [
+    "matar",
+    "víctimas",
+    "varias",
+    "policía",
+    "psicópata"
+   ]
+  },
+  {
+   "word": "Psicópata",
+   "forbidden": [
+    "loco",
+    "asesino",
+    "sin",
+    "empatía",
+    "matar"
+   ]
+  },
+  {
+   "word": "Secuestro",
+   "forbidden": [
+    "rescate",
+    "llevar",
+    "víctima",
+    "dinero",
+    "policía"
+   ]
+  },
+  {
+   "word": "Escena del crimen",
+   "forbidden": [
+    "policía",
+    "asesinato",
+    "cinta",
+    "pruebas",
+    "forense"
+   ]
+  },
+  {
+   "word": "Playa",
+   "forbidden": [
+    "arena",
+    "mar",
+    "sol",
+    "olas",
+    "bañarse"
+   ]
+  },
+  {
+   "word": "Avión",
+   "forbidden": [
+    "volar",
+    "aeropuerto",
+    "piloto",
+    "alas",
+    "viaje"
+   ]
+  },
+  {
+   "word": "Aeropuerto",
+   "forbidden": [
+    "avión",
+    "vuelo",
+    "maleta",
+    "pasaporte",
+    "despegar"
+   ]
+  },
+  {
+   "word": "Pasaporte",
+   "forbidden": [
+    "viajar",
+    "documento",
+    "país",
+    "aeropuerto",
+    "visa"
+   ]
+  },
+  {
+   "word": "Maleta",
+   "forbidden": [
+    "viajar",
+    "ropa",
+    "equipaje",
+    "aeropuerto",
+    "ruedas"
+   ]
+  },
+  {
+   "word": "Crucero",
+   "forbidden": [
+    "barco",
+    "mar",
+    "vacaciones",
+    "buffet",
+    "viaje"
+   ]
+  },
+  {
+   "word": "Titanic",
+   "forbidden": [
+    "barco",
+    "hundir",
+    "iceberg",
+    "película",
+    "DiCaprio"
+   ]
+  },
+  {
+   "word": "Shakira",
+   "forbidden": [
+    "cantante",
+    "Colombia",
+    "caderas",
+    "Piqué",
+    "mentir"
+   ]
+  },
+  {
+   "word": "Bad Bunny",
+   "forbidden": [
+    "reguetón",
+    "Puerto Rico",
+    "cantante",
+    "conejo",
+    "malo"
+   ]
+  },
+  {
+   "word": "Messi",
+   "forbidden": [
+    "fútbol",
+    "Argentina",
+    "Barcelona",
+    "jugador",
+    "Mundial"
+   ]
+  },
+  {
+   "word": "Cristiano Ronaldo",
+   "forbidden": [
+    "fútbol",
+    "Portugal",
+    "siuuu",
+    "Messi",
+    "jugador"
+   ]
+  },
+  {
+   "word": "Netflix",
+   "forbidden": [
+    "series",
+    "películas",
+    "ver",
+    "streaming",
+    "cuenta"
+   ]
+  },
+  {
+   "word": "Maratón de series",
+   "forbidden": [
+    "ver",
+    "episodios",
+    "seguidos",
+    "Netflix",
+    "sofá"
+   ]
+  },
+  {
+   "word": "Spoiler",
+   "forbidden": [
+    "contar",
+    "final",
+    "serie",
+    "película",
+    "arruinar"
+   ]
+  },
+  {
+   "word": "Celular",
+   "forbidden": [
+    "teléfono",
+    "llamar",
+    "pantalla",
+    "móvil",
+    "batería"
+   ]
+  },
+  {
+   "word": "Batería",
+   "forbidden": [
+    "cargar",
+    "celular",
+    "energía",
+    "pila",
+    "muerta"
+   ]
+  },
+  {
+   "word": "Cargador",
+   "forbidden": [
+    "celular",
+    "batería",
+    "enchufe",
+    "cable",
+    "cargar"
+   ]
+  },
+  {
+   "word": "Wifi",
+   "forbidden": [
+    "internet",
+    "contraseña",
+    "red",
+    "conexión",
+    "señal"
+   ]
+  },
+  {
+   "word": "Contraseña",
+   "forbidden": [
+    "clave",
+    "secreta",
+    "entrar",
+    "cuenta",
+    "olvidar"
+   ]
+  },
+  {
+   "word": "Perro",
+   "forbidden": [
+    "animal",
+    "ladrar",
+    "mascota",
+    "guau",
+    "hueso"
+   ]
+  },
+  {
+   "word": "Gato",
+   "forbidden": [
+    "animal",
+    "miau",
+    "mascota",
+    "bigotes",
+    "ronronear"
+   ]
+  },
+  {
+   "word": "Mosquito",
+   "forbidden": [
+    "picar",
+    "insecto",
+    "sangre",
+    "zumbido",
+    "verano"
+   ]
+  },
+  {
+   "word": "Tiburón",
+   "forbidden": [
+    "mar",
+    "dientes",
+    "aleta",
+    "pez",
+    "atacar"
+   ]
+  },
+  {
+   "word": "Cocodrilo",
+   "forbidden": [
+    "reptil",
+    "dientes",
+    "río",
+    "lagarto",
+    "verde"
+   ]
+  },
+  {
+   "word": "Paloma",
+   "forbidden": [
+    "pájaro",
+    "plaza",
+    "volar",
+    "blanca",
+    "paz"
+   ]
+  },
+  {
+   "word": "Mono",
+   "forbidden": [
+    "animal",
+    "banana",
+    "plátano",
+    "árbol",
+    "selva"
+   ]
+  },
+  {
+   "word": "Gallo",
+   "forbidden": [
+    "cantar",
+    "mañana",
+    "gallina",
+    "kikirikí",
+    "pollo"
+   ]
+  },
+  {
+   "word": "Arcoíris",
+   "forbidden": [
+    "colores",
+    "lluvia",
+    "cielo",
+    "sol",
+    "siete"
+   ]
+  },
+  {
+   "word": "Huracán",
+   "forbidden": [
+    "viento",
+    "tormenta",
+    "lluvia",
+    "Caribe",
+    "ojo"
+   ]
+  },
+  {
+   "word": "Terremoto",
+   "forbidden": [
+    "temblor",
+    "tierra",
+    "mover",
+    "sismo",
+    "escala"
+   ]
+  },
+  {
+   "word": "Apagón",
+   "forbidden": [
+    "luz",
+    "electricidad",
+    "oscuro",
+    "corriente",
+    "cortar"
+   ]
+  },
+  {
+   "word": "Cuarentena",
+   "forbidden": [
+    "encerrado",
+    "casa",
+    "virus",
+    "pandemia",
+    "días"
+   ]
+  },
+  {
+   "word": "Mascarilla",
+   "forbidden": [
+    "cara",
+    "boca",
+    "cubrir",
+    "virus",
+    "tapabocas"
+   ]
+  },
+  {
+   "word": "Vacuna",
+   "forbidden": [
+    "inyección",
+    "virus",
+    "aguja",
+    "médico",
+    "brazo"
+   ]
+  },
+  {
+   "word": "Navaja",
+   "forbidden": [
+    "cuchillo",
+    "cortar",
+    "bolsillo",
+    "afilado",
+    "suiza"
+   ]
+  },
+  {
+   "word": "Pistola de agua",
+   "forbidden": [
+    "mojar",
+    "disparar",
+    "juguete",
+    "verano",
+    "niños"
+   ]
+  },
+  {
+   "word": "Escoba",
+   "forbidden": [
+    "barrer",
+    "bruja",
+    "piso",
+    "limpiar",
+    "palo"
+   ]
+  },
+  {
+   "word": "Plancha",
+   "forbidden": [
+    "ropa",
+    "caliente",
+    "arrugas",
+    "planchar",
+    "vapor"
+   ]
+  },
+  {
+   "word": "Lavadora",
+   "forbidden": [
+    "ropa",
+    "lavar",
+    "máquina",
+    "agua",
+    "centrifugar"
+   ]
+  },
+  {
+   "word": "Microondas",
+   "forbidden": [
+    "calentar",
+    "cocina",
+    "comida",
+    "minutos",
+    "aparato"
+   ]
+  },
+  {
+   "word": "Nevera",
+   "forbidden": [
+    "frío",
+    "cocina",
+    "refrigerador",
+    "comida",
+    "congelador"
+   ]
+  },
+  {
+   "word": "Ascensor",
+   "forbidden": [
+    "subir",
+    "bajar",
+    "piso",
+    "edificio",
+    "botón"
+   ]
+  },
+  {
+   "word": "Escalera",
+   "forbidden": [
+    "subir",
+    "bajar",
+    "peldaños",
+    "escalones",
+    "pisos"
+   ]
+  },
+  {
+   "word": "Cama",
+   "forbidden": [
+    "dormir",
+    "colchón",
+    "sábanas",
+    "almohada",
+    "dormitorio"
+   ]
+  },
+  {
+   "word": "Almohada",
+   "forbidden": [
+    "cabeza",
+    "dormir",
+    "cama",
+    "suave",
+    "plumas"
+   ]
+  },
+  {
+   "word": "Despertador",
+   "forbidden": [
+    "alarma",
+    "mañana",
+    "sonar",
+    "levantarse",
+    "reloj"
+   ]
+  },
+  {
+   "word": "Calcetines",
+   "forbidden": [
+    "pies",
+    "ropa",
+    "par",
+    "zapatos",
+    "medias"
+   ]
+  },
+  {
+   "word": "Calzoncillos",
+   "forbidden": [
+    "ropa",
+    "interior",
+    "hombre",
+    "bóxer",
+    "calzón"
+   ]
+  },
+  {
+   "word": "Bigote",
+   "forbidden": [
+    "pelo",
+    "labio",
+    "hombre",
+    "cara",
+    "barba"
+   ]
+  },
+  {
+   "word": "Barba",
+   "forbidden": [
+    "pelo",
+    "cara",
+    "hombre",
+    "afeitar",
+    "bigote"
+   ]
+  }
+ ]
+}

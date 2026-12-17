@@ -1,0 +1,1080 @@
+{
+  "prompts": [
+    {
+      "a": "Your mom reads your search history",
+      "b": "Your boss reads your texts"
+    },
+    {
+      "a": "All your voice memos go public",
+      "b": "All your deleted photos go public"
+    },
+    {
+      "a": "Die in a ridiculous way that makes the news",
+      "b": "Die a hero and nobody ever finds out"
+    },
+    {
+      "a": "They play twerk music at your funeral",
+      "b": "They read your cringiest texts at your funeral"
+    },
+    {
+      "a": "Have mind-blowing sex once a year",
+      "b": "Have mediocre sex every single day"
+    },
+    {
+      "a": "Your ex becomes your boss",
+      "b": "Your boss becomes your ex"
+    },
+    {
+      "a": "Moan your ex's name in bed",
+      "b": "Your partner moans their ex's name in bed"
+    },
+    {
+      "a": "Never drink alcohol again",
+      "b": "Never have sex again for five years"
+    },
+    {
+      "a": "Your parents walk in on you having sex",
+      "b": "You walk in on your parents having sex"
+    },
+    {
+      "a": "Know when you'll die",
+      "b": "Know how you'll die"
+    },
+    {
+      "a": "Get a three-day hangover every time you drink",
+      "b": "Get blackout drunk off one sip"
+    },
+    {
+      "a": "Your partner has a huge sexual history and tells you everything",
+      "b": "Your partner has a huge history and tells you nothing"
+    },
+    {
+      "a": "Wake up next to a stranger and remember nothing",
+      "b": "Wake up next to your ex and remember everything"
+    },
+    {
+      "a": "Your Pornhub history goes public",
+      "b": "Your 3 a.m. Google searches go public"
+    },
+    {
+      "a": "Be rich and alone forever",
+      "b": "Be broke with an incredible sex life"
+    },
+    {
+      "a": "Go naked to a wedding",
+      "b": "Go dressed as a clown to a funeral"
+    },
+    {
+      "a": "Your best friend sleeps with your ex",
+      "b": "Your ex sleeps with your sibling"
+    },
+    {
+      "a": "Always have to say exactly what you're thinking",
+      "b": "Never be able to lie in bed again"
+    },
+    {
+      "a": "Rip a loud fart on a first date",
+      "b": "Rip a loud fart during sex"
+    },
+    {
+      "a": "Your mother-in-law moves in with you",
+      "b": "Your ex moves into the apartment next door"
+    },
+    {
+      "a": "Only have sex with the lights on",
+      "b": "Only have sex with church hymns playing"
+    },
+    {
+      "a": "Watch your partner flirt with your best friend",
+      "b": "Have your best friend confess they're in love with your partner"
+    },
+    {
+      "a": "At your wake, everyone finds out you had a secret second family",
+      "b": "At your wake, only your ex shows up"
+    },
+    {
+      "a": "Get buried with your phone unlocked",
+      "b": "Your mom inherits your phone"
+    },
+    {
+      "a": "Read your partner's mind during sex",
+      "b": "Your partner reads yours"
+    },
+    {
+      "a": "Live without internet for a year",
+      "b": "Live without sex for a year"
+    },
+    {
+      "a": "Know your partner's exact body count",
+      "b": "Never know and get asked about yours every day"
+    },
+    {
+      "a": "Relive your first time every night",
+      "b": "Relive your worst time once a month"
+    },
+    {
+      "a": "Your boss sees your nudes",
+      "b": "Your grandma sees your nudes"
+    },
+    {
+      "a": "Have a threesome with two of your exes",
+      "b": "Have a threesome with two coworkers"
+    },
+    {
+      "a": "A siren goes off every time you orgasm",
+      "b": "Your story auto-posts \"just finished\" every time you orgasm"
+    },
+    {
+      "a": "Die in an airplane bathroom",
+      "b": "Die in a mall fitting room"
+    },
+    {
+      "a": "Get left at the altar",
+      "b": "Leave someone at the altar"
+    },
+    {
+      "a": "Marry someone you're not into and be a millionaire",
+      "b": "Marry for love and live with your in-laws forever"
+    },
+    {
+      "a": "Your friends pick your next partner",
+      "b": "Your mom picks your next partner"
+    },
+    {
+      "a": "Your DMV photo is your profile pic forever",
+      "b": "Your drunkest photo is your profile pic forever"
+    },
+    {
+      "a": "Lick the bottom of your shoe",
+      "b": "Lick a bus seat"
+    },
+    {
+      "a": "Be the one who pukes at the party",
+      "b": "Be the one who cleans it up"
+    },
+    {
+      "a": "Everyone finds out you faked every orgasm",
+      "b": "You find out your partner faked every one of theirs"
+    },
+    {
+      "a": "Have your genitals on your forehead",
+      "b": "Have your nipples on the soles of your feet"
+    },
+    {
+      "a": "Always smell like garlic",
+      "b": "Always smell like sex"
+    },
+    {
+      "a": "Your grown-up kids find your nudes",
+      "b": "Your grown-up kids find your tweets from ten years ago"
+    },
+    {
+      "a": "Live to 200 with a permanent hangover",
+      "b": "Live to 40 and never be hungover once"
+    },
+    {
+      "a": "Your therapist spills your secrets on a podcast",
+      "b": "Your ex spills your secrets on TikTok"
+    },
+    {
+      "a": "Eat only hospital food for the rest of your life",
+      "b": "Eat only airplane food for the rest of your life"
+    },
+    {
+      "a": "Your parents read your texts with your partner",
+      "b": "Your partner reads your texts with your friends"
+    },
+    {
+      "a": "Do a striptease at your grandma's birthday party",
+      "b": "Your grandma does one at yours"
+    },
+    {
+      "a": "Lose all your savings",
+      "b": "Lose every photo and digital memory you have"
+    },
+    {
+      "a": "Have sex in a coffin",
+      "b": "Have sex in an empty confession booth"
+    },
+    {
+      "a": "Get cremated and flushed down a public toilet",
+      "b": "Get buried in the uniform of your worst job ever"
+    },
+    {
+      "a": "Become famous for a sex tape",
+      "b": "Become famous for a video of you sobbing over an ex"
+    },
+    {
+      "a": "Know everything your friends say behind your back",
+      "b": "Your friends know everything you say behind theirs"
+    },
+    {
+      "a": "Do five years in prison for something you didn't do",
+      "b": "Nobody ever finds out the bad stuff you actually did"
+    },
+    {
+      "a": "Your partner has a foot fetish",
+      "b": "Your partner has a furry fetish"
+    },
+    {
+      "a": "Never kiss anyone again",
+      "b": "Never get oral again"
+    },
+    {
+      "a": "Spend a night alone in a cemetery",
+      "b": "Spend a night at your ex's place with their new partner"
+    },
+    {
+      "a": "Die on your wedding day",
+      "b": "Die the day you win the lottery"
+    },
+    {
+      "a": "Your in-laws hear you having sex",
+      "b": "You hear your in-laws having sex"
+    },
+    {
+      "a": "Your partner always has bad breath",
+      "b": "Your partner has the stinkiest feet on earth"
+    },
+    {
+      "a": "Wear the same underwear for a week",
+      "b": "Wear a stranger's underwear for a day"
+    },
+    {
+      "a": "Everyone knows your underwear size",
+      "b": "Everyone knows your exact salary"
+    },
+    {
+      "a": "Be remembered as the family drunk",
+      "b": "Be remembered as the one who got married three times"
+    },
+    {
+      "a": "Tattoo your ex's name on yourself",
+      "b": "Tattoo your mother-in-law's face on yourself"
+    },
+    {
+      "a": "Your partner is terrible in bed but perfect at everything else",
+      "b": "Your partner is perfect in bed and unbearable at everything else"
+    },
+    {
+      "a": "Your neighbors record you having sex",
+      "b": "Your boss hears you having sex on a Zoom you forgot to end"
+    },
+    {
+      "a": "Have a friend who always borrows money",
+      "b": "Have a friend who always hooks up with your exes"
+    },
+    {
+      "a": "Sleep with a clown staring at you every night",
+      "b": "Sleep next to your snoring ex every night"
+    },
+    {
+      "a": "Donate your body to science and become the freshman anatomy cadaver",
+      "b": "Get taxidermied and displayed in your family's living room"
+    },
+    {
+      "a": "Have Bad Bunny's voice forever",
+      "b": "Have Danny DeVito's body forever"
+    },
+    {
+      "a": "Sleep with someone who cries the whole time",
+      "b": "Sleep with someone who laughs the whole time"
+    },
+    {
+      "a": "Your texts from 2014 leak",
+      "b": "Your texts from last night leak"
+    },
+    {
+      "a": "Erase an ex from your memory",
+      "b": "Erase yourself from an ex's memory"
+    },
+    {
+      "a": "Sweat beer",
+      "b": "Cry tequila"
+    },
+    {
+      "a": "Never shower for a month",
+      "b": "Never brush your teeth for a month"
+    },
+    {
+      "a": "Spend your last day alive with your family",
+      "b": "Spend it at the best party of your life with strangers"
+    },
+    {
+      "a": "Eat a spoonful of hair",
+      "b": "Lick a subway pole"
+    },
+    {
+      "a": "Your partner confesses they cheated",
+      "b": "Your partner confesses they've always found you boring in bed"
+    },
+    {
+      "a": "Your friends read your teenage diary out loud",
+      "b": "Your friends listen to your drunk voice memos from this year"
+    },
+    {
+      "a": "Get drunk-married to a stranger in Vegas",
+      "b": "Have a church wedding to someone your family picked"
+    },
+    {
+      "a": "Go on a date with your boss",
+      "b": "Go on a date with your best friend's mom or dad"
+    },
+    {
+      "a": "Every orgasm lasts exactly one second",
+      "b": "You can only orgasm by sneezing"
+    },
+    {
+      "a": "Be the only sober one at a party all night",
+      "b": "Be the drunkest one at the company holiday party"
+    },
+    {
+      "a": "Lose a finger",
+      "b": "Lose the ability to taste alcohol"
+    },
+    {
+      "a": "See your parents' sex tape",
+      "b": "Your parents see yours"
+    },
+    {
+      "a": "Have sex with the 80-year-old version of your partner",
+      "b": "Your partner has sex with the 80-year-old version of you"
+    },
+    {
+      "a": "Die with porn open on your phone",
+      "b": "Die with \"how to tell if I'm boring\" as your last search"
+    },
+    {
+      "a": "Tell your crush how you feel in front of everyone",
+      "b": "Your crush reads your journal in private"
+    },
+    {
+      "a": "Your ex sends you nudes every week",
+      "b": "Your boss sends you memes every hour"
+    },
+    {
+      "a": "Wake up with no eyebrows",
+      "b": "Wake up with no front teeth"
+    },
+    {
+      "a": "Your partner is extremely jealous",
+      "b": "Your partner couldn't care less what you do"
+    },
+    {
+      "a": "Lose a hair every time you lie",
+      "b": "Get hiccups for ten minutes every time you lie"
+    },
+    {
+      "a": "Always be a little horny",
+      "b": "Always be a little drunk"
+    },
+    {
+      "a": "Work at a funeral home",
+      "b": "Work at a sex shop"
+    },
+    {
+      "a": "Have a kid with your ex",
+      "b": "Never have kids with anyone"
+    },
+    {
+      "a": "Live in a house where someone died horribly",
+      "b": "Live above a nightclub that's open every night"
+    },
+    {
+      "a": "Your boss sees you on a dating app",
+      "b": "You see your boss on a dating app and you match"
+    },
+    {
+      "a": "Your first kiss with someone gets filmed and goes viral",
+      "b": "Your worst date gets told on a famous podcast"
+    },
+    {
+      "a": "All your exes show up at your wedding",
+      "b": "All your exes show up at your funeral"
+    },
+    {
+      "a": "See every photo of your partner with their exes",
+      "b": "Your partner sees all of yours"
+    },
+    {
+      "a": "Speak in rhyme during sex",
+      "b": "Talk like Siri during sex"
+    },
+    {
+      "a": "Get cheated on and everyone knows but you",
+      "b": "Cheat and everyone knows but your partner"
+    },
+    {
+      "a": "Lose your phone at a party",
+      "b": "Lose your pants at a party"
+    },
+    {
+      "a": "Be a vampire who can only drink your ex's blood",
+      "b": "Be a zombie who can only eat your coworkers' brains"
+    },
+    {
+      "a": "Dance at your grandpa's funeral",
+      "b": "Cry at your ex's wedding"
+    },
+    {
+      "a": "Your parents turn out to be swingers and tell you",
+      "b": "Your parents divorce and start using Tinder"
+    },
+    {
+      "a": "The condom breaks",
+      "b": "Your phone screen breaks"
+    },
+    {
+      "a": "A ghost watches you have sex",
+      "b": "A muted livestream shows your family every time you have sex"
+    },
+    {
+      "a": "Laugh like a hyena",
+      "b": "Moan like a goat"
+    },
+    {
+      "a": "Be best friends with your ex",
+      "b": "Be mortal enemies with your mother-in-law"
+    },
+    {
+      "a": "Lose your memory of the last five years",
+      "b": "Remember every bad date in vivid detail forever"
+    },
+    {
+      "a": "Be remembered for something embarrassing",
+      "b": "Not be remembered at all"
+    },
+    {
+      "a": "Have 20 kids",
+      "b": "Have 20 cats and live alone"
+    },
+    {
+      "a": "Automatically call your mom every time you get drunk",
+      "b": "Automatically call your ex every time you get drunk"
+    },
+    {
+      "a": "Eat gas station sushi every day",
+      "b": "Never eat sushi again"
+    },
+    {
+      "a": "Find out your partner thinks about someone else during sex",
+      "b": "Your partner finds out you do"
+    },
+    {
+      "a": "Never watch porn again",
+      "b": "Never masturbate again"
+    },
+    {
+      "a": "Have your wedding at a funeral home",
+      "b": "Have your funeral at a wedding venue"
+    },
+    {
+      "a": "Throw your own funeral while alive to see who shows up",
+      "b": "Watch your real funeral from the afterlife"
+    },
+    {
+      "a": "Sleep with someone 30 years older",
+      "b": "Sleep with someone who hasn't showered in a week"
+    },
+    {
+      "a": "Your dad is your boss",
+      "b": "Your kid is your boss"
+    },
+    {
+      "a": "Wear a diaper for the whole party",
+      "b": "Wear a wedding dress for the whole party"
+    },
+    {
+      "a": "Your in-laws own your house",
+      "b": "Live in a windowless basement"
+    },
+    {
+      "a": "Everyone knows how many times you masturbated this week",
+      "b": "Everyone knows who you fantasized about"
+    },
+    {
+      "a": "Have a third nipple",
+      "b": "Have a sixth toe"
+    },
+    {
+      "a": "Your \"people I'd sleep with\" list goes public",
+      "b": "Your \"people I hate\" list goes public"
+    },
+    {
+      "a": "Your ex becomes your brother- or sister-in-law",
+      "b": "Your ex becomes your stepparent"
+    },
+    {
+      "a": "Your mom goes on your next date in your place",
+      "b": "You go on a date pretending to be your mom"
+    },
+    {
+      "a": "Get crushed by a vending machine",
+      "b": "Choke on a mint at a wedding"
+    },
+    {
+      "a": "Go to a strip club with your dad",
+      "b": "Go to a sex shop with your mom"
+    },
+    {
+      "a": "Get snored on all night",
+      "b": "Get kicked all night"
+    },
+    {
+      "a": "Your phone reads every incoming text out loud",
+      "b": "Your phone shares your live location with your parents"
+    },
+    {
+      "a": "Know the exact date of your death",
+      "b": "Know the exact date of your partner's death"
+    },
+    {
+      "a": "Never be able to say no to a drink",
+      "b": "Never be able to say yes to a drink"
+    },
+    {
+      "a": "Your partner has a perfect body and zero personality",
+      "b": "Your partner is hilarious and smells terrible"
+    },
+    {
+      "a": "Your exes write your biography",
+      "b": "Your parents write your biography"
+    },
+    {
+      "a": "Have sex in a stuck elevator",
+      "b": "Have sex in a fitting room with cameras"
+    },
+    {
+      "a": "Find your partner in bed with your best friend",
+      "b": "Find your partner in bed with your boss"
+    },
+    {
+      "a": "Unknowingly join a video call with your boss naked",
+      "b": "Accidentally send a nude to the family group chat"
+    },
+    {
+      "a": "Your mom dresses you for life",
+      "b": "Your ex cuts your hair for life"
+    },
+    {
+      "a": "Fly, but only at 5 miles per hour",
+      "b": "Be invisible, but only when you're naked"
+    },
+    {
+      "a": "Go to the ER for something stuck where it shouldn't be",
+      "b": "Go to the ER for a sex injury"
+    },
+    {
+      "a": "Your partner lies to protect you",
+      "b": "Your partner tells you the truth even if it wrecks you"
+    },
+    {
+      "a": "Live without coffee",
+      "b": "Live without alcohol"
+    },
+    {
+      "a": "Live in your worst enemy's body",
+      "b": "Live with your ex's face"
+    },
+    {
+      "a": "Drink a glass of gym sweat",
+      "b": "Eat a stranger's toenail"
+    },
+    {
+      "a": "Your date shows up with their mom",
+      "b": "Your date shows up with their ex"
+    },
+    {
+      "a": "Do a stand-up set at your own funeral (prerecorded)",
+      "b": "Dance at your best friend's"
+    },
+    {
+      "a": "Always be the one who pays",
+      "b": "Always be the one who cleans"
+    },
+    {
+      "a": "Orgasm every time you sneeze",
+      "b": "Sneeze every time you orgasm"
+    },
+    {
+      "a": "Your grandma comes on all your dates",
+      "b": "Your grandma writes all your dating app messages"
+    },
+    {
+      "a": "Your thong or boxers always show",
+      "b": "Your fly is always down"
+    },
+    {
+      "a": "Be a genius and ugly",
+      "b": "Be gorgeous and dumb as a rock"
+    },
+    {
+      "a": "Your ex leaves you millions, plus a love letter you have to read in public",
+      "b": "Get nothing"
+    },
+    {
+      "a": "Spend your honeymoon with your in-laws",
+      "b": "Spend your honeymoon at a highway motel"
+    },
+    {
+      "a": "Only have sex on birthdays",
+      "b": "Only have sex in a Santa costume"
+    },
+    {
+      "a": "Wake up 30 years older one day every month",
+      "b": "Wake up as a golden retriever one day every month"
+    },
+    {
+      "a": "Date someone just like your mom or dad",
+      "b": "Date someone just like you"
+    },
+    {
+      "a": "Get caught stealing toilet paper from work",
+      "b": "Get caught napping in the work bathroom"
+    },
+    {
+      "a": "Cry every time you orgasm",
+      "b": "Laugh hysterically every time you orgasm"
+    },
+    {
+      "a": "Die slipping in the shower",
+      "b": "Die from bad gas station sushi"
+    },
+    {
+      "a": "Your ex invites you to their wedding",
+      "b": "Your ex asks you to be in their wedding party"
+    },
+    {
+      "a": "Get dumped over text",
+      "b": "Get dumped over a karaoke mic"
+    },
+    {
+      "a": "Live in a cult with great food",
+      "b": "Live free and eat only plain rice"
+    },
+    {
+      "a": "Everyone can see your call log",
+      "b": "Everyone can see your bank account"
+    },
+    {
+      "a": "Have your ex as a neighbor for life",
+      "b": "Have your parents as neighbors for life"
+    },
+    {
+      "a": "Be a celebrity's secret lover",
+      "b": "Be the official partner of someone painfully boring"
+    },
+    {
+      "a": "Get caught buying condoms with your old professor in line",
+      "b": "Get caught buying a pregnancy test with your boss in line"
+    },
+    {
+      "a": "Sleep on your ex's couch every night",
+      "b": "Sleep on an airport floor every night"
+    },
+    {
+      "a": "Never use emojis again",
+      "b": "Only communicate in emojis"
+    },
+    {
+      "a": "Have zero-chemistry sex with someone who wants a repeat",
+      "b": "Have insane chemistry with someone who never wants a repeat"
+    },
+    {
+      "a": "Embarrass yourself on national TV",
+      "b": "Embarrass yourself in front of your crush"
+    },
+    {
+      "a": "Your partner owns a life-size doll of you",
+      "b": "Your partner owns a life-size doll of their ex"
+    },
+    {
+      "a": "Plan your worst enemy's funeral",
+      "b": "Your worst enemy plans yours"
+    },
+    {
+      "a": "Fight your best friend over a partner",
+      "b": "Fight your partner over your best friend"
+    },
+    {
+      "a": "Your friends stage an intervention about your dating life",
+      "b": "Your friends stage an intervention about your drinking"
+    },
+    {
+      "a": "Have the worst hangover of your life on your wedding day",
+      "b": "Have diarrhea on your wedding day"
+    },
+    {
+      "a": "Marry your first love",
+      "b": "Marry your most recent hookup"
+    },
+    {
+      "a": "They leave after the first night with no note",
+      "b": "They stay for a week and won't leave"
+    },
+    {
+      "a": "Go completely bald",
+      "b": "Grow fur all over your body like a bear"
+    },
+    {
+      "a": "Burst into opera every time you get mad",
+      "b": "Talk like a pirate every time you flirt"
+    },
+    {
+      "a": "Your aunt spills your worst secrets at Thanksgiving",
+      "b": "Your aunt spills her own sex secrets at Thanksgiving"
+    },
+    {
+      "a": "Live forever, alone",
+      "b": "Die tomorrow surrounded by people who love you"
+    },
+    {
+      "a": "Get buried with your ugliest underwear showing",
+      "b": "Get buried with your drunkest photo in the open casket"
+    },
+    {
+      "a": "Have sex with your ex one last time",
+      "b": "Have one last brutally honest conversation with your ex"
+    },
+    {
+      "a": "Meet your doppelgänger and they're better than you at everything",
+      "b": "Meet your doppelgänger and they're a wanted criminal"
+    },
+    {
+      "a": "Your parents find your sex toy",
+      "b": "Your parents find your secret debt"
+    },
+    {
+      "a": "Be horny forever but unable to touch anyone",
+      "b": "Never feel desire again"
+    },
+    {
+      "a": "Your partner wants sex four times a day",
+      "b": "Your partner wants it once a year"
+    },
+    {
+      "a": "Be the best man or maid of honor at your ex's wedding to your sibling",
+      "b": "Your ex is in your wedding party"
+    },
+    {
+      "a": "Your life is a 24/7 reality show",
+      "b": "Your sex life is a weekly podcast"
+    },
+    {
+      "a": "Wear pajamas to the office for a month",
+      "b": "Wear a swimsuit to the office for a day"
+    },
+    {
+      "a": "Eat a live worm",
+      "b": "Take a shot of fish sauce"
+    },
+    {
+      "a": "Be hot but always smell like fish",
+      "b": "Be ugly but always smell like fresh bread"
+    },
+    {
+      "a": "Get stuck in an elevator with your ex",
+      "b": "Get stuck in an elevator with your mother-in-law"
+    },
+    {
+      "a": "Your friends plan your bachelor or bachelorette party",
+      "b": "Your mom plans it"
+    },
+    {
+      "a": "Be in an open relationship",
+      "b": "Be in a relationship with your in-laws living with you"
+    },
+    {
+      "a": "Lose your virginity again, nerves and all",
+      "b": "Your family watches a video of your first time"
+    },
+    {
+      "a": "Be the only one who didn't know it was a costume party",
+      "b": "Be the only one in costume at a funeral"
+    },
+    {
+      "a": "Your phone yells \"DRUNK!\" every time you text after 1 a.m.",
+      "b": "Your phone holds your texts until you're sober and can review them"
+    },
+    {
+      "a": "The priest reads your texts with your ex at your wedding",
+      "b": "Your ex gives a speech at your wedding"
+    },
+    {
+      "a": "Know you'll be reincarnated as a mosquito",
+      "b": "Know you'll be reincarnated as your ex's dog"
+    },
+    {
+      "a": "Have a threesome with your partner and their ex",
+      "b": "Have a threesome with your partner and your ex"
+    },
+    {
+      "a": "Get fired over a tweet",
+      "b": "Get dumped over a tweet"
+    },
+    {
+      "a": "Have sex but never kiss",
+      "b": "Kiss but never have sex"
+    },
+    {
+      "a": "Be a successful porn star",
+      "b": "Be a failed soap opera actor"
+    },
+    {
+      "a": "Everything you eat tastes like vomit",
+      "b": "Everything you smell smells like feet"
+    },
+    {
+      "a": "Your coffin has a corporate sponsor",
+      "b": "Your tombstone has a QR code to your drunkest photos"
+    },
+    {
+      "a": "Your partner surprises you at work with a mariachi band",
+      "b": "Your partner leaves a cheesy love note in your family group chat"
+    },
+    {
+      "a": "Someone tattoos a dick on your back while you sleep",
+      "b": "Someone shaves half your head while you sleep"
+    },
+    {
+      "a": "Go viral for dancing terribly at a wedding",
+      "b": "Go viral for falling asleep at a funeral"
+    },
+    {
+      "a": "Never fall in love again",
+      "b": "Fall in love with someone new every week"
+    },
+    {
+      "a": "A partner who never says \"I love you\"",
+      "b": "A partner who says it every ten minutes"
+    },
+    {
+      "a": "Be invisible to your family",
+      "b": "Be invisible to your exes"
+    },
+    {
+      "a": "Have your first kiss at 40",
+      "b": "Have kissed every single one of your coworkers"
+    },
+    {
+      "a": "Your partner dresses exactly like you every day",
+      "b": "Your partner dresses exactly like their mom"
+    },
+    {
+      "a": "Get stranded on a desert island with your boss",
+      "b": "Get stranded on a desert island with your ex"
+    },
+    {
+      "a": "Eat a bug",
+      "b": "Eat something someone already chewed"
+    },
+    {
+      "a": "Maintain eye contact through all of sex",
+      "b": "Talk nonstop through all of sex"
+    },
+    {
+      "a": "Be a coroner",
+      "b": "Be a feet-pic influencer"
+    },
+    {
+      "a": "Get chased by paparazzi",
+      "b": "Get chased by your ex"
+    },
+    {
+      "a": "Only your mom sees your nudes",
+      "b": "Your whole hometown sees them but not your mom"
+    },
+    {
+      "a": "Attend every funeral in your city",
+      "b": "Attend every wedding in your city"
+    },
+    {
+      "a": "Your partner knows all your fantasies",
+      "b": "Your partner knows all your debts"
+    },
+    {
+      "a": "Wake up at a stranger's funeral not knowing who died",
+      "b": "Wake up at a wedding not knowing who's getting married"
+    },
+    {
+      "a": "Know what your parents really think of you",
+      "b": "Your parents know what you really think of them"
+    },
+    {
+      "a": "The group reads your searches from this month",
+      "b": "The group reads your texts from this month"
+    },
+    {
+      "a": "Be secretly happy while nobody knows",
+      "b": "Be miserable while everybody envies you"
+    },
+    {
+      "a": "A priest blesses your bed",
+      "b": "Your mother-in-law changes your sheets"
+    },
+    {
+      "a": "Be 15 again knowing everything you know now",
+      "b": "Be 70 knowing everything you know now"
+    },
+    {
+      "a": "Spend a night in jail",
+      "b": "Spend a night at your in-laws'"
+    },
+    {
+      "a": "Confess your worst sin to your whole family",
+      "b": "Hear your parents' worst sin"
+    },
+    {
+      "a": "Always have sex in total silence",
+      "b": "Always have sex with a neighbor banging on the wall"
+    },
+    {
+      "a": "Be the ex everyone trash-talks",
+      "b": "Be the ex nobody remembers"
+    },
+    {
+      "a": "Die leaving debt",
+      "b": "Die leaving a diary full of gossip about your family"
+    },
+    {
+      "a": "Get dumped for an influencer",
+      "b": "Get dumped for a jungle spiritual retreat"
+    },
+    {
+      "a": "Your boss catches you crying in the bathroom",
+      "b": "Your boss catches you belting Britney in the bathroom"
+    },
+    {
+      "a": "Get the giggles at a funeral",
+      "b": "Start sobbing at a bachelor party"
+    },
+    {
+      "a": "Know how all your friends kiss",
+      "b": "Never kiss anyone new again"
+    },
+    {
+      "a": "Your last text before dying is \"lol\"",
+      "b": "Your last text before dying is \"on my way\" when you weren't"
+    },
+    {
+      "a": "Go a week without your phone",
+      "b": "Spend a week with your mom holding your phone"
+    },
+    {
+      "a": "Your partner never wants to go out",
+      "b": "Your partner never wants to come home"
+    },
+    {
+      "a": "Your ugliest tattoo is from a drunk night in Cancún",
+      "b": "Your ugliest tattoo was done by your ex in their kitchen"
+    },
+    {
+      "a": "Get publicly reviewed as the worst lay ever",
+      "b": "Get reviewed as the best lay ever, with a horrible photo attached"
+    },
+    {
+      "a": "Get a massive zit on your wedding day",
+      "b": "Lose a tooth on a first date"
+    },
+    {
+      "a": "Sleep with someone who talks about their ex the whole time",
+      "b": "Sleep with someone who talks about their mom the whole time"
+    },
+    {
+      "a": "People laugh more at your funeral than at your wedding",
+      "b": "People cry more at your wedding than at your funeral"
+    },
+    {
+      "a": "Your cat inherits everything",
+      "b": "Your ex inherits everything"
+    },
+    {
+      "a": "Puke on your crush",
+      "b": "Your crush pukes on you"
+    },
+    {
+      "a": "Get caught lying in a job interview",
+      "b": "Get caught lying on a first date"
+    },
+    {
+      "a": "Your friends learn your real body count",
+      "b": "Your parents learn it"
+    },
+    {
+      "a": "Get turned into compost for a tree",
+      "b": "Have your ashes shot out of a firework at a family barbecue"
+    },
+    {
+      "a": "Your crush sees you puking at a party",
+      "b": "Your crush sees you crying over your ex at the same party"
+    },
+    {
+      "a": "Have a mild hangover forever",
+      "b": "Have a brutal hangover but only once a year"
+    },
+    {
+      "a": "Blow your whole paycheck on one legendary night out",
+      "b": "Save every cent and die without spending it"
+    },
+    {
+      "a": "Be the eternal single at every wedding",
+      "b": "Be the divorced one at every family reunion"
+    },
+    {
+      "a": "Have a first date at a wake",
+      "b": "Have a first date at Sunday mass"
+    },
+    {
+      "a": "Sleep next to someone who drools",
+      "b": "Sleep next to someone who sleep-talks about their ex"
+    },
+    {
+      "a": "Have a threesome and it's awkward",
+      "b": "Never have one and always wonder"
+    },
+    {
+      "a": "Watch your own autopsy",
+      "b": "Watch your own funeral"
+    },
+    {
+      "a": "All your exes start a group chat",
+      "b": "All your exes and your mom start a group chat"
+    },
+    {
+      "a": "Date someone twenty years older and rich",
+      "b": "Date someone your age and broke"
+    },
+    {
+      "a": "Your drunk photos become your LinkedIn photos",
+      "b": "Your LinkedIn photos become your Tinder photos"
+    },
+    {
+      "a": "Your in-laws catch you in a sex shop",
+      "b": "You catch your in-laws in a sex shop"
+    },
+    {
+      "a": "Read your cheesiest love texts out loud at your own wedding",
+      "b": "Your ex reads them at your wedding"
+    },
+    {
+      "a": "Spend Christmas with your ex's family",
+      "b": "Spend Christmas alone in an airport"
+    },
+    {
+      "a": "Your partner runs their life by horoscope",
+      "b": "Your partner is a gym freak who wakes you at 5 a.m."
+    },
+    {
+      "a": "Come back as a ghost haunting your parents' house",
+      "b": "Come back as a ghost haunting your ex's place"
+    },
+    {
+      "a": "Your partner calls you \"daddy\" or \"mommy\" in bed",
+      "b": "Your partner calls you by your full legal name in bed"
+    },
+    {
+      "a": "Share a bed with your ex without touching",
+      "b": "Share a room with your snoring father-in-law"
+    }
+  ]
+}
