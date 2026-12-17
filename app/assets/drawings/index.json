@@ -1,0 +1,527 @@
+[
+ {
+  "id": "octopus",
+  "es": "Pulpo",
+  "en": "Octopus"
+ },
+ {
+  "id": "crab",
+  "es": "Cangrejo",
+  "en": "Crab"
+ },
+ {
+  "id": "snail",
+  "es": "Caracol",
+  "en": "Snail"
+ },
+ {
+  "id": "butterfly",
+  "es": "Mariposa",
+  "en": "Butterfly"
+ },
+ {
+  "id": "turtle",
+  "es": "Tortuga",
+  "en": "Turtle"
+ },
+ {
+  "id": "snake",
+  "es": "Serpiente",
+  "en": "Snake"
+ },
+ {
+  "id": "t_rex",
+  "es": "Dinosaurio",
+  "en": "T-Rex"
+ },
+ {
+  "id": "elephant",
+  "es": "Elefante",
+  "en": "Elephant"
+ },
+ {
+  "id": "giraffe",
+  "es": "Jirafa",
+  "en": "Giraffe"
+ },
+ {
+  "id": "camel",
+  "es": "Camello",
+  "en": "Camel"
+ },
+ {
+  "id": "kangaroo",
+  "es": "Canguro",
+  "en": "Kangaroo"
+ },
+ {
+  "id": "hedgehog",
+  "es": "Erizo",
+  "en": "Hedgehog"
+ },
+ {
+  "id": "bat",
+  "es": "Murciélago",
+  "en": "Bat"
+ },
+ {
+  "id": "owl",
+  "es": "Búho",
+  "en": "Owl"
+ },
+ {
+  "id": "flamingo",
+  "es": "Flamenco",
+  "en": "Flamingo"
+ },
+ {
+  "id": "penguin",
+  "es": "Pingüino",
+  "en": "Penguin"
+ },
+ {
+  "id": "whale",
+  "es": "Ballena",
+  "en": "Whale"
+ },
+ {
+  "id": "shark",
+  "es": "Tiburón",
+  "en": "Shark"
+ },
+ {
+  "id": "crocodile",
+  "es": "Cocodrilo",
+  "en": "Crocodile"
+ },
+ {
+  "id": "frog",
+  "es": "Rana",
+  "en": "Frog"
+ },
+ {
+  "id": "pig",
+  "es": "Cerdo",
+  "en": "Pig"
+ },
+ {
+  "id": "cow",
+  "es": "Vaca",
+  "en": "Cow"
+ },
+ {
+  "id": "unicorn",
+  "es": "Unicornio",
+  "en": "Unicorn"
+ },
+ {
+  "id": "chicken",
+  "es": "Gallina",
+  "en": "Chicken"
+ },
+ {
+  "id": "duck",
+  "es": "Pato",
+  "en": "Duck"
+ },
+ {
+  "id": "monkey",
+  "es": "Mono",
+  "en": "Monkey"
+ },
+ {
+  "id": "sloth",
+  "es": "Perezoso",
+  "en": "Sloth"
+ },
+ {
+  "id": "bee",
+  "es": "Abeja",
+  "en": "Bee"
+ },
+ {
+  "id": "scorpion",
+  "es": "Escorpión",
+  "en": "Scorpion"
+ },
+ {
+  "id": "parrot",
+  "es": "Loro",
+  "en": "Parrot"
+ },
+ {
+  "id": "peacock",
+  "es": "Pavo real",
+  "en": "Peacock"
+ },
+ {
+  "id": "bicycle",
+  "es": "Bicicleta",
+  "en": "Bicycle"
+ },
+ {
+  "id": "scooter",
+  "es": "Moto",
+  "en": "Scooter"
+ },
+ {
+  "id": "locomotive",
+  "es": "Locomotora",
+  "en": "Locomotive"
+ },
+ {
+  "id": "helicopter",
+  "es": "Helicóptero",
+  "en": "Helicopter"
+ },
+ {
+  "id": "rocket",
+  "es": "Cohete",
+  "en": "Rocket"
+ },
+ {
+  "id": "flying_saucer",
+  "es": "Platillo volante",
+  "en": "Flying saucer"
+ },
+ {
+  "id": "sailboat",
+  "es": "Velero",
+  "en": "Sailboat"
+ },
+ {
+  "id": "tractor",
+  "es": "Tractor",
+  "en": "Tractor"
+ },
+ {
+  "id": "castle",
+  "es": "Castillo",
+  "en": "Castle"
+ },
+ {
+  "id": "statue_of_liberty",
+  "es": "Estatua de la Libertad",
+  "en": "Statue of Liberty"
+ },
+ {
+  "id": "house",
+  "es": "Casa",
+  "en": "House"
+ },
+ {
+  "id": "tent",
+  "es": "Tienda de campaña",
+  "en": "Tent"
+ },
+ {
+  "id": "ferris_wheel",
+  "es": "Noria",
+  "en": "Ferris wheel"
+ },
+ {
+  "id": "volcano",
+  "es": "Volcán",
+  "en": "Volcano"
+ },
+ {
+  "id": "moai",
+  "es": "Moai",
+  "en": "Moai"
+ },
+ {
+  "id": "guitar",
+  "es": "Guitarra",
+  "en": "Guitar"
+ },
+ {
+  "id": "trumpet",
+  "es": "Trompeta",
+  "en": "Trumpet"
+ },
+ {
+  "id": "drum",
+  "es": "Tambor",
+  "en": "Drum"
+ },
+ {
+  "id": "violin",
+  "es": "Violín",
+  "en": "Violin"
+ },
+ {
+  "id": "camera",
+  "es": "Cámara",
+  "en": "Camera"
+ },
+ {
+  "id": "telescope",
+  "es": "Telescopio",
+  "en": "Telescope"
+ },
+ {
+  "id": "fire_extinguisher",
+  "es": "Extintor",
+  "en": "Fire extinguisher"
+ },
+ {
+  "id": "axe",
+  "es": "Hacha",
+  "en": "Axe"
+ },
+ {
+  "id": "magnet",
+  "es": "Imán",
+  "en": "Magnet"
+ },
+ {
+  "id": "anchor",
+  "es": "Ancla",
+  "en": "Anchor"
+ },
+ {
+  "id": "bomb",
+  "es": "Bomba",
+  "en": "Bomb"
+ },
+ {
+  "id": "chair",
+  "es": "Silla",
+  "en": "Chair"
+ },
+ {
+  "id": "bathtub",
+  "es": "Bañera",
+  "en": "Bathtub"
+ },
+ {
+  "id": "toilet",
+  "es": "Inodoro",
+  "en": "Toilet"
+ },
+ {
+  "id": "teddy_bear",
+  "es": "Osito de peluche",
+  "en": "Teddy bear"
+ },
+ {
+  "id": "top_hat",
+  "es": "Sombrero de copa",
+  "en": "Top hat"
+ },
+ {
+  "id": "crown",
+  "es": "Corona",
+  "en": "Crown"
+ },
+ {
+  "id": "bikini",
+  "es": "Bikini",
+  "en": "Bikini"
+ },
+ {
+  "id": "alarm_clock",
+  "es": "Despertador",
+  "en": "Alarm clock"
+ },
+ {
+  "id": "light_bulb",
+  "es": "Bombilla",
+  "en": "Light bulb"
+ },
+ {
+  "id": "candle",
+  "es": "Vela",
+  "en": "Candle"
+ },
+ {
+  "id": "firecracker",
+  "es": "Petardo",
+  "en": "Firecracker"
+ },
+ {
+  "id": "hamburger",
+  "es": "Hamburguesa",
+  "en": "Hamburger"
+ },
+ {
+  "id": "pizza",
+  "es": "Pizza",
+  "en": "Pizza"
+ },
+ {
+  "id": "hot_dog",
+  "es": "Perrito caliente",
+  "en": "Hot dog"
+ },
+ {
+  "id": "taco",
+  "es": "Taco",
+  "en": "Taco"
+ },
+ {
+  "id": "ice_cream",
+  "es": "Helado",
+  "en": "Ice cream"
+ },
+ {
+  "id": "doughnut",
+  "es": "Dona",
+  "en": "Doughnut"
+ },
+ {
+  "id": "cake",
+  "es": "Pastel",
+  "en": "Cake"
+ },
+ {
+  "id": "wine_glass",
+  "es": "Copa de vino",
+  "en": "Wine glass"
+ },
+ {
+  "id": "beer",
+  "es": "Cerveza",
+  "en": "Beer"
+ },
+ {
+  "id": "mushroom",
+  "es": "Hongo",
+  "en": "Mushroom"
+ },
+ {
+  "id": "cactus",
+  "es": "Cactus",
+  "en": "Cactus"
+ },
+ {
+  "id": "palm_tree",
+  "es": "Palmera",
+  "en": "Palm tree"
+ },
+ {
+  "id": "sunflower",
+  "es": "Girasol",
+  "en": "Sunflower"
+ },
+ {
+  "id": "pineapple",
+  "es": "Piña",
+  "en": "Pineapple"
+ },
+ {
+  "id": "snowman",
+  "es": "Muñeco de nieve",
+  "en": "Snowman"
+ },
+ {
+  "id": "mermaid",
+  "es": "Sirena",
+  "en": "Mermaid"
+ },
+ {
+  "id": "vampire",
+  "es": "Vampiro",
+  "en": "Vampire"
+ },
+ {
+  "id": "zombie",
+  "es": "Zombi",
+  "en": "Zombie"
+ },
+ {
+  "id": "skull",
+  "es": "Calavera",
+  "en": "Skull"
+ },
+ {
+  "id": "ghost",
+  "es": "Fantasma",
+  "en": "Ghost"
+ },
+ {
+  "id": "alien",
+  "es": "Alien",
+  "en": "Alien"
+ },
+ {
+  "id": "robot",
+  "es": "Robot",
+  "en": "Robot"
+ },
+ {
+  "id": "tooth",
+  "es": "Diente",
+  "en": "Tooth"
+ },
+ {
+  "id": "brain",
+  "es": "Cerebro",
+  "en": "Brain"
+ },
+ {
+  "id": "poop",
+  "es": "Caca",
+  "en": "Poop"
+ },
+ {
+  "id": "eggplant",
+  "es": "Berenjena",
+  "en": "Eggplant"
+ },
+ {
+  "id": "peach",
+  "es": "Melocotón",
+  "en": "Peach"
+ },
+ {
+  "id": "headstone",
+  "es": "Lápida",
+  "en": "Headstone"
+ },
+ {
+  "id": "coffin",
+  "es": "Ataúd",
+  "en": "Coffin"
+ },
+ {
+  "id": "bone",
+  "es": "Hueso",
+  "en": "Bone"
+ },
+ {
+  "id": "water_pistol",
+  "es": "Pistola de agua",
+  "en": "Water pistol"
+ },
+ {
+  "id": "mouse_trap",
+  "es": "Ratonera",
+  "en": "Mouse trap"
+ },
+ {
+  "id": "toilet_paper",
+  "es": "Papel higiénico",
+  "en": "Toilet paper"
+ },
+ {
+  "id": "boxing_glove",
+  "es": "Guante de boxeo",
+  "en": "Boxing glove"
+ },
+ {
+  "id": "trophy",
+  "es": "Trofeo",
+  "en": "Trophy"
+ },
+ {
+  "id": "skateboard",
+  "es": "Patineta",
+  "en": "Skateboard"
+ },
+ {
+  "id": "parachute",
+  "es": "Paracaídas",
+  "en": "Parachute"
+ }
+]

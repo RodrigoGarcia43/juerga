@@ -23,6 +23,13 @@ const Strings _s = {
     'noCategories': 'Elige al menos una categoría',
     'mode': 'Modo',
     'passed': 'Pasada',
+    'difficulty': 'Dificultad',
+    'diff_easy': 'Fácil (una palabra)',
+    'diff_medium': 'Media (2 o 3 palabras)',
+    'diff_hard': 'Difícil (frases largas)',
+    'allowPass': 'Se puede pasar',
+    'allowPassDesc': 'Si está apagado, hay que actuar cada palabra hasta que la adivinen',
+    'noWords': 'No hay palabras con esa combinación',
   },
   'en': {
     'startTurn': 'Start turn',
@@ -37,6 +44,13 @@ const Strings _s = {
     'noCategories': 'Pick at least one category',
     'mode': 'Mode',
     'passed': 'Passed',
+    'difficulty': 'Difficulty',
+    'diff_easy': 'Easy (one word)',
+    'diff_medium': 'Medium (2 or 3 words)',
+    'diff_hard': 'Hard (long phrases)',
+    'allowPass': 'Passing allowed',
+    'allowPassDesc': 'If off, you must act out every word until they get it',
+    'noWords': 'No words for that combination',
   },
 };
 
@@ -64,7 +78,9 @@ class TurnArgs {
   final WordItem Function() draw;
   final Color color;
   final String? teamLabel;
+  final bool allowPass;
   const TurnArgs({
+    this.allowPass = true,
     required this.actor,
     required this.guessers,
     required this.individual,
@@ -82,9 +98,13 @@ class WordTurnGame extends StatefulWidget {
   final bool needsGuesser;
   final bool hasForbidden;
   final bool privateTurn;
+  final bool hasDifficulty;
+  final bool hasPassOption;
   final Widget Function(TurnArgs) turnBuilder;
   const WordTurnGame({
     super.key,
+    this.hasDifficulty = false,
+    this.hasPassOption = false,
     required this.gameId,
     required this.contentFile,
     required this.hasCategories,
@@ -107,6 +127,8 @@ class _WordTurnGameState extends State<WordTurnGame> {
   List<WordItem> cards = [];
   Set<String> selected = {};
   int seconds = 60;
+  Set<String> diffs = {'easy', 'medium', 'hard'};
+  bool allowPass = true;
   bool teamsMode = false;
   int numTeams = 2;
   List<Player> order = [];
@@ -129,6 +151,9 @@ class _WordTurnGameState extends State<WordTurnGame> {
     turnIdx = order.isEmpty ? 0 : rng.nextInt(order.length);
     final cfg = context.read<AppState>().configFor(widget.gameId);
     seconds = cfg['time'] ?? 60;
+    diffs = ((cfg['diffs'] as List?)?.cast<String>().toSet() ?? {'easy', 'medium', 'hard'});
+    if (diffs.isEmpty) diffs = {'easy', 'medium', 'hard'};
+    allowPass = cfg['allowPass'] ?? true;
     teamsMode = (cfg['teams'] ?? false) && canTeams;
     numTeams = ((cfg['numTeams'] ?? 2) as int).clamp(2, maxTeams);
     teams = makeTeams(order, numTeams);
@@ -151,8 +176,34 @@ class _WordTurnGameState extends State<WordTurnGame> {
     if (mounted) setState(() => phase = _Phase.config);
   }
 
+  /// Dificultad por número de palabras: 1 fácil, 2-3 media, 4 o más difícil.
+  static String difficultyOf(String text) {
+    final n = text.trim().split(RegExp(r'\s+')).length;
+    return n <= 1 ? 'easy' : (n <= 3 ? 'medium' : 'hard');
+  }
+
+  /// Índices permitidos por categoría según la dificultad elegida.
+  Map<String, List<int>> get _allowed => {
+        for (final c in cats)
+          if (selected.contains(c.id))
+            c.id: [
+              for (var i = 0; i < c.words.length; i++)
+                if (!widget.hasDifficulty || diffs.contains(difficultyOf(c.words[i]))) i
+            ],
+      };
+
+  bool get _hasWords => !widget.hasCategories || _allowed.values.any((l) => l.isNotEmpty);
+
   WordItem _draw() {
     final state = context.read<AppState>();
+    if (widget.hasCategories && widget.hasDifficulty) {
+      final byId = {for (final c in cats) c.id: c};
+      final allowed = _allowed..removeWhere((_, l) => l.isEmpty);
+      final key = '${widget.gameId}:${(diffs.toList()..sort()).join('+')}';
+      final (catId, j) = state.drawFromCategories(key, {for (final e in allowed.entries) e.key: e.value.length});
+      final c = byId[catId]!;
+      return WordItem(c.words[allowed[catId]![j]], category: '${c.icon} ${c.name}');
+    }
     if (widget.hasCategories) {
       final byId = {for (final c in cats) c.id: c};
       final (catId, i) = state.drawFromCategories(widget.gameId, {
@@ -177,6 +228,8 @@ class _WordTurnGameState extends State<WordTurnGame> {
     context.read<AppState>().saveConfig(widget.gameId, {
       'cats': selected.toList(),
       'time': seconds,
+      'diffs': diffs.toList(),
+      'allowPass': allowPass,
       'teams': teamsMode,
       'numTeams': numTeams,
     });
@@ -198,6 +251,7 @@ class _WordTurnGameState extends State<WordTurnGame> {
       draw: _draw,
       color: teamsMode ? C.teamColors[teamIdx % 4] : C.pink,
       teamLabel: teamsMode ? tr('teamN', {'n': teamIdx + 1}) : null,
+      allowPass: !widget.hasPassOption || allowPass,
     );
     final res = await Navigator.of(context).push<List<TurnEntry>>(
       MaterialPageRoute(builder: (_) => widget.turnBuilder(args)),
@@ -289,11 +343,35 @@ class _WordTurnGameState extends State<WordTurnGame> {
             ),
           ChoiceRow<int>(
             label: tr('time'),
-            options: const [30, 45, 60, 90, 120],
+            options: const [30, 45, 60, 90, 120, 180, 240, 300],
             value: seconds,
-            labelOf: (v) => tr('seconds', {'n': v}),
+            labelOf: (v) => v >= 120 && v % 60 == 0 ? '${v ~/ 60} min' : tr('seconds', {'n': v}),
             onChanged: (v) => setState(() => seconds = v),
           ),
+          if (widget.hasDifficulty) ...[
+            Text(trg(_s, 'difficulty'), style: display(18, color: C.muted)),
+            const SizedBox(height: 6),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final d in const ['easy', 'medium', 'hard'])
+                FilterChip(
+                  label: Text(trg(_s, 'diff_$d')),
+                  selected: diffs.contains(d),
+                  onSelected: (v) => setState(() {
+                    final n = {...diffs};
+                    v ? n.add(d) : n.remove(d);
+                    if (n.isNotEmpty) diffs = n;
+                  }),
+                ),
+            ]),
+            const SizedBox(height: 8),
+          ],
+          if (widget.hasPassOption)
+            SwitchRow(
+              label: trg(_s, 'allowPass'),
+              desc: trg(_s, 'allowPassDesc'),
+              value: allowPass,
+              onChanged: (v) => setState(() => allowPass = v),
+            ),
           if (canTeams) ...[
             ChoiceRow<bool>(
               label: trg(_s, 'mode'),
@@ -323,8 +401,12 @@ class _WordTurnGameState extends State<WordTurnGame> {
         child: SizedBox(
           width: double.infinity,
           child: FilledButton(
-            onPressed: widget.hasCategories && selected.isEmpty ? null : _start,
-            child: Text(widget.hasCategories && selected.isEmpty ? trg(_s, 'noCategories') : tr('start')),
+            onPressed: widget.hasCategories && (selected.isEmpty || !_hasWords) ? null : _start,
+            child: Text(widget.hasCategories && selected.isEmpty
+                ? trg(_s, 'noCategories')
+                : !_hasWords
+                    ? trg(_s, 'noWords')
+                    : tr('start')),
           ),
         ),
       ),
@@ -607,12 +689,13 @@ class _CardTurnState extends State<CardTurn> {
                   color: C.green),
               const SizedBox(height: 12),
               Row(children: [
-                Expanded(
-                  child: OutlinedButton.icon(
-                      onPressed: _pass, icon: const Icon(Icons.skip_next_rounded), label: Text(tr('pass'))),
-                ),
+                if (widget.args.allowPass)
+                  Expanded(
+                    child: OutlinedButton.icon(
+                        onPressed: _pass, icon: const Icon(Icons.skip_next_rounded), label: Text(tr('pass'))),
+                  ),
                 if (widget.showForbidden) ...[
-                  const SizedBox(width: 8),
+                  if (widget.args.allowPass) const SizedBox(width: 8),
                   Expanded(
                     child: FilledButton.icon(
                       style: FilledButton.styleFrom(backgroundColor: C.red),

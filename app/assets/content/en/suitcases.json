@@ -1,0 +1,6871 @@
+{
+  "scenarios": [
+    {
+      "goal": "Defend yourself from Thanos",
+      "icon": "🧤",
+      "rounds": [
+        {
+          "name": "Weapon",
+          "options": [
+            {
+              "name": "Your mom's flip-flop",
+              "desc": "Never misses, never forgives"
+            },
+            {
+              "name": "Mjolnir",
+              "desc": "Only works if you're worthy, so good luck"
+            },
+            {
+              "name": "A spork",
+              "desc": "Half spoon, half fork, zero threat"
+            },
+            {
+              "name": "An ex's restraining order",
+              "desc": "Legally he has to stay 500 feet away"
+            },
+            {
+              "name": "A leaf blower",
+              "desc": "Blows the dust right back at him"
+            },
+            {
+              "name": "A nuclear briefcase",
+              "desc": "You don't know the code but he doesn't know that"
+            },
+            {
+              "name": "A pool noodle",
+              "desc": "Bonk"
+            },
+            {
+              "name": "A lightsaber with a dying battery",
+              "desc": "Flickers like a strip club sign"
+            },
+            {
+              "name": "A really strongly worded Yelp review",
+              "desc": "One star, would not get snapped again"
+            },
+            {
+              "name": "A rubber chicken",
+              "desc": "Emotional damage only"
+            }
+          ]
+        },
+        {
+          "name": "Sidekick",
+          "options": [
+            {
+              "name": "Your drunk uncle",
+              "desc": "Has fought worse at Thanksgiving"
+            },
+            {
+              "name": "Iron Man, alive somehow",
+              "desc": "He's sober and he's pissed"
+            },
+            {
+              "name": "Ant-Man",
+              "desc": "Has a very specific plan involving Thanos's butt"
+            },
+            {
+              "name": "A golden retriever",
+              "desc": "Will love Thanos to death, literally not at all"
+            },
+            {
+              "name": "Your therapist",
+              "desc": "Will ask Thanos how the snapping makes him feel"
+            },
+            {
+              "name": "Gordon Ramsay",
+              "desc": "Yells until Thanos cries into his gauntlet"
+            },
+            {
+              "name": "A Twitter mob",
+              "desc": "Will cancel him in under an hour"
+            },
+            {
+              "name": "John Wick",
+              "desc": "Thanos touched his dog. Bad idea"
+            },
+            {
+              "name": "A mime",
+              "desc": "Pretends to be trapped in a box. Is actually trapped"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Shows up, makes it about them"
+            }
+          ]
+        },
+        {
+          "name": "Superpower",
+          "options": [
+            {
+              "name": "Time rewind, 10 seconds",
+              "desc": "Just enough to undo your mistakes, not your life choices"
+            },
+            {
+              "name": "Super strength",
+              "desc": "Punch a purple grape into jelly"
+            },
+            {
+              "name": "Invisibility, but only when nobody's looking",
+              "desc": "Basically useless"
+            },
+            {
+              "name": "Talking to ants",
+              "desc": "Thousands of tiny allies"
+            },
+            {
+              "name": "Flight",
+              "desc": "Run away but in style"
+            },
+            {
+              "name": "Teleporting to any Olive Garden",
+              "desc": "Unlimited breadsticks, zero tactical value"
+            },
+            {
+              "name": "Making anyone horny",
+              "desc": "Thanos gets distracted. Everyone gets uncomfortable"
+            },
+            {
+              "name": "Immortality",
+              "desc": "You'll survive. Alone. Forever"
+            },
+            {
+              "name": "Perfect aim",
+              "desc": "Every throw is a headshot"
+            },
+            {
+              "name": "Turning into a couch",
+              "desc": "Comfy hiding spot"
+            }
+          ]
+        },
+        {
+          "name": "Wild Card",
+          "options": [
+            {
+              "name": "The Infinity Gauntlet's receipt",
+              "desc": "Return it within 30 days"
+            },
+            {
+              "name": "Gamora's phone number",
+              "desc": "Some emotional leverage"
+            },
+            {
+              "name": "A pack of cigarettes",
+              "desc": "Calms your nerves before death"
+            },
+            {
+              "name": "The Avengers group chat",
+              "desc": "Mostly memes but they'd show up"
+            },
+            {
+              "name": "A Costco membership",
+              "desc": "Infinite snacks for the siege"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Sue him for genocide"
+            },
+            {
+              "name": "A wet floor sign",
+              "desc": "He slips, cracks his giant chin"
+            },
+            {
+              "name": "Infinite Wi-Fi",
+              "desc": "Stream your own death live"
+            },
+            {
+              "name": "A bag of Doritos",
+              "desc": "Purple dust is going to match the cheese dust"
+            },
+            {
+              "name": "Thanos's mom's number",
+              "desc": "Instant behavioral correction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a zombie apocalypse",
+      "icon": "🧟",
+      "rounds": [
+        {
+          "name": "Shelter",
+          "options": [
+            {
+              "name": "A Costco",
+              "desc": "Infinite toilet paper and rotisserie chicken"
+            },
+            {
+              "name": "A nuclear bunker",
+              "desc": "Safe, dark and full of canned beans"
+            },
+            {
+              "name": "Your ex's apartment",
+              "desc": "You still have a key. That's the scariest part"
+            },
+            {
+              "name": "A prison",
+              "desc": "Built to keep people in, works the other way too"
+            },
+            {
+              "name": "A Walmart at 3am",
+              "desc": "The zombies are indistinguishable from the regulars"
+            },
+            {
+              "name": "An IKEA",
+              "desc": "Zombies get lost, so do you"
+            },
+            {
+              "name": "A tent",
+              "desc": "Zippers are not zombie proof"
+            },
+            {
+              "name": "A cruise ship",
+              "desc": "Floating safety or a floating buffet of norovirus"
+            },
+            {
+              "name": "A treehouse",
+              "desc": "Zombies can't climb. Your knees can't either"
+            },
+            {
+              "name": "A funeral home",
+              "desc": "Bodies already stacked, very on theme"
+            }
+          ]
+        },
+        {
+          "name": "Weapon",
+          "options": [
+            {
+              "name": "A katana",
+              "desc": "Clean, elegant, you have zero training"
+            },
+            {
+              "name": "A shotgun with 3 shells",
+              "desc": "Make them count"
+            },
+            {
+              "name": "A selfie stick",
+              "desc": "Good reach, terrible damage"
+            },
+            {
+              "name": "A chainsaw",
+              "desc": "Loud, effective, eats gas like crazy"
+            },
+            {
+              "name": "A cast iron skillet",
+              "desc": "Bonk and also breakfast"
+            },
+            {
+              "name": "A baseball bat with nails",
+              "desc": "Classic for a reason"
+            },
+            {
+              "name": "A bag of Legos",
+              "desc": "Throw them on the floor and wait"
+            },
+            {
+              "name": "A crossbow",
+              "desc": "Silent and very Daryl"
+            },
+            {
+              "name": "A vape",
+              "desc": "Fog machine for escaping"
+            },
+            {
+              "name": "A Bible",
+              "desc": "Zombies don't care but it feels nice"
+            }
+          ]
+        },
+        {
+          "name": "Partner",
+          "options": [
+            {
+              "name": "A Navy SEAL",
+              "desc": "Knows how to kill with a spoon"
+            },
+            {
+              "name": "Your grandma",
+              "desc": "Survived a war already, she's not impressed"
+            },
+            {
+              "name": "A paramedic",
+              "desc": "Can tell if that bite is serious"
+            },
+            {
+              "name": "A TikTok influencer",
+              "desc": "Will film you dying for views"
+            },
+            {
+              "name": "A farmer",
+              "desc": "Knows how to grow food and shoot"
+            },
+            {
+              "name": "A personal trainer",
+              "desc": "You'll be in shape but miserable"
+            },
+            {
+              "name": "A cat",
+              "desc": "Zero help, extreme judgment"
+            },
+            {
+              "name": "A plumber",
+              "desc": "Can open any pipe, any door"
+            },
+            {
+              "name": "A guy who's seen every zombie movie",
+              "desc": "Annoying but technically an expert"
+            },
+            {
+              "name": "Your boss",
+              "desc": "Will still ask for status updates"
+            }
+          ]
+        },
+        {
+          "name": "Vehicle",
+          "options": [
+            {
+              "name": "Armored truck",
+              "desc": "Basically a tank with cash in the back"
+            },
+            {
+              "name": "A school bus",
+              "desc": "Fits the whole group, terrible on gas"
+            },
+            {
+              "name": "Electric scooter",
+              "desc": "12 minutes of battery"
+            },
+            {
+              "name": "Monster truck",
+              "desc": "Crushes zombies, crushes stealth too"
+            },
+            {
+              "name": "A horse",
+              "desc": "Self refueling, self pooping"
+            },
+            {
+              "name": "A Prius",
+              "desc": "Silent and the zombies respect the mileage"
+            },
+            {
+              "name": "A canoe",
+              "desc": "Zombies can't swim, probably"
+            },
+            {
+              "name": "Ice cream truck",
+              "desc": "The music attracts the entire horde"
+            },
+            {
+              "name": "A golf cart",
+              "desc": "Retirement community energy"
+            },
+            {
+              "name": "A helicopter you can't fly",
+              "desc": "Optimism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win the custody battle for the dog",
+      "icon": "🐶",
+      "rounds": [
+        {
+          "name": "Lawyer",
+          "options": [
+            {
+              "name": "Saul Goodman",
+              "desc": "Will win, will ruin your life"
+            },
+            {
+              "name": "A shark from a billboard",
+              "desc": "Gets results, has a jingle"
+            },
+            {
+              "name": "Your cousin who did one semester of law",
+              "desc": "Confident and wrong"
+            },
+            {
+              "name": "A chatbot",
+              "desc": "Cites cases that don't exist"
+            },
+            {
+              "name": "Judge Judy, retired",
+              "desc": "Knows every trick"
+            },
+            {
+              "name": "A public defender who slept 2 hours",
+              "desc": "Doing their best"
+            },
+            {
+              "name": "The Kardashians' lawyer",
+              "desc": "Has handled worse divorces"
+            },
+            {
+              "name": "A guy who went to law school with the judge",
+              "desc": "Golf buddies"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Not a lawyer, extremely persuasive"
+            },
+            {
+              "name": "A paralegal named Brenda",
+              "desc": "Knows where all the bodies are buried"
+            }
+          ]
+        },
+        {
+          "name": "Evidence",
+          "options": [
+            {
+              "name": "Photos of your ex at a dog-unfriendly bar",
+              "desc": "Damning"
+            },
+            {
+              "name": "Vet records with your name on every visit",
+              "desc": "Proof of commitment"
+            },
+            {
+              "name": "The dog's diary",
+              "desc": "Inadmissible but heartbreaking"
+            },
+            {
+              "name": "A video of the dog ignoring your ex",
+              "desc": "Brutal"
+            },
+            {
+              "name": "Receipts for the fancy kibble",
+              "desc": "You spent 80 bucks a bag"
+            },
+            {
+              "name": "Your ex's tweets about cats",
+              "desc": "Traitor"
+            },
+            {
+              "name": "A sworn statement from the neighbor",
+              "desc": "She hates your ex more than you do"
+            },
+            {
+              "name": "The dog's Instagram, managed by you",
+              "desc": "40k followers"
+            },
+            {
+              "name": "A recording of your ex saying \"it's just a dog\"",
+              "desc": "Case closed"
+            },
+            {
+              "name": "A crayon drawing of you and the dog",
+              "desc": "Emotional, not legal"
+            }
+          ]
+        },
+        {
+          "name": "Bribe for the dog",
+          "options": [
+            {
+              "name": "Bacon",
+              "desc": "Unbeatable"
+            },
+            {
+              "name": "A tennis ball",
+              "desc": "Classic"
+            },
+            {
+              "name": "Peanut butter on your face",
+              "desc": "Undignified but effective"
+            },
+            {
+              "name": "A squeaky toy",
+              "desc": "Pure chaos"
+            },
+            {
+              "name": "The mailman's leg",
+              "desc": "It's what he really wants"
+            },
+            {
+              "name": "An empty cardboard box",
+              "desc": "Wrong animal"
+            },
+            {
+              "name": "A belly rub",
+              "desc": "Instant loyalty"
+            },
+            {
+              "name": "Your ex's slipper",
+              "desc": "The forbidden snack"
+            },
+            {
+              "name": "A cheese slice",
+              "desc": "Will betray anyone for it"
+            },
+            {
+              "name": "A vacuum cleaner",
+              "desc": "Wrong move, dog hates it"
+            }
+          ]
+        },
+        {
+          "name": "Closing argument",
+          "options": [
+            {
+              "name": "\"He sleeps on my side of the bed\"",
+              "desc": "Intimate and true"
+            },
+            {
+              "name": "A song you wrote about the dog",
+              "desc": "Judge cries or laughs"
+            },
+            {
+              "name": "Crying hysterically",
+              "desc": "Risky"
+            },
+            {
+              "name": "Showing your ex's Tinder bio",
+              "desc": "\"Not looking for responsibilities\""
+            },
+            {
+              "name": "\"I'll take the dog, you keep the kids\"",
+              "desc": "Shocking but efficient"
+            },
+            {
+              "name": "PowerPoint with 40 slides",
+              "desc": "Thorough"
+            },
+            {
+              "name": "Letting the dog choose",
+              "desc": "Fair and terrifying"
+            },
+            {
+              "name": "Quoting Marley & Me",
+              "desc": "Everybody's crying now"
+            },
+            {
+              "name": "Barking",
+              "desc": "Contempt of court"
+            },
+            {
+              "name": "\"I know where the dog buried the evidence\"",
+              "desc": "Mysterious"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Get out of a wedding you're the groom at",
+      "icon": "💍",
+      "rounds": [
+        {
+          "name": "Excuse",
+          "options": [
+            {
+              "name": "Food poisoning",
+              "desc": "Classic, disgusting, believable"
+            },
+            {
+              "name": "\"I'm gay\"",
+              "desc": "Bold move if you're not"
+            },
+            {
+              "name": "Faking your death",
+              "desc": "Requires commitment"
+            },
+            {
+              "name": "Fake military deployment",
+              "desc": "You've never seen a gun"
+            },
+            {
+              "name": "\"My ex is pregnant\"",
+              "desc": "Ends the wedding and three friendships"
+            },
+            {
+              "name": "Alien abduction",
+              "desc": "Nobody's buying it"
+            },
+            {
+              "name": "Witness protection",
+              "desc": "Very dramatic exit"
+            },
+            {
+              "name": "Calling in the bomb squad",
+              "desc": "That's a felony, buddy"
+            },
+            {
+              "name": "\"I found God\"",
+              "desc": "Become a monk tonight"
+            },
+            {
+              "name": "\"I'm already married\"",
+              "desc": "Las Vegas strikes back"
+            }
+          ]
+        },
+        {
+          "name": "Escape route",
+          "options": [
+            {
+              "name": "The church bathroom window",
+              "desc": "Small, but you're desperate"
+            },
+            {
+              "name": "A horse from the photo shoot",
+              "desc": "Ride into the sunset"
+            },
+            {
+              "name": "The limo",
+              "desc": "Driver has questions"
+            },
+            {
+              "name": "Hiding inside the cake",
+              "desc": "Wait for it to be cut"
+            },
+            {
+              "name": "Zip line from the bell tower",
+              "desc": "Nobody knows why it's there"
+            },
+            {
+              "name": "The getaway car of your best man",
+              "desc": "He's drunk"
+            },
+            {
+              "name": "Walking out the front door",
+              "desc": "Brave, stupid"
+            },
+            {
+              "name": "A hot air balloon",
+              "desc": "Slowest escape in history"
+            },
+            {
+              "name": "Pretending to be the caterer",
+              "desc": "Grab a tray and leave"
+            },
+            {
+              "name": "Under the bride's dress",
+              "desc": "Absolutely not"
+            }
+          ]
+        },
+        {
+          "name": "Accomplice",
+          "options": [
+            {
+              "name": "Your best man",
+              "desc": "Has wanted this for years"
+            },
+            {
+              "name": "The priest",
+              "desc": "Has seen worse"
+            },
+            {
+              "name": "The bride's dad",
+              "desc": "Never liked you anyway"
+            },
+            {
+              "name": "Your grandma",
+              "desc": "Will cause a medical distraction"
+            },
+            {
+              "name": "The DJ",
+              "desc": "Plays a song so loud nobody notices you leave"
+            },
+            {
+              "name": "The flower girl",
+              "desc": "Too young, too chaotic"
+            },
+            {
+              "name": "Your mother in law",
+              "desc": "Will help, then tell everyone"
+            },
+            {
+              "name": "A random drunk guest",
+              "desc": "Has no idea who you are"
+            },
+            {
+              "name": "The wedding planner",
+              "desc": "Already has a Plan B for this"
+            },
+            {
+              "name": "Your ex, who crashed the wedding",
+              "desc": "Has a car running outside"
+            }
+          ]
+        },
+        {
+          "name": "New life",
+          "options": [
+            {
+              "name": "Fishing village in Alaska",
+              "desc": "Nobody will find you"
+            },
+            {
+              "name": "Change your name to Kevin",
+              "desc": "Kevins are invisible"
+            },
+            {
+              "name": "Join a cult",
+              "desc": "Free housing"
+            },
+            {
+              "name": "Become a monk in Tibet",
+              "desc": "Bald and at peace"
+            },
+            {
+              "name": "Work at a ski resort",
+              "desc": "Hot chocolate forever"
+            },
+            {
+              "name": "Move back with your parents",
+              "desc": "You escaped one prison for another"
+            },
+            {
+              "name": "OnlyFans",
+              "desc": "Pay the debt of the canceled wedding"
+            },
+            {
+              "name": "Become a pirate",
+              "desc": "Eyepatch included"
+            },
+            {
+              "name": "Cruise ship lounge singer",
+              "desc": "Never on land again"
+            },
+            {
+              "name": "Florida",
+              "desc": "Nobody asks questions there"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive your first day in prison",
+      "icon": "⛓️",
+      "rounds": [
+        {
+          "name": "Crime you claim",
+          "options": [
+            {
+              "name": "Murder",
+              "desc": "Instant respect"
+            },
+            {
+              "name": "Tax evasion",
+              "desc": "They'll think you're rich"
+            },
+            {
+              "name": "Stealing a cat",
+              "desc": "Mockery forever"
+            },
+            {
+              "name": "Hacking the Pentagon",
+              "desc": "Nerds won't protect you"
+            },
+            {
+              "name": "Bank robbery",
+              "desc": "Classic cred"
+            },
+            {
+              "name": "Public urination",
+              "desc": "Nobody will even look at you"
+            },
+            {
+              "name": "Hitting a mime",
+              "desc": "Some will applaud"
+            },
+            {
+              "name": "Fighting a cop",
+              "desc": "Respected by half the yard"
+            },
+            {
+              "name": "Selling fake Viagra",
+              "desc": "Popular for the wrong reasons"
+            },
+            {
+              "name": "Insider trading",
+              "desc": "You're the Martha Stewart now"
+            }
+          ]
+        },
+        {
+          "name": "First ally",
+          "options": [
+            {
+              "name": "The biggest guy in the block",
+              "desc": "Protection"
+            },
+            {
+              "name": "The prison librarian",
+              "desc": "Knows everything and everyone"
+            },
+            {
+              "name": "A guard who owes you",
+              "desc": "Golden ticket"
+            },
+            {
+              "name": "An old lifer",
+              "desc": "Wise and weird"
+            },
+            {
+              "name": "A guy who smuggles snacks",
+              "desc": "Ramen economy"
+            },
+            {
+              "name": "A chaplain",
+              "desc": "Spiritual but useless in a fight"
+            },
+            {
+              "name": "Your cellmate, who sings at night",
+              "desc": "Emotionally exhausting"
+            },
+            {
+              "name": "A rat",
+              "desc": "Information, but everyone hates him"
+            },
+            {
+              "name": "A former cop",
+              "desc": "Nobody likes him either"
+            },
+            {
+              "name": "A crypto bro",
+              "desc": "Will try to sell you NFTs of the yard"
+            }
+          ]
+        },
+        {
+          "name": "Item to smuggle",
+          "options": [
+            {
+              "name": "A cell phone",
+              "desc": "The gold standard"
+            },
+            {
+              "name": "Cigarettes",
+              "desc": "Prison currency"
+            },
+            {
+              "name": "A spoon",
+              "desc": "Dig your way out in 30 years"
+            },
+            {
+              "name": "A Kindle",
+              "desc": "Read your way out mentally"
+            },
+            {
+              "name": "Instant ramen",
+              "desc": "Feed an army"
+            },
+            {
+              "name": "A tattoo gun",
+              "desc": "Start a business"
+            },
+            {
+              "name": "A spork",
+              "desc": "Weapon and utensil"
+            },
+            {
+              "name": "A Bible with a hidden knife",
+              "desc": "Faith and violence"
+            },
+            {
+              "name": "Hot sauce",
+              "desc": "Make prison food edible"
+            },
+            {
+              "name": "A photo of your mom",
+              "desc": "Emotional support"
+            }
+          ]
+        },
+        {
+          "name": "Escape plan",
+          "options": [
+            {
+              "name": "Dig a tunnel with a spoon",
+              "desc": "Shawshank energy"
+            },
+            {
+              "name": "Hide in a laundry cart",
+              "desc": "Classic"
+            },
+            {
+              "name": "Fake your death",
+              "desc": "Gross but effective"
+            },
+            {
+              "name": "Get a pardon",
+              "desc": "Know a president?"
+            },
+            {
+              "name": "Seduce a guard",
+              "desc": "Risky"
+            },
+            {
+              "name": "Go full Prison Break",
+              "desc": "Tattoo the blueprints on yourself"
+            },
+            {
+              "name": "Wait out your sentence",
+              "desc": "Boring and legal"
+            },
+            {
+              "name": "Become a model inmate",
+              "desc": "Early parole"
+            },
+            {
+              "name": "Start a riot",
+              "desc": "Chaos opens doors"
+            },
+            {
+              "name": "Mail yourself out",
+              "desc": "Doesn't work like in cartoons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a weekend at your in-laws",
+      "icon": "🏡",
+      "rounds": [
+        {
+          "name": "Survival tool",
+          "options": [
+            {
+              "name": "Noise cancelling headphones",
+              "desc": "Block every passive aggressive comment"
+            },
+            {
+              "name": "A flask",
+              "desc": "Liquid patience"
+            },
+            {
+              "name": "A fake work emergency",
+              "desc": "Your exit card"
+            },
+            {
+              "name": "Earplugs",
+              "desc": "For the thin walls"
+            },
+            {
+              "name": "A Bluetooth speaker",
+              "desc": "Drown out your father in law's snoring"
+            },
+            {
+              "name": "A book",
+              "desc": "Escape mentally"
+            },
+            {
+              "name": "A fully charged phone",
+              "desc": "Doomscroll in peace"
+            },
+            {
+              "name": "A dog",
+              "desc": "Everyone talks to the dog, not you"
+            },
+            {
+              "name": "A therapist on speed dial",
+              "desc": "Emergency session in the bathroom"
+            },
+            {
+              "name": "Xanax",
+              "desc": "Speak no more"
+            }
+          ]
+        },
+        {
+          "name": "Gift for your mother in law",
+          "options": [
+            {
+              "name": "An expensive bottle of wine",
+              "desc": "She'll drink it and still criticize you"
+            },
+            {
+              "name": "Flowers",
+              "desc": "Expected, uninspiring"
+            },
+            {
+              "name": "A homemade pie",
+              "desc": "She'll say hers is better"
+            },
+            {
+              "name": "A spa weekend",
+              "desc": "Gets her out of the house"
+            },
+            {
+              "name": "A grandchild",
+              "desc": "You don't have one, so good luck"
+            },
+            {
+              "name": "A cookbook",
+              "desc": "She'll take it as an insult"
+            },
+            {
+              "name": "A designer bag",
+              "desc": "Bribes always work"
+            },
+            {
+              "name": "A framed photo of her son",
+              "desc": "Hits right in the ego"
+            },
+            {
+              "name": "A DNA test",
+              "desc": "Starts a war"
+            },
+            {
+              "name": "Nothing",
+              "desc": "War declared"
+            }
+          ]
+        },
+        {
+          "name": "Topic of conversation",
+          "options": [
+            {
+              "name": "Politics",
+              "desc": "War"
+            },
+            {
+              "name": "Your salary",
+              "desc": "She'll compare it to her other kids"
+            },
+            {
+              "name": "The weather",
+              "desc": "Safe, boring, eternal"
+            },
+            {
+              "name": "When you're having kids",
+              "desc": "Prepare for an ambush"
+            },
+            {
+              "name": "Their marriage",
+              "desc": "Uncomfortable for everybody"
+            },
+            {
+              "name": "Your career",
+              "desc": "She's never understood it"
+            },
+            {
+              "name": "Their dog",
+              "desc": "The only safe zone"
+            },
+            {
+              "name": "Your weight loss",
+              "desc": "She'll say you look tired"
+            },
+            {
+              "name": "Family drama",
+              "desc": "Gossip time"
+            },
+            {
+              "name": "Football",
+              "desc": "Even the women are into it"
+            }
+          ]
+        },
+        {
+          "name": "Bed situation",
+          "options": [
+            {
+              "name": "Guest room with a new mattress",
+              "desc": "Heaven"
+            },
+            {
+              "name": "The kid's old room",
+              "desc": "Posters staring at you"
+            },
+            {
+              "name": "A deflating air mattress",
+              "desc": "3am you're on the floor"
+            },
+            {
+              "name": "Sharing a bed with the dog",
+              "desc": "He snores more than your father in law"
+            },
+            {
+              "name": "The couch",
+              "desc": "Back pain forever"
+            },
+            {
+              "name": "Hotel down the street",
+              "desc": "Freedom"
+            },
+            {
+              "name": "The basement",
+              "desc": "Spooky but private"
+            },
+            {
+              "name": "Partner's childhood bunk bed",
+              "desc": "Top bunk, 32 years old"
+            },
+            {
+              "name": "A hammock in the garden",
+              "desc": "Romantic until it rains"
+            },
+            {
+              "name": "Sleeping in your car",
+              "desc": "Peace and quiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Fake your own death and get away with it",
+      "icon": "⚰️",
+      "rounds": [
+        {
+          "name": "Cause of death",
+          "options": [
+            {
+              "name": "Shark attack",
+              "desc": "No body, no questions"
+            },
+            {
+              "name": "Fell into a volcano",
+              "desc": "Dramatic and very final"
+            },
+            {
+              "name": "Choked on a hot dog at a contest",
+              "desc": "Embarrassing but believable"
+            },
+            {
+              "name": "Lost at sea on a jet ski",
+              "desc": "Classic Florida exit"
+            },
+            {
+              "name": "Spontaneous combustion",
+              "desc": "Nobody will believe it"
+            },
+            {
+              "name": "Eaten by your own pet snake",
+              "desc": "Viral headline"
+            },
+            {
+              "name": "Mauled by a bear while taking a selfie",
+              "desc": "Darwin Award nominee"
+            },
+            {
+              "name": "Died of boredom at a timeshare pitch",
+              "desc": "Medically questionable"
+            },
+            {
+              "name": "Struck by lightning while golfing",
+              "desc": "God's sense of humor"
+            },
+            {
+              "name": "Overdose of Fireball",
+              "desc": "Your friends nod knowingly"
+            }
+          ]
+        },
+        {
+          "name": "New identity",
+          "options": [
+            {
+              "name": "Brad from Ohio",
+              "desc": "Nobody has ever looked twice at a Brad"
+            },
+            {
+              "name": "A nun",
+              "desc": "Free housing and nobody asks"
+            },
+            {
+              "name": "A sexy Argentine tango teacher",
+              "desc": "Accent required"
+            },
+            {
+              "name": "A Walmart greeter",
+              "desc": "Hiding in plain sight"
+            },
+            {
+              "name": "A mall Santa",
+              "desc": "Seasonal, but nobody sees your face"
+            },
+            {
+              "name": "A retired dentist in Boca Raton",
+              "desc": "Bland perfection"
+            },
+            {
+              "name": "A Canadian",
+              "desc": "Nobody suspects Canadians"
+            },
+            {
+              "name": "An Amish farmer",
+              "desc": "No internet, no Interpol"
+            },
+            {
+              "name": "A furry",
+              "desc": "The costume does the work"
+            },
+            {
+              "name": "Your own twin brother",
+              "desc": "Very soap opera"
+            }
+          ]
+        },
+        {
+          "name": "Hideout",
+          "options": [
+            {
+              "name": "A small Mexican beach town",
+              "desc": "Margaritas and amnesia"
+            },
+            {
+              "name": "Antarctic research station",
+              "desc": "Penguins don't snitch"
+            },
+            {
+              "name": "Your mom's basement",
+              "desc": "First place they'll look"
+            },
+            {
+              "name": "A cruise ship forever",
+              "desc": "Retirement home on water"
+            },
+            {
+              "name": "A Walmart, living in the aisles",
+              "desc": "They have everything"
+            },
+            {
+              "name": "A monastery in Nepal",
+              "desc": "Silence and goats"
+            },
+            {
+              "name": "Las Vegas",
+              "desc": "Everyone there is faking something"
+            },
+            {
+              "name": "Florida swamp",
+              "desc": "The gators will keep your secret"
+            },
+            {
+              "name": "An IKEA showroom",
+              "desc": "Different bedroom every night"
+            },
+            {
+              "name": "Disney World",
+              "desc": "Hide inside the Goofy costume"
+            }
+          ]
+        },
+        {
+          "name": "Accomplice",
+          "options": [
+            {
+              "name": "A corrupt coroner",
+              "desc": "Signs anything for a fee"
+            },
+            {
+              "name": "Your best friend who can't keep a secret",
+              "desc": "Doomed"
+            },
+            {
+              "name": "A funeral director who owes you",
+              "desc": "Closed casket, full of bricks"
+            },
+            {
+              "name": "Your mom",
+              "desc": "She'll cry way too convincingly"
+            },
+            {
+              "name": "A Hollywood makeup artist",
+              "desc": "Fake corpse, Oscar level"
+            },
+            {
+              "name": "Your dog",
+              "desc": "Will find you at your new house"
+            },
+            {
+              "name": "A Russian hacker",
+              "desc": "Deletes you from every database"
+            },
+            {
+              "name": "A grieving widow you hired",
+              "desc": "Too good at crying"
+            },
+            {
+              "name": "A pastor who'll say anything",
+              "desc": "Beautiful eulogy for a lie"
+            },
+            {
+              "name": "Your accountant",
+              "desc": "Knows where the money is"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Throw the worst bachelor party ever",
+      "icon": "🍾",
+      "rounds": [
+        {
+          "name": "Venue",
+          "options": [
+            {
+              "name": "A Chuck E. Cheese",
+              "desc": "Ball pit, no alcohol"
+            },
+            {
+              "name": "Hooters at 11am",
+              "desc": "Breakfast wings"
+            },
+            {
+              "name": "A funeral home after hours",
+              "desc": "Open bar, closed caskets"
+            },
+            {
+              "name": "Vegas suite",
+              "desc": "The classic"
+            },
+            {
+              "name": "Your grandma's living room",
+              "desc": "Doilies and judgment"
+            },
+            {
+              "name": "A cemetery",
+              "desc": "Spooky vibes, quiet neighbors"
+            },
+            {
+              "name": "A Mongolian yurt",
+              "desc": "Exotic, cold, smells like yak"
+            },
+            {
+              "name": "A yacht",
+              "desc": "Seasickness and bad decisions"
+            },
+            {
+              "name": "A church basement",
+              "desc": "Bingo night afterwards"
+            },
+            {
+              "name": "A gas station parking lot",
+              "desc": "Florida energy"
+            }
+          ]
+        },
+        {
+          "name": "Entertainment",
+          "options": [
+            {
+              "name": "A stripper who's also your cousin",
+              "desc": "Awkward reunion"
+            },
+            {
+              "name": "A magician who's obviously drunk",
+              "desc": "Saws someone in half for real"
+            },
+            {
+              "name": "An Elvis impersonator",
+              "desc": "Thank you, thank you very much"
+            },
+            {
+              "name": "Mike Tyson",
+              "desc": "Will bite someone"
+            },
+            {
+              "name": "A therapist who leads group crying",
+              "desc": "Emotional bachelor party"
+            },
+            {
+              "name": "A mariachi band",
+              "desc": "Sad songs at full volume"
+            },
+            {
+              "name": "Karaoke with only Celine Dion",
+              "desc": "My heart will go on and on"
+            },
+            {
+              "name": "A clown",
+              "desc": "Nightmares included"
+            },
+            {
+              "name": "A drag queen",
+              "desc": "Steals the show"
+            },
+            {
+              "name": "A medium who contacts the groom's dead dog",
+              "desc": "Unexpected tears"
+            }
+          ]
+        },
+        {
+          "name": "Drink",
+          "options": [
+            {
+              "name": "Tequila shots",
+              "desc": "Regret guaranteed"
+            },
+            {
+              "name": "Jägerbombs",
+              "desc": "2009 calls"
+            },
+            {
+              "name": "Warm beer",
+              "desc": "Sad times"
+            },
+            {
+              "name": "Moonshine from a guy named Earl",
+              "desc": "Blindness possible"
+            },
+            {
+              "name": "Champagne",
+              "desc": "Classy until someone vomits"
+            },
+            {
+              "name": "Four Loko",
+              "desc": "Chemical warfare"
+            },
+            {
+              "name": "Jell-O shots",
+              "desc": "Fun, sticky, regrettable"
+            },
+            {
+              "name": "Absinthe",
+              "desc": "You'll see the green fairy"
+            },
+            {
+              "name": "Boxed wine",
+              "desc": "Slap the bag"
+            },
+            {
+              "name": "Kombucha",
+              "desc": "The groom's sober now, sorry"
+            }
+          ]
+        },
+        {
+          "name": "Afterparty",
+          "options": [
+            {
+              "name": "Waffle House",
+              "desc": "4am philosophers"
+            },
+            {
+              "name": "Emergency room",
+              "desc": "Where all good parties end"
+            },
+            {
+              "name": "A tattoo parlor",
+              "desc": "Matching tattoos forever"
+            },
+            {
+              "name": "A strip club",
+              "desc": "The obvious option"
+            },
+            {
+              "name": "A jail cell",
+              "desc": "The story writes itself"
+            },
+            {
+              "name": "The beach for sunrise",
+              "desc": "Romantic and drunk"
+            },
+            {
+              "name": "A Denny's",
+              "desc": "Pancakes and silence"
+            },
+            {
+              "name": "The groom's ex's place",
+              "desc": "Disaster"
+            },
+            {
+              "name": "Vegas chapel",
+              "desc": "Accidental second wedding"
+            },
+            {
+              "name": "Back to the hotel",
+              "desc": "Someone's sleeping in the bathtub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Become the new pope",
+      "icon": "⛪",
+      "rounds": [
+        {
+          "name": "Scandal to hide",
+          "options": [
+            {
+              "name": "Your OnlyFans",
+              "desc": "Already canceled"
+            },
+            {
+              "name": "A secret wife in Italy",
+              "desc": "Mamma mia"
+            },
+            {
+              "name": "Gambling debts with the mafia",
+              "desc": "The bank of Vatican is involved"
+            },
+            {
+              "name": "A Tinder account",
+              "desc": "Swiping on nuns"
+            },
+            {
+              "name": "Your arrest at Burning Man",
+              "desc": "You were \"finding God\""
+            },
+            {
+              "name": "A cocaine habit",
+              "desc": "Holy powder"
+            },
+            {
+              "name": "You're secretly an atheist",
+              "desc": "Fake it till you make it"
+            },
+            {
+              "name": "A child out of wedlock",
+              "desc": "Very traditional, actually"
+            },
+            {
+              "name": "You were once a stripper",
+              "desc": "Holy pole"
+            },
+            {
+              "name": "You can't speak Latin",
+              "desc": "Duolingo ain't gonna cut it"
+            }
+          ]
+        },
+        {
+          "name": "Campaign promise",
+          "options": [
+            {
+              "name": "Unlimited communion wine",
+              "desc": "Wins every vote"
+            },
+            {
+              "name": "Women priests",
+              "desc": "Half the cardinals faint"
+            },
+            {
+              "name": "Confession by text",
+              "desc": "Repent with emojis"
+            },
+            {
+              "name": "Free bingo nights",
+              "desc": "The real faith"
+            },
+            {
+              "name": "Pope Mobile convertible",
+              "desc": "Wind in your hair"
+            },
+            {
+              "name": "Hell is canceled",
+              "desc": "Huge turnout, zero fear"
+            },
+            {
+              "name": "A Vatican nightclub",
+              "desc": "Holy rave"
+            },
+            {
+              "name": "Selling indulgences again",
+              "desc": "Big money"
+            },
+            {
+              "name": "Sunday is now Saturday",
+              "desc": "Nobody cares"
+            },
+            {
+              "name": "Gold for everyone",
+              "desc": "The Vatican's broke now"
+            }
+          ]
+        },
+        {
+          "name": "Ally in the conclave",
+          "options": [
+            {
+              "name": "The cardinal with the most dirt",
+              "desc": "Blackmail is a ministry"
+            },
+            {
+              "name": "An Italian cardinal",
+              "desc": "Knows the local mafia"
+            },
+            {
+              "name": "A sweet old priest",
+              "desc": "Has dementia, votes randomly"
+            },
+            {
+              "name": "A Swiss Guard",
+              "desc": "Muscle and nice pants"
+            },
+            {
+              "name": "The Vatican's accountant",
+              "desc": "Moves money miraculously"
+            },
+            {
+              "name": "A hacker monk",
+              "desc": "Rigs the white smoke"
+            },
+            {
+              "name": "A nun with secrets",
+              "desc": "Knows about all the cardinals"
+            },
+            {
+              "name": "A TikTok priest",
+              "desc": "Huge online following"
+            },
+            {
+              "name": "Opus Dei",
+              "desc": "Very effective, very scary"
+            },
+            {
+              "name": "The Holy Spirit",
+              "desc": "Unreliable, no show"
+            }
+          ]
+        },
+        {
+          "name": "First act as pope",
+          "options": [
+            {
+              "name": "Sell the Sistine Chapel",
+              "desc": "Retirement fund"
+            },
+            {
+              "name": "Canonize your mom",
+              "desc": "Saint Barbara of Ohio"
+            },
+            {
+              "name": "Excommunicate your ex",
+              "desc": "Petty and divine"
+            },
+            {
+              "name": "Open an Instagram",
+              "desc": "Pope selfies"
+            },
+            {
+              "name": "Ban pineapple pizza",
+              "desc": "Global support"
+            },
+            {
+              "name": "Go on a world tour",
+              "desc": "With merch"
+            },
+            {
+              "name": "Apologize for everything",
+              "desc": "Takes 40 years"
+            },
+            {
+              "name": "Declare yourself infallible on Twitter",
+              "desc": "Ratioed by God"
+            },
+            {
+              "name": "A massive party at St. Peter's",
+              "desc": "Holy rave pt 2"
+            },
+            {
+              "name": "Fire everyone",
+              "desc": "Fresh start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Rob a casino in Las Vegas",
+      "icon": "🎰",
+      "rounds": [
+        {
+          "name": "Crew member",
+          "options": [
+            {
+              "name": "A safecracker with arthritis",
+              "desc": "Legendary hands, shaky hands"
+            },
+            {
+              "name": "A hacker who only works high",
+              "desc": "Brilliant from 4pm onwards"
+            },
+            {
+              "name": "A con artist",
+              "desc": "Can talk his way into anything"
+            },
+            {
+              "name": "An Elvis impersonator",
+              "desc": "Perfect disguise in Vegas"
+            },
+            {
+              "name": "A magician",
+              "desc": "Makes chips disappear"
+            },
+            {
+              "name": "A former casino cocktail waitress",
+              "desc": "Knows every camera"
+            },
+            {
+              "name": "Your cousin Danny",
+              "desc": "Will brag on Instagram"
+            },
+            {
+              "name": "A getaway driver who drives like grandma",
+              "desc": "Respects speed limits"
+            },
+            {
+              "name": "George Clooney",
+              "desc": "Vibes alone"
+            },
+            {
+              "name": "A pickpocket",
+              "desc": "Small fry but useful"
+            }
+          ]
+        },
+        {
+          "name": "Disguise",
+          "options": [
+            {
+              "name": "Elvis jumpsuit",
+              "desc": "40 Elvises in the building, can't track you"
+            },
+            {
+              "name": "Fake mustache",
+              "desc": "Unconvincing"
+            },
+            {
+              "name": "Bridal party",
+              "desc": "Drunk, loud, invisible"
+            },
+            {
+              "name": "High roller from Dubai",
+              "desc": "Instant VIP access"
+            },
+            {
+              "name": "Cleaning lady",
+              "desc": "Nobody looks at the staff"
+            },
+            {
+              "name": "Sheikh",
+              "desc": "Comes with a free buffet"
+            },
+            {
+              "name": "Cirque du Soleil performer",
+              "desc": "Bendy alibi"
+            },
+            {
+              "name": "Hooker",
+              "desc": "Classic, unquestioned"
+            },
+            {
+              "name": "Clown",
+              "desc": "Very suspicious"
+            },
+            {
+              "name": "Your normal self",
+              "desc": "Bold"
+            }
+          ]
+        },
+        {
+          "name": "Gadget",
+          "options": [
+            {
+              "name": "EMP device",
+              "desc": "Kills all the cameras"
+            },
+            {
+              "name": "A laser cutter",
+              "desc": "Opens the vault"
+            },
+            {
+              "name": "A fake chip",
+              "desc": "Worth zero"
+            },
+            {
+              "name": "A cloned keycard",
+              "desc": "Golden"
+            },
+            {
+              "name": "Sleeping gas",
+              "desc": "Knocks out the guards and you"
+            },
+            {
+              "name": "A remote control car",
+              "desc": "Delivers things"
+            },
+            {
+              "name": "Night vision goggles",
+              "desc": "Spooky"
+            },
+            {
+              "name": "A Tamagotchi",
+              "desc": "Will die during the heist"
+            },
+            {
+              "name": "Ocean's Eleven DVD",
+              "desc": "Study material"
+            },
+            {
+              "name": "A fanny pack",
+              "desc": "Fits 200 grand"
+            }
+          ]
+        },
+        {
+          "name": "Getaway",
+          "options": [
+            {
+              "name": "Private jet",
+              "desc": "Classy"
+            },
+            {
+              "name": "Limousine",
+              "desc": "Celebrity exit"
+            },
+            {
+              "name": "Bicycle",
+              "desc": "Pedal like your life depends on it"
+            },
+            {
+              "name": "Monster truck",
+              "desc": "Overkill"
+            },
+            {
+              "name": "Helicopter",
+              "desc": "Hollywood style"
+            },
+            {
+              "name": "A Greyhound bus",
+              "desc": "Nobody would ever chase it"
+            },
+            {
+              "name": "Uber",
+              "desc": "Driver rates you 1 star"
+            },
+            {
+              "name": "A tourist trolley",
+              "desc": "Very slow"
+            },
+            {
+              "name": "Hot air balloon",
+              "desc": "Nobody shoots at those"
+            },
+            {
+              "name": "Walking",
+              "desc": "Bold strategy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win a hot dog eating contest",
+      "icon": "🌭",
+      "rounds": [
+        {
+          "name": "Training method",
+          "options": [
+            {
+              "name": "Eat a hot dog every hour for a month",
+              "desc": "Pain and glory"
+            },
+            {
+              "name": "Professional stomach stretching",
+              "desc": "Gross but essential"
+            },
+            {
+              "name": "Watch Joey Chestnut videos",
+              "desc": "Visualization"
+            },
+            {
+              "name": "Drink a gallon of water daily",
+              "desc": "Expand the tank"
+            },
+            {
+              "name": "Hire a nutritionist",
+              "desc": "Will quit on day one"
+            },
+            {
+              "name": "Fasting for a week before",
+              "desc": "Hungry and weak"
+            },
+            {
+              "name": "Meditation",
+              "desc": "Zen hot dog mind"
+            },
+            {
+              "name": "Ozempic",
+              "desc": "Opposite effect"
+            },
+            {
+              "name": "A hypnotist",
+              "desc": "You'll believe hot dogs are air"
+            },
+            {
+              "name": "Sumo wrestler camp",
+              "desc": "Hardcore"
+            }
+          ]
+        },
+        {
+          "name": "Secret technique",
+          "options": [
+            {
+              "name": "Dunking buns in water",
+              "desc": "Classic chipmunk move"
+            },
+            {
+              "name": "Breaking the dog in half",
+              "desc": "Speed hack"
+            },
+            {
+              "name": "Swallowing without chewing",
+              "desc": "Python style"
+            },
+            {
+              "name": "Throwing up and continuing",
+              "desc": "Disqualified"
+            },
+            {
+              "name": "Hiding dogs in your pockets",
+              "desc": "Cheating"
+            },
+            {
+              "name": "Eating bun and dog separately",
+              "desc": "The Solomon method"
+            },
+            {
+              "name": "Chugging Pepto",
+              "desc": "Prevents explosions"
+            },
+            {
+              "name": "Jumping to shake it down",
+              "desc": "Gravity hack"
+            },
+            {
+              "name": "Praying",
+              "desc": "Faith hot dog"
+            },
+            {
+              "name": "Singing between bites",
+              "desc": "Nah"
+            }
+          ]
+        },
+        {
+          "name": "Fuel",
+          "options": [
+            {
+              "name": "Warm water",
+              "desc": "Standard"
+            },
+            {
+              "name": "Beer",
+              "desc": "Ruins your stomach, raises your spirits"
+            },
+            {
+              "name": "Coke",
+              "desc": "Burps"
+            },
+            {
+              "name": "Milk",
+              "desc": "Fatal error"
+            },
+            {
+              "name": "Tequila",
+              "desc": "Ends badly"
+            },
+            {
+              "name": "Red Bull",
+              "desc": "Heart attack speed"
+            },
+            {
+              "name": "Olive oil",
+              "desc": "Lubricates the pipes"
+            },
+            {
+              "name": "Gatorade",
+              "desc": "Electrolytes"
+            },
+            {
+              "name": "Ranch dressing",
+              "desc": "Mmm"
+            },
+            {
+              "name": "Nothing",
+              "desc": "Dry swallow"
+            }
+          ]
+        },
+        {
+          "name": "Prize to celebrate",
+          "options": [
+            {
+              "name": "A mustard belt",
+              "desc": "Champion"
+            },
+            {
+              "name": "A free colonoscopy",
+              "desc": "You'll need it"
+            },
+            {
+              "name": "Lifetime hot dog supply",
+              "desc": "Nightmare"
+            },
+            {
+              "name": "Being on ESPN",
+              "desc": "15 seconds of fame"
+            },
+            {
+              "name": "A trophy shaped like a sausage",
+              "desc": "Phallic"
+            },
+            {
+              "name": "Sponsorship with Nathan's",
+              "desc": "Paid to suffer"
+            },
+            {
+              "name": "A date with a vegan",
+              "desc": "Uncomfortable"
+            },
+            {
+              "name": "A cardiologist's number",
+              "desc": "Smart"
+            },
+            {
+              "name": "Money",
+              "desc": "Pays the hospital bill"
+            },
+            {
+              "name": "Your face on a billboard",
+              "desc": "Mom's proud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a family Thanksgiving",
+      "icon": "🦃",
+      "rounds": [
+        {
+          "name": "Seat at the table",
+          "options": [
+            {
+              "name": "Next to grandma",
+              "desc": "She'll ask when you're getting married"
+            },
+            {
+              "name": "The kids' table",
+              "desc": "Freedom, mashed potatoes in your hair"
+            },
+            {
+              "name": "Next to your racist uncle",
+              "desc": "Hell"
+            },
+            {
+              "name": "Next to your drunk aunt",
+              "desc": "Fun hell"
+            },
+            {
+              "name": "Head of the table",
+              "desc": "Power, responsibility"
+            },
+            {
+              "name": "Near the bathroom",
+              "desc": "Escape route"
+            },
+            {
+              "name": "Next to the dog",
+              "desc": "Free food dumping"
+            },
+            {
+              "name": "Across from your ex, who's now your cousin's wife",
+              "desc": "Painful"
+            },
+            {
+              "name": "In the kitchen helping",
+              "desc": "Out of the conversation"
+            },
+            {
+              "name": "Outside, smoking",
+              "desc": "Alone and happy"
+            }
+          ]
+        },
+        {
+          "name": "Contribution",
+          "options": [
+            {
+              "name": "Homemade pie",
+              "desc": "Admired"
+            },
+            {
+              "name": "Store bought pie in a homemade dish",
+              "desc": "Fraud"
+            },
+            {
+              "name": "Turkey that you deep fried",
+              "desc": "Fire hazard"
+            },
+            {
+              "name": "Wine",
+              "desc": "Always welcome"
+            },
+            {
+              "name": "Edibles disguised as brownies",
+              "desc": "Grandma's high now"
+            },
+            {
+              "name": "Green bean casserole",
+              "desc": "Nobody eats it"
+            },
+            {
+              "name": "Vegan turkey",
+              "desc": "Insulted the whole family"
+            },
+            {
+              "name": "A girlfriend nobody's met",
+              "desc": "Instant topic"
+            },
+            {
+              "name": "Nothing",
+              "desc": "You're the problem"
+            },
+            {
+              "name": "Bad news",
+              "desc": "You lost your job"
+            }
+          ]
+        },
+        {
+          "name": "Topic to steer into",
+          "options": [
+            {
+              "name": "Politics",
+              "desc": "Thanksgiving Hunger Games"
+            },
+            {
+              "name": "Football",
+              "desc": "Peace"
+            },
+            {
+              "name": "Food",
+              "desc": "Safe"
+            },
+            {
+              "name": "Your cousin's divorce",
+              "desc": "Juicy"
+            },
+            {
+              "name": "Grandpa's will",
+              "desc": "War"
+            },
+            {
+              "name": "Your new tattoo",
+              "desc": "Grandma cries"
+            },
+            {
+              "name": "Crypto",
+              "desc": "You'll lose money and friends"
+            },
+            {
+              "name": "Your therapy",
+              "desc": "They'll call you weak"
+            },
+            {
+              "name": "The family dog",
+              "desc": "Neutral ground"
+            },
+            {
+              "name": "Who's dying next",
+              "desc": "Dark but honest"
+            }
+          ]
+        },
+        {
+          "name": "Exit strategy",
+          "options": [
+            {
+              "name": "Pretend you have food poisoning",
+              "desc": "Believable"
+            },
+            {
+              "name": "Fake a work emergency",
+              "desc": "Thin excuse"
+            },
+            {
+              "name": "Fall asleep on the couch",
+              "desc": "Coma by turkey"
+            },
+            {
+              "name": "Leave with the dog for a walk",
+              "desc": "Freedom"
+            },
+            {
+              "name": "Start a fight and storm out",
+              "desc": "Classic exit"
+            },
+            {
+              "name": "Tell everyone you're pregnant",
+              "desc": "Drama distraction"
+            },
+            {
+              "name": "Help with dishes forever",
+              "desc": "Martyr"
+            },
+            {
+              "name": "Ghost them",
+              "desc": "Just disappear"
+            },
+            {
+              "name": "Spill wine on grandma",
+              "desc": "Instant exit"
+            },
+            {
+              "name": "Stay till the end",
+              "desc": "Hero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a 14 hour flight in economy",
+      "icon": "✈️",
+      "rounds": [
+        {
+          "name": "Seat",
+          "options": [
+            {
+              "name": "Window",
+              "desc": "Views and bladder prison"
+            },
+            {
+              "name": "Aisle",
+              "desc": "Freedom, but everyone bumps you"
+            },
+            {
+              "name": "Middle",
+              "desc": "No armrest, no dignity"
+            },
+            {
+              "name": "Emergency exit row",
+              "desc": "Legroom and responsibility"
+            },
+            {
+              "name": "Next to a crying baby",
+              "desc": "14 hours of screaming"
+            },
+            {
+              "name": "Next to a hot stranger",
+              "desc": "Flight romance"
+            },
+            {
+              "name": "Next to a man who smells like soup",
+              "desc": "Long trip"
+            },
+            {
+              "name": "Last row next to the toilet",
+              "desc": "Smell and chaos"
+            },
+            {
+              "name": "Upgraded to business",
+              "desc": "Miracle"
+            },
+            {
+              "name": "Next to a talker",
+              "desc": "No sleep"
+            }
+          ]
+        },
+        {
+          "name": "Survival item",
+          "options": [
+            {
+              "name": "Noise cancelling headphones",
+              "desc": "Divine"
+            },
+            {
+              "name": "Neck pillow",
+              "desc": "Feels good, looks stupid"
+            },
+            {
+              "name": "Melatonin",
+              "desc": "Sleep through it"
+            },
+            {
+              "name": "A Xanax",
+              "desc": "Sleep through life"
+            },
+            {
+              "name": "Compression socks",
+              "desc": "Avoid blood clots"
+            },
+            {
+              "name": "A flask of whiskey",
+              "desc": "Smuggled happiness"
+            },
+            {
+              "name": "Your own snacks",
+              "desc": "Nobody eats airline food"
+            },
+            {
+              "name": "Eye mask",
+              "desc": "Pretend you're asleep"
+            },
+            {
+              "name": "A Nintendo Switch",
+              "desc": "Hours vanish"
+            },
+            {
+              "name": "A book you won't read",
+              "desc": "Optimism"
+            }
+          ]
+        },
+        {
+          "name": "Movie",
+          "options": [
+            {
+              "name": "Titanic",
+              "desc": "Wrong vibe for a flight"
+            },
+            {
+              "name": "Cast Away",
+              "desc": "Even worse"
+            },
+            {
+              "name": "Snakes on a Plane",
+              "desc": "Panic"
+            },
+            {
+              "name": "Toy Story",
+              "desc": "Comfort"
+            },
+            {
+              "name": "Fifty Shades of Grey",
+              "desc": "Neighbor watches over your shoulder"
+            },
+            {
+              "name": "Final Destination",
+              "desc": "Please don't"
+            },
+            {
+              "name": "The Notebook",
+              "desc": "You'll cry in public"
+            },
+            {
+              "name": "Flight with Denzel",
+              "desc": "Alcoholic pilot vibes"
+            },
+            {
+              "name": "Top Gun",
+              "desc": "Feel like a pilot"
+            },
+            {
+              "name": "A documentary",
+              "desc": "Smart"
+            }
+          ]
+        },
+        {
+          "name": "Neighbor's annoying habit",
+          "options": [
+            {
+              "name": "Takes off their socks",
+              "desc": "Toe jam"
+            },
+            {
+              "name": "Eats tuna",
+              "desc": "Fish smell for hours"
+            },
+            {
+              "name": "Reclines all the way",
+              "desc": "Your knees are crushed"
+            },
+            {
+              "name": "Snores",
+              "desc": "Thunder"
+            },
+            {
+              "name": "Watches porn",
+              "desc": "Without headphones"
+            },
+            {
+              "name": "Talks to you the whole time",
+              "desc": "No sleep"
+            },
+            {
+              "name": "Uses your shoulder as a pillow",
+              "desc": "Intimacy"
+            },
+            {
+              "name": "Gets up every 20 minutes",
+              "desc": "Bladder of a mouse"
+            },
+            {
+              "name": "Cries during movies",
+              "desc": "Emotional damage"
+            },
+            {
+              "name": "Is perfectly normal",
+              "desc": "Miracle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win back your ex at their wedding",
+      "icon": "💔",
+      "rounds": [
+        {
+          "name": "Grand gesture",
+          "options": [
+            {
+              "name": "Boombox outside the church",
+              "desc": "Very 1989"
+            },
+            {
+              "name": "Objecting during the vows",
+              "desc": "Cinematic, illegal-ish"
+            },
+            {
+              "name": "Skywriting plane",
+              "desc": "\"SORRY I CHEATED\""
+            },
+            {
+              "name": "Singing their song at the reception",
+              "desc": "Drunk and off key"
+            },
+            {
+              "name": "Proposing during the first dance",
+              "desc": "Chaos"
+            },
+            {
+              "name": "A 40 page letter",
+              "desc": "Reads like a manifesto"
+            },
+            {
+              "name": "Showing up with their old dog",
+              "desc": "Emotional terrorism"
+            },
+            {
+              "name": "Paying the DJ to play your sex playlist",
+              "desc": "Everyone knows"
+            },
+            {
+              "name": "A flash mob",
+              "desc": "Rehearsed for weeks"
+            },
+            {
+              "name": "Doing nothing and crying",
+              "desc": "Pathetic, honest"
+            }
+          ]
+        },
+        {
+          "name": "Wingman",
+          "options": [
+            {
+              "name": "Your therapist",
+              "desc": "Will advise against everything"
+            },
+            {
+              "name": "Their mom, who always liked you",
+              "desc": "Ultimate weapon"
+            },
+            {
+              "name": "Your drunk best friend",
+              "desc": "Hero or disaster"
+            },
+            {
+              "name": "The bride's maid of honor",
+              "desc": "Has her own agenda"
+            },
+            {
+              "name": "The priest",
+              "desc": "Open to bribes"
+            },
+            {
+              "name": "A private investigator",
+              "desc": "Has dirt on the groom"
+            },
+            {
+              "name": "Your new date",
+              "desc": "Jealousy play"
+            },
+            {
+              "name": "Their cat",
+              "desc": "Neutral"
+            },
+            {
+              "name": "The wedding photographer",
+              "desc": "Gets your best angle"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Just in case"
+            }
+          ]
+        },
+        {
+          "name": "Dirt on the new partner",
+          "options": [
+            {
+              "name": "A secret OnlyFans",
+              "desc": "Shocking"
+            },
+            {
+              "name": "A second family in Ohio",
+              "desc": "Bombshell"
+            },
+            {
+              "name": "Bankruptcy",
+              "desc": "Money talks"
+            },
+            {
+              "name": "Is secretly their cousin",
+              "desc": "Ancestry.com strikes again"
+            },
+            {
+              "name": "A criminal record",
+              "desc": "Grand theft auto"
+            },
+            {
+              "name": "Votes the wrong way",
+              "desc": "Petty"
+            },
+            {
+              "name": "Is boring",
+              "desc": "Not really dirt"
+            },
+            {
+              "name": "Cheated at the bachelor party",
+              "desc": "You have video"
+            },
+            {
+              "name": "Is allergic to dogs",
+              "desc": "Minor"
+            },
+            {
+              "name": "Is in a cult",
+              "desc": "Very concerning"
+            }
+          ]
+        },
+        {
+          "name": "Outcome you settle for",
+          "options": [
+            {
+              "name": "They take you back",
+              "desc": "Fairy tale"
+            },
+            {
+              "name": "A pity hug",
+              "desc": "Better than nothing"
+            },
+            {
+              "name": "You hook up with a bridesmaid",
+              "desc": "Revenge"
+            },
+            {
+              "name": "Restraining order",
+              "desc": "Expected"
+            },
+            {
+              "name": "A punch in the face",
+              "desc": "Viral"
+            },
+            {
+              "name": "Free cake",
+              "desc": "Small win"
+            },
+            {
+              "name": "Closure",
+              "desc": "Healthy, boring"
+            },
+            {
+              "name": "A new friendship with the groom",
+              "desc": "Weird"
+            },
+            {
+              "name": "Arrested on the dance floor",
+              "desc": "Legendary"
+            },
+            {
+              "name": "You get thrown in the pool",
+              "desc": "Wet and humiliated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Escape the island from Lost",
+      "icon": "🏝️",
+      "rounds": [
+        {
+          "name": "Tool",
+          "options": [
+            {
+              "name": "Swiss Army knife",
+              "desc": "Do everything a little"
+            },
+            {
+              "name": "A volleyball named Wilson",
+              "desc": "Emotional support only"
+            },
+            {
+              "name": "Machete",
+              "desc": "Jungle king"
+            },
+            {
+              "name": "Satellite phone with 2% battery",
+              "desc": "One call, choose well"
+            },
+            {
+              "name": "Flare gun",
+              "desc": "Or a weapon"
+            },
+            {
+              "name": "Duct tape",
+              "desc": "Fix anything"
+            },
+            {
+              "name": "A Bible",
+              "desc": "Fire starter"
+            },
+            {
+              "name": "Fishing net",
+              "desc": "Food for weeks"
+            },
+            {
+              "name": "A mirror",
+              "desc": "Signal planes"
+            },
+            {
+              "name": "An iPad with no signal",
+              "desc": "Candy Crush offline"
+            }
+          ]
+        },
+        {
+          "name": "Companion",
+          "options": [
+            {
+              "name": "Bear Grylls",
+              "desc": "Will make you drink pee"
+            },
+            {
+              "name": "Tom Hanks",
+              "desc": "Experienced in this exact thing"
+            },
+            {
+              "name": "A survival TikToker",
+              "desc": "Fake skills"
+            },
+            {
+              "name": "A doctor",
+              "desc": "Practical"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Annoying, but you know their moves"
+            },
+            {
+              "name": "A pilot",
+              "desc": "Can fly something if you find a plane"
+            },
+            {
+              "name": "A goat",
+              "desc": "Milk and companionship"
+            },
+            {
+              "name": "A sexy lifeguard",
+              "desc": "Very distracting"
+            },
+            {
+              "name": "A conspiracy theorist",
+              "desc": "Thinks the island is a simulation"
+            },
+            {
+              "name": "A chef",
+              "desc": "Turns coconuts into fine dining"
+            }
+          ]
+        },
+        {
+          "name": "Escape vehicle",
+          "options": [
+            {
+              "name": "Wooden raft",
+              "desc": "Probably dies at sea"
+            },
+            {
+              "name": "Hot air balloon made of clothes",
+              "desc": "Creative"
+            },
+            {
+              "name": "Pirate ship",
+              "desc": "Arrr"
+            },
+            {
+              "name": "Seaplane",
+              "desc": "Perfect"
+            },
+            {
+              "name": "Paddleboard",
+              "desc": "Very slow death"
+            },
+            {
+              "name": "Whale",
+              "desc": "Very Pinocchio"
+            },
+            {
+              "name": "Inflatable unicorn",
+              "desc": "Instagram worthy"
+            },
+            {
+              "name": "A jet ski",
+              "desc": "Fast and dumb"
+            },
+            {
+              "name": "Swimming",
+              "desc": "No"
+            },
+            {
+              "name": "Message in a bottle",
+              "desc": "Patience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Get rid of a body",
+      "icon": "🪦",
+      "rounds": [
+        {
+          "name": "Method",
+          "options": [
+            {
+              "name": "Pig farm",
+              "desc": "Tony Soprano approved"
+            },
+            {
+              "name": "Wood chipper",
+              "desc": "Fargo style"
+            },
+            {
+              "name": "Concrete foundation",
+              "desc": "New patio"
+            },
+            {
+              "name": "Acid bath",
+              "desc": "Breaking Bad vibes"
+            },
+            {
+              "name": "Bury it in the desert",
+              "desc": "Classic Vegas"
+            },
+            {
+              "name": "Throw it in the ocean",
+              "desc": "Sharks do the rest"
+            },
+            {
+              "name": "Funeral home cremation",
+              "desc": "Needs an inside guy"
+            },
+            {
+              "name": "Freeze it in a chest",
+              "desc": "Delays the problem"
+            },
+            {
+              "name": "Taxidermy",
+              "desc": "Keep him in the living room"
+            },
+            {
+              "name": "Pretend he's just sleeping",
+              "desc": "Weekend at Bernie's"
+            }
+          ]
+        },
+        {
+          "name": "Accomplice",
+          "options": [
+            {
+              "name": "Your mom",
+              "desc": "Will help, will never let you forget it"
+            },
+            {
+              "name": "A mafia cleaner",
+              "desc": "Pricey"
+            },
+            {
+              "name": "Your drunk friend",
+              "desc": "Will confess by Tuesday"
+            },
+            {
+              "name": "A dog with a big appetite",
+              "desc": "Effective"
+            },
+            {
+              "name": "A mortician",
+              "desc": "Professional"
+            },
+            {
+              "name": "A true crime podcaster",
+              "desc": "Knows every mistake not to make"
+            },
+            {
+              "name": "Dexter",
+              "desc": "Very experienced"
+            },
+            {
+              "name": "Your landlord",
+              "desc": "Asks no questions about the smell"
+            },
+            {
+              "name": "Your priest",
+              "desc": "Absolution included"
+            },
+            {
+              "name": "An Uber driver",
+              "desc": "4.9 stars, very quiet"
+            }
+          ]
+        },
+        {
+          "name": "Alibi",
+          "options": [
+            {
+              "name": "At church",
+              "desc": "God is your witness"
+            },
+            {
+              "name": "Bowling with friends",
+              "desc": "Weak"
+            },
+            {
+              "name": "Live streaming on Twitch",
+              "desc": "Undeniable"
+            },
+            {
+              "name": "Hospital",
+              "desc": "Medical records"
+            },
+            {
+              "name": "In bed with your best friend's wife",
+              "desc": "Ruins one life to save another"
+            },
+            {
+              "name": "At the movies",
+              "desc": "Only ticket stub"
+            },
+            {
+              "name": "Out of the country",
+              "desc": "Passport stamps"
+            },
+            {
+              "name": "In jail",
+              "desc": "Rock solid"
+            },
+            {
+              "name": "At your mom's",
+              "desc": "She'll lie for you"
+            },
+            {
+              "name": "At a silent retreat",
+              "desc": "Nobody can confirm or deny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Become a famous influencer",
+      "icon": "📱",
+      "rounds": [
+        {
+          "name": "Niche",
+          "options": [
+            {
+              "name": "Mukbang",
+              "desc": "Eat on camera until you die"
+            },
+            {
+              "name": "ASMR",
+              "desc": "Whispering into foam"
+            },
+            {
+              "name": "Prank videos",
+              "desc": "Will get punched"
+            },
+            {
+              "name": "Gym bro",
+              "desc": "Protein and existential dread"
+            },
+            {
+              "name": "Feet pics",
+              "desc": "Low effort, high income"
+            },
+            {
+              "name": "Conspiracy theories",
+              "desc": "Loyal, insane audience"
+            },
+            {
+              "name": "Your cat",
+              "desc": "Proven business"
+            },
+            {
+              "name": "Crying videos",
+              "desc": "Relatable"
+            },
+            {
+              "name": "Cooking with your grandma",
+              "desc": "Pure gold"
+            },
+            {
+              "name": "Unboxing",
+              "desc": "Endless"
+            }
+          ]
+        },
+        {
+          "name": "Viral stunt",
+          "options": [
+            {
+              "name": "Eating a Tide Pod",
+              "desc": "Stupid and dangerous, don't"
+            },
+            {
+              "name": "Proposing to a stranger",
+              "desc": "Clickbait"
+            },
+            {
+              "name": "Pranking your mom",
+              "desc": "Crying mom = views"
+            },
+            {
+              "name": "Getting a tattoo of your follower count",
+              "desc": "Must update constantly"
+            },
+            {
+              "name": "Dancing at a funeral",
+              "desc": "Divisive"
+            },
+            {
+              "name": "Fake breakup",
+              "desc": "Drama sells"
+            },
+            {
+              "name": "Exposing your ex",
+              "desc": "Messy"
+            },
+            {
+              "name": "Going live from jail",
+              "desc": "Vibes"
+            },
+            {
+              "name": "Celebrity beef",
+              "desc": "Shortcut to fame"
+            },
+            {
+              "name": "Doing nothing for 24 hours",
+              "desc": "Gen Z art"
+            }
+          ]
+        },
+        {
+          "name": "Sponsor",
+          "options": [
+            {
+              "name": "Raid Shadow Legends",
+              "desc": "Every YouTuber's curse"
+            },
+            {
+              "name": "NordVPN",
+              "desc": "Classic"
+            },
+            {
+              "name": "Onlyfans",
+              "desc": "Spicy"
+            },
+            {
+              "name": "Shady crypto exchange",
+              "desc": "You'll be sued"
+            },
+            {
+              "name": "Hair loss shampoo",
+              "desc": "Embarrassing but lucrative"
+            },
+            {
+              "name": "Energy drink",
+              "desc": "Heart attack"
+            },
+            {
+              "name": "Lingerie brand",
+              "desc": "Fun photo shoots"
+            },
+            {
+              "name": "Your local car dealership",
+              "desc": "Small but loyal"
+            },
+            {
+              "name": "Diet tea that makes you poop",
+              "desc": "Ethically shaky"
+            },
+            {
+              "name": "Red Bull",
+              "desc": "Extreme sports required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Ruin your boss's life",
+      "icon": "💼",
+      "rounds": [
+        {
+          "name": "Weapon of choice",
+          "options": [
+            {
+              "name": "Reply all to an email",
+              "desc": "Corporate nuke"
+            },
+            {
+              "name": "Leak his browser history",
+              "desc": "Weapon of mass destruction"
+            },
+            {
+              "name": "Fart in his office every morning",
+              "desc": "Slow torture"
+            },
+            {
+              "name": "Change his PowerPoint slides",
+              "desc": "Explicit memes at the board meeting"
+            },
+            {
+              "name": "Sign him up to every newsletter",
+              "desc": "Spam purgatory"
+            },
+            {
+              "name": "Hide a fish in his ceiling",
+              "desc": "The smell never leaves"
+            },
+            {
+              "name": "Report him to HR",
+              "desc": "Bureaucracy war"
+            },
+            {
+              "name": "Tell his wife about his affair",
+              "desc": "Atomic"
+            },
+            {
+              "name": "Glitter bomb",
+              "desc": "Never fully cleaned"
+            },
+            {
+              "name": "Compliment him constantly",
+              "desc": "Confusing"
+            }
+          ]
+        },
+        {
+          "name": "Inside ally",
+          "options": [
+            {
+              "name": "The IT guy",
+              "desc": "Knows all the passwords"
+            },
+            {
+              "name": "The receptionist",
+              "desc": "Controls the gossip"
+            },
+            {
+              "name": "His secretary",
+              "desc": "Hates him more than you"
+            },
+            {
+              "name": "The cleaning lady",
+              "desc": "Has keys to everything"
+            },
+            {
+              "name": "The intern",
+              "desc": "Will do anything for a reference"
+            },
+            {
+              "name": "The CEO",
+              "desc": "Long shot"
+            },
+            {
+              "name": "His ex wife",
+              "desc": "Ultimate ammo"
+            },
+            {
+              "name": "The janitor",
+              "desc": "Silent but powerful"
+            },
+            {
+              "name": "The guy in accounting",
+              "desc": "Knows where he steals money"
+            },
+            {
+              "name": "The office dog",
+              "desc": "Pees on his chair on command"
+            }
+          ]
+        },
+        {
+          "name": "Finishing move",
+          "options": [
+            {
+              "name": "Quit dramatically with a speech",
+              "desc": "Hero"
+            },
+            {
+              "name": "Get promoted over him",
+              "desc": "Ultimate revenge"
+            },
+            {
+              "name": "Sue the company",
+              "desc": "Money talks"
+            },
+            {
+              "name": "Post his texts online",
+              "desc": "Viral"
+            },
+            {
+              "name": "Marry his daughter",
+              "desc": "Psychological warfare"
+            },
+            {
+              "name": "Steal his parking spot forever",
+              "desc": "Petty"
+            },
+            {
+              "name": "Leave a one star Glassdoor review",
+              "desc": "Mild"
+            },
+            {
+              "name": "Become his boss",
+              "desc": "Perfection"
+            },
+            {
+              "name": "Win the lottery and buy the company",
+              "desc": "Dream"
+            },
+            {
+              "name": "Forgive him",
+              "desc": "Weak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Run for president",
+      "icon": "🇺🇸",
+      "rounds": [
+        {
+          "name": "Running mate",
+          "options": [
+            {
+              "name": "A celebrity chef",
+              "desc": "Food stamps reform"
+            },
+            {
+              "name": "Kanye",
+              "desc": "Vibes only"
+            },
+            {
+              "name": "A golden retriever",
+              "desc": "Unbeatable approval rating"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Will scold Congress"
+            },
+            {
+              "name": "The Rock",
+              "desc": "Muscles and charisma"
+            },
+            {
+              "name": "A retired porn star",
+              "desc": "Honest"
+            },
+            {
+              "name": "A televangelist",
+              "desc": "Prayer and money"
+            },
+            {
+              "name": "A tech billionaire",
+              "desc": "Rockets and divorce"
+            },
+            {
+              "name": "A comedian",
+              "desc": "Funny debates"
+            },
+            {
+              "name": "A wrestler",
+              "desc": "Will body slam the opposition"
+            }
+          ]
+        },
+        {
+          "name": "Slogan",
+          "options": [
+            {
+              "name": "Make America Horny Again",
+              "desc": "Unifying"
+            },
+            {
+              "name": "Free Beer Tuesdays",
+              "desc": "Landslide"
+            },
+            {
+              "name": "Lower taxes, higher spirits",
+              "desc": "Classic"
+            },
+            {
+              "name": "I'm Not Them",
+              "desc": "Honest"
+            },
+            {
+              "name": "Vote for me or else",
+              "desc": "Threatening"
+            },
+            {
+              "name": "Pizza for all",
+              "desc": "Cheesy"
+            },
+            {
+              "name": "Yes we can, but we won't",
+              "desc": "Too honest"
+            },
+            {
+              "name": "No more Mondays",
+              "desc": "Popular"
+            },
+            {
+              "name": "Legalize everything",
+              "desc": "Chaos"
+            },
+            {
+              "name": "I'm the least bad option",
+              "desc": "Very relatable"
+            }
+          ]
+        },
+        {
+          "name": "Scandal you survive",
+          "options": [
+            {
+              "name": "Affair with your intern",
+              "desc": "Political classic"
+            },
+            {
+              "name": "Tax fraud",
+              "desc": "They all do it"
+            },
+            {
+              "name": "Fake college degree",
+              "desc": "Nobody cares"
+            },
+            {
+              "name": "Photos from spring break 2007",
+              "desc": "Shirtless and beer bonged"
+            },
+            {
+              "name": "Racist tweets from 2012",
+              "desc": "Career ending"
+            },
+            {
+              "name": "Hidden twin",
+              "desc": "Shocking"
+            },
+            {
+              "name": "Secret OnlyFans",
+              "desc": "Eh"
+            },
+            {
+              "name": "Pooped yourself on stage",
+              "desc": "Fatal"
+            },
+            {
+              "name": "Being from Canada",
+              "desc": "Constitutional crisis"
+            },
+            {
+              "name": "You're 106 years old",
+              "desc": "Experienced"
+            }
+          ]
+        },
+        {
+          "name": "First executive order",
+          "options": [
+            {
+              "name": "National nap time",
+              "desc": "Very popular"
+            },
+            {
+              "name": "Free tacos",
+              "desc": "Unity"
+            },
+            {
+              "name": "Ban Crocs",
+              "desc": "Divisive"
+            },
+            {
+              "name": "Legalize weed",
+              "desc": "Easy win"
+            },
+            {
+              "name": "Make Friday a holiday",
+              "desc": "3 day weekend"
+            },
+            {
+              "name": "Build a wall around Florida",
+              "desc": "Contain the chaos"
+            },
+            {
+              "name": "Make your ex illegal",
+              "desc": "Petty"
+            },
+            {
+              "name": "Fire everyone in Congress",
+              "desc": "Unrealistic"
+            },
+            {
+              "name": "National karaoke day",
+              "desc": "Cringe"
+            },
+            {
+              "name": "Mandatory dog adoption",
+              "desc": "Cute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win a reality dating show",
+      "icon": "🌹",
+      "rounds": [
+        {
+          "name": "Strategy",
+          "options": [
+            {
+              "name": "Be the villain",
+              "desc": "Screen time guaranteed"
+            },
+            {
+              "name": "Fall in love for real",
+              "desc": "Rookie mistake"
+            },
+            {
+              "name": "Hook up with everyone",
+              "desc": "Slut era"
+            },
+            {
+              "name": "Cry in every episode",
+              "desc": "Fan favorite"
+            },
+            {
+              "name": "Play the long game",
+              "desc": "Boring but effective"
+            },
+            {
+              "name": "Fake an accent",
+              "desc": "Will be exposed"
+            },
+            {
+              "name": "Become best friends with the host",
+              "desc": "Inside info"
+            },
+            {
+              "name": "Get naked in the hot tub",
+              "desc": "Strategy as old as TV"
+            },
+            {
+              "name": "Bring up your dead grandma",
+              "desc": "Sob story"
+            },
+            {
+              "name": "Leave voluntarily",
+              "desc": "Bold"
+            }
+          ]
+        },
+        {
+          "name": "Ally in the house",
+          "options": [
+            {
+              "name": "A hot personal trainer",
+              "desc": "Abs win"
+            },
+            {
+              "name": "The token nice girl",
+              "desc": "Will betray you"
+            },
+            {
+              "name": "A guy who just wants Instagram followers",
+              "desc": "Fake but useful"
+            },
+            {
+              "name": "A girl who's there for the right reasons",
+              "desc": "Rare"
+            },
+            {
+              "name": "A sassy best friend",
+              "desc": "Comic relief"
+            },
+            {
+              "name": "A drunk who always starts fights",
+              "desc": "Chaos"
+            },
+            {
+              "name": "The producer",
+              "desc": "Rigging the whole thing"
+            },
+            {
+              "name": "A former contestant",
+              "desc": "Knows the tricks"
+            },
+            {
+              "name": "A virgin",
+              "desc": "Wild card"
+            },
+            {
+              "name": "A cameraman",
+              "desc": "Knows the best angles"
+            }
+          ]
+        },
+        {
+          "name": "Date idea",
+          "options": [
+            {
+              "name": "Hot air balloon",
+              "desc": "Romantic"
+            },
+            {
+              "name": "Bungee jumping",
+              "desc": "Bonding by fear"
+            },
+            {
+              "name": "Helicopter to dinner",
+              "desc": "Rich vibes"
+            },
+            {
+              "name": "Couples therapy",
+              "desc": "Very honest"
+            },
+            {
+              "name": "Picnic in the park",
+              "desc": "Basic"
+            },
+            {
+              "name": "Wine tasting",
+              "desc": "Drunk by noon"
+            },
+            {
+              "name": "Monster truck rally",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Visit their family",
+              "desc": "Intense"
+            },
+            {
+              "name": "Wrestling in mud",
+              "desc": "Sexy chaos"
+            },
+            {
+              "name": "Skydiving",
+              "desc": "Screaming"
+            }
+          ]
+        },
+        {
+          "name": "Final rose speech",
+          "options": [
+            {
+              "name": "Read a poem",
+              "desc": "Sweet"
+            },
+            {
+              "name": "Rap battle",
+              "desc": "Bold"
+            },
+            {
+              "name": "Strip",
+              "desc": "Shocking"
+            },
+            {
+              "name": "Cry and beg",
+              "desc": "Pathetic"
+            },
+            {
+              "name": "Bring a ring",
+              "desc": "Too fast"
+            },
+            {
+              "name": "Bring your mom",
+              "desc": "Weird"
+            },
+            {
+              "name": "Confess everything",
+              "desc": "Brutal honesty"
+            },
+            {
+              "name": "Play the guitar",
+              "desc": "Cringe"
+            },
+            {
+              "name": "Kiss them",
+              "desc": "Classic"
+            },
+            {
+              "name": "Make a PowerPoint",
+              "desc": "Corporate romance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a horror movie as the side character",
+      "icon": "🔪",
+      "rounds": [
+        {
+          "name": "Hiding spot",
+          "options": [
+            {
+              "name": "Under the bed",
+              "desc": "First place the killer checks"
+            },
+            {
+              "name": "In the closet",
+              "desc": "Classic death trap"
+            },
+            {
+              "name": "Inside the fridge",
+              "desc": "Indiana Jones says it works"
+            },
+            {
+              "name": "The attic",
+              "desc": "Spooky, but you hear everything"
+            },
+            {
+              "name": "A car with the keys in it",
+              "desc": "Will not start, guaranteed"
+            },
+            {
+              "name": "The basement",
+              "desc": "Never go to the basement"
+            },
+            {
+              "name": "The police station",
+              "desc": "The one cop is an idiot"
+            },
+            {
+              "name": "A crowded Walmart",
+              "desc": "Safety in witnesses"
+            },
+            {
+              "name": "The church",
+              "desc": "Demons laugh at this"
+            },
+            {
+              "name": "A tree house",
+              "desc": "Killer can't climb ladders, maybe"
+            }
+          ]
+        },
+        {
+          "name": "Weapon",
+          "options": [
+            {
+              "name": "A shotgun",
+              "desc": "Only works once"
+            },
+            {
+              "name": "A kitchen knife",
+              "desc": "Classic"
+            },
+            {
+              "name": "A chainsaw",
+              "desc": "Great until it stalls"
+            },
+            {
+              "name": "Holy water",
+              "desc": "Only if it's a demon"
+            },
+            {
+              "name": "A flare",
+              "desc": "Lights the place and you"
+            },
+            {
+              "name": "A crucifix",
+              "desc": "Same as above"
+            },
+            {
+              "name": "A cast iron pan",
+              "desc": "Reliable"
+            },
+            {
+              "name": "A hairspray and a lighter",
+              "desc": "Homemade flamethrower"
+            },
+            {
+              "name": "A baseball bat",
+              "desc": "Swing for the fences"
+            },
+            {
+              "name": "Bad jokes",
+              "desc": "You're the comic relief, you die first"
+            }
+          ]
+        },
+        {
+          "name": "Rule you follow",
+          "options": [
+            {
+              "name": "Never say \"I'll be right back\"",
+              "desc": "The golden rule"
+            },
+            {
+              "name": "Never have sex",
+              "desc": "You'll survive, sadly"
+            },
+            {
+              "name": "Never split up",
+              "desc": "Strength in numbers"
+            },
+            {
+              "name": "Never investigate the noise",
+              "desc": "Smart"
+            },
+            {
+              "name": "Always double tap",
+              "desc": "Zombieland rule 2"
+            },
+            {
+              "name": "Never read Latin out loud",
+              "desc": "Demon summoning 101"
+            },
+            {
+              "name": "Don't trust the creepy kid",
+              "desc": "Smart move"
+            },
+            {
+              "name": "Never trust the town drunk",
+              "desc": "He's actually right"
+            },
+            {
+              "name": "Be the final girl",
+              "desc": "Gender optional"
+            },
+            {
+              "name": "Never answer the phone",
+              "desc": "Ghostface can't get you"
+            }
+          ]
+        },
+        {
+          "name": "Partner in survival",
+          "options": [
+            {
+              "name": "The final girl",
+              "desc": "Best odds"
+            },
+            {
+              "name": "The jock",
+              "desc": "Dies third"
+            },
+            {
+              "name": "The nerd",
+              "desc": "Knows all the rules"
+            },
+            {
+              "name": "A priest",
+              "desc": "Has seen this before"
+            },
+            {
+              "name": "The sheriff",
+              "desc": "Clueless"
+            },
+            {
+              "name": "The comic relief",
+              "desc": "Dies first"
+            },
+            {
+              "name": "A psychic",
+              "desc": "Knows when it's coming"
+            },
+            {
+              "name": "A dog",
+              "desc": "Dies first, sadly"
+            },
+            {
+              "name": "The killer's mom",
+              "desc": "Can talk him down"
+            },
+            {
+              "name": "The creepy old caretaker",
+              "desc": "Warned you all"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Open the worst restaurant in town",
+      "icon": "🍔",
+      "rounds": [
+        {
+          "name": "Theme",
+          "options": [
+            {
+              "name": "Hospital themed",
+              "desc": "Food served on gurneys"
+            },
+            {
+              "name": "Prison themed",
+              "desc": "Meals through a slot"
+            },
+            {
+              "name": "Funeral home cuisine",
+              "desc": "Eat in coffins"
+            },
+            {
+              "name": "Ex's revenge bistro",
+              "desc": "Every dish is named after a breakup"
+            },
+            {
+              "name": "Medieval torture tavern",
+              "desc": "Ambience is screaming"
+            },
+            {
+              "name": "Clown themed",
+              "desc": "Nightmares"
+            },
+            {
+              "name": "IRS waiting room",
+              "desc": "Lines and despair"
+            },
+            {
+              "name": "Gym themed",
+              "desc": "Only protein shakes"
+            },
+            {
+              "name": "Nude dining",
+              "desc": "Hygiene concerns"
+            },
+            {
+              "name": "Silent restaurant",
+              "desc": "Speak and get kicked out"
+            }
+          ]
+        },
+        {
+          "name": "Signature dish",
+          "options": [
+            {
+              "name": "Sushi from a gas station",
+              "desc": "Brave"
+            },
+            {
+              "name": "Deep fried butter",
+              "desc": "Heart attack on a stick"
+            },
+            {
+              "name": "Microwaved fish",
+              "desc": "Office war crime"
+            },
+            {
+              "name": "Cereal with orange juice",
+              "desc": "Psychopath energy"
+            },
+            {
+              "name": "Grandma's recipe, but she hated you",
+              "desc": "Spite flavor"
+            },
+            {
+              "name": "Mayonnaise soup",
+              "desc": "Vile"
+            },
+            {
+              "name": "Ketchup steak",
+              "desc": "Chef cries"
+            },
+            {
+              "name": "Raw chicken tartare",
+              "desc": "Russian roulette"
+            },
+            {
+              "name": "Tuna ice cream",
+              "desc": "Why"
+            },
+            {
+              "name": "Breast milk cheese",
+              "desc": "Controversial"
+            }
+          ]
+        },
+        {
+          "name": "Staff",
+          "options": [
+            {
+              "name": "A Gordon Ramsay wannabe",
+              "desc": "Screams at customers"
+            },
+            {
+              "name": "A depressed waiter",
+              "desc": "Shares his trauma at every table"
+            },
+            {
+              "name": "An ex convict chef",
+              "desc": "Mean knife skills"
+            },
+            {
+              "name": "Your drunk uncle",
+              "desc": "Bartender"
+            },
+            {
+              "name": "A robot",
+              "desc": "Glitches and insults"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Tells customers they look tired"
+            },
+            {
+              "name": "A mime",
+              "desc": "Takes orders silently"
+            },
+            {
+              "name": "A sommelier who just reads labels",
+              "desc": "Fake fancy"
+            },
+            {
+              "name": "A teenager on TikTok",
+              "desc": "Films customers"
+            },
+            {
+              "name": "Michelin inspector in disguise",
+              "desc": "Doomed"
+            }
+          ]
+        },
+        {
+          "name": "Marketing",
+          "options": [
+            {
+              "name": "Free food poisoning",
+              "desc": "Bold honesty"
+            },
+            {
+              "name": "Yelp war with the place next door",
+              "desc": "Petty"
+            },
+            {
+              "name": "Influencer free meals",
+              "desc": "Bad reviews anyway"
+            },
+            {
+              "name": "Slogan \"Better than starving\"",
+              "desc": "Honest"
+            },
+            {
+              "name": "Drive thru only",
+              "desc": "Lazy"
+            },
+            {
+              "name": "Celebrity endorsement from Charlie Sheen",
+              "desc": "Winning"
+            },
+            {
+              "name": "Buy one get one funeral",
+              "desc": "Dark"
+            },
+            {
+              "name": "Mascot is a dead chicken",
+              "desc": "Morbid"
+            },
+            {
+              "name": "Open only from 3 to 5am",
+              "desc": "Drunk audience"
+            },
+            {
+              "name": "No marketing",
+              "desc": "Doomed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a breakup",
+      "icon": "💔",
+      "rounds": [
+        {
+          "name": "Coping mechanism",
+          "options": [
+            {
+              "name": "Ice cream for every meal",
+              "desc": "Classic"
+            },
+            {
+              "name": "Rebound sex",
+              "desc": "Fast healing, slow regret"
+            },
+            {
+              "name": "Therapy",
+              "desc": "Expensive, works"
+            },
+            {
+              "name": "Revenge body",
+              "desc": "Gym rage"
+            },
+            {
+              "name": "Getting a pet",
+              "desc": "New love"
+            },
+            {
+              "name": "Drunk texting",
+              "desc": "Self sabotage"
+            },
+            {
+              "name": "Burning their stuff",
+              "desc": "Cathartic"
+            },
+            {
+              "name": "Moving to Bali",
+              "desc": "Eat Pray Love"
+            },
+            {
+              "name": "Cutting your own hair",
+              "desc": "Bad decision"
+            },
+            {
+              "name": "Becoming a monk",
+              "desc": "Extreme"
+            }
+          ]
+        },
+        {
+          "name": "Friend to call",
+          "options": [
+            {
+              "name": "Your therapist",
+              "desc": "Expensive"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Always hated your ex"
+            },
+            {
+              "name": "Your wildest friend",
+              "desc": "Strip club rescue"
+            },
+            {
+              "name": "Your ex's best friend",
+              "desc": "Revenge sex?"
+            },
+            {
+              "name": "Your cat",
+              "desc": "Can't talk, perfect listener"
+            },
+            {
+              "name": "Your bartender",
+              "desc": "Professional listener"
+            },
+            {
+              "name": "Your yoga teacher",
+              "desc": "Breathe through it"
+            },
+            {
+              "name": "A psychic",
+              "desc": "Says they'll come back"
+            },
+            {
+              "name": "Your priest",
+              "desc": "Shame spiral"
+            },
+            {
+              "name": "Your other ex",
+              "desc": "Messy"
+            }
+          ]
+        },
+        {
+          "name": "Revenge",
+          "options": [
+            {
+              "name": "Sleep with their best friend",
+              "desc": "Atomic"
+            },
+            {
+              "name": "Post a glow up pic",
+              "desc": "Subtle"
+            },
+            {
+              "name": "Key their car",
+              "desc": "Carrie Underwood style"
+            },
+            {
+              "name": "Tell their mom everything",
+              "desc": "Nuclear"
+            },
+            {
+              "name": "Win the lottery",
+              "desc": "Ultimate"
+            },
+            {
+              "name": "Write a hit song about them",
+              "desc": "Taylor Swift method"
+            },
+            {
+              "name": "Date someone famous",
+              "desc": "Jealousy"
+            },
+            {
+              "name": "Nothing, just thrive",
+              "desc": "Mature"
+            },
+            {
+              "name": "Cancel their Netflix",
+              "desc": "Petty"
+            },
+            {
+              "name": "Send them a glitter bomb",
+              "desc": "Eternal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a corporate team building retreat",
+      "icon": "🧗",
+      "rounds": [
+        {
+          "name": "Activity",
+          "options": [
+            {
+              "name": "Trust falls",
+              "desc": "Your boss drops you"
+            },
+            {
+              "name": "Paintball",
+              "desc": "Shoot your boss legally"
+            },
+            {
+              "name": "Karaoke",
+              "desc": "Humiliation"
+            },
+            {
+              "name": "Ropes course",
+              "desc": "Fall in front of HR"
+            },
+            {
+              "name": "Escape room",
+              "desc": "With the most annoying coworkers"
+            },
+            {
+              "name": "Drum circle",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Cooking class",
+              "desc": "Fire hazard"
+            },
+            {
+              "name": "Spa day",
+              "desc": "Seeing your boss in a robe"
+            },
+            {
+              "name": "Silent meditation",
+              "desc": "Sleep"
+            },
+            {
+              "name": "Bowling",
+              "desc": "Beers"
+            }
+          ]
+        },
+        {
+          "name": "Coworker partner",
+          "options": [
+            {
+              "name": "The office gossip",
+              "desc": "Will spread your secrets"
+            },
+            {
+              "name": "The guy who microwaves fish",
+              "desc": "Smelly"
+            },
+            {
+              "name": "Your crush",
+              "desc": "Awkward and hot"
+            },
+            {
+              "name": "The intern",
+              "desc": "Will do the work"
+            },
+            {
+              "name": "Your boss",
+              "desc": "Kiss up time"
+            },
+            {
+              "name": "HR lady",
+              "desc": "Careful what you say"
+            },
+            {
+              "name": "The office drunk",
+              "desc": "Fun times"
+            },
+            {
+              "name": "The one who replies all",
+              "desc": "Annoying"
+            },
+            {
+              "name": "The CEO's nephew",
+              "desc": "Useless"
+            },
+            {
+              "name": "The quiet guy",
+              "desc": "Might be a serial killer"
+            }
+          ]
+        },
+        {
+          "name": "Survival strategy",
+          "options": [
+            {
+              "name": "Get drunk on day one",
+              "desc": "Fun until HR"
+            },
+            {
+              "name": "Hide in your room",
+              "desc": "Antisocial"
+            },
+            {
+              "name": "Hook up with a coworker",
+              "desc": "Bad idea"
+            },
+            {
+              "name": "Suck up to the boss",
+              "desc": "Promotion"
+            },
+            {
+              "name": "Fake an injury",
+              "desc": "Bench yourself"
+            },
+            {
+              "name": "Bring snacks",
+              "desc": "Popular"
+            },
+            {
+              "name": "Start a fight",
+              "desc": "Fired"
+            },
+            {
+              "name": "Be the MVP",
+              "desc": "Overachiever"
+            },
+            {
+              "name": "Go with the flow",
+              "desc": "Mediocre"
+            },
+            {
+              "name": "Take secret photos",
+              "desc": "Blackmail material"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Get revenge on your noisy neighbor",
+      "icon": "🔊",
+      "rounds": [
+        {
+          "name": "Weapon",
+          "options": [
+            {
+              "name": "Bagpipes at 6am",
+              "desc": "Scotland strikes back"
+            },
+            {
+              "name": "A rooster",
+              "desc": "Cock-a-doodle-doo"
+            },
+            {
+              "name": "Subwoofer facing their wall",
+              "desc": "Bass attack"
+            },
+            {
+              "name": "Drum set",
+              "desc": "Learn the hard way"
+            },
+            {
+              "name": "Karaoke machine",
+              "desc": "Celine Dion nightly"
+            },
+            {
+              "name": "Fart spray in their vents",
+              "desc": "Stinky revenge"
+            },
+            {
+              "name": "A baby monitor",
+              "desc": "Spy on them"
+            },
+            {
+              "name": "Ordering pizza to their door daily",
+              "desc": "Petty"
+            },
+            {
+              "name": "Calling the HOA",
+              "desc": "Karen move"
+            },
+            {
+              "name": "Moving out",
+              "desc": "Defeat"
+            }
+          ]
+        },
+        {
+          "name": "Accomplice",
+          "options": [
+            {
+              "name": "Your dog",
+              "desc": "Barks on command"
+            },
+            {
+              "name": "A crying baby you borrowed",
+              "desc": "Torture"
+            },
+            {
+              "name": "Your drummer friend",
+              "desc": "Practice sessions"
+            },
+            {
+              "name": "A mariachi band",
+              "desc": "Serenade"
+            },
+            {
+              "name": "Your landlord",
+              "desc": "Legal warfare"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Expensive"
+            },
+            {
+              "name": "The other neighbors",
+              "desc": "United front"
+            },
+            {
+              "name": "A priest",
+              "desc": "Exorcise them"
+            },
+            {
+              "name": "The cops",
+              "desc": "Noise complaint"
+            },
+            {
+              "name": "A ghost",
+              "desc": "Haunting"
+            }
+          ]
+        },
+        {
+          "name": "Endgame",
+          "options": [
+            {
+              "name": "They move out",
+              "desc": "Victory"
+            },
+            {
+              "name": "You become friends",
+              "desc": "Weird"
+            },
+            {
+              "name": "Lawsuit",
+              "desc": "Expensive"
+            },
+            {
+              "name": "They call the cops on you",
+              "desc": "Backfire"
+            },
+            {
+              "name": "You fall in love",
+              "desc": "Rom com"
+            },
+            {
+              "name": "War forever",
+              "desc": "Endless"
+            },
+            {
+              "name": "Peace treaty",
+              "desc": "Diplomatic"
+            },
+            {
+              "name": "You move out",
+              "desc": "Defeat"
+            },
+            {
+              "name": "You buy their house",
+              "desc": "Ultimate power"
+            },
+            {
+              "name": "You both get evicted",
+              "desc": "Mutual destruction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Plan your own funeral",
+      "icon": "⚰️",
+      "rounds": [
+        {
+          "name": "Venue",
+          "options": [
+            {
+              "name": "A church",
+              "desc": "Traditional"
+            },
+            {
+              "name": "A strip club",
+              "desc": "Final lap dance"
+            },
+            {
+              "name": "Your favorite bar",
+              "desc": "Open bar for mourners"
+            },
+            {
+              "name": "Beach",
+              "desc": "Ashes into the sea"
+            },
+            {
+              "name": "Las Vegas",
+              "desc": "Elvis officiates"
+            },
+            {
+              "name": "A football stadium",
+              "desc": "Big crowd"
+            },
+            {
+              "name": "Your backyard",
+              "desc": "Cheap"
+            },
+            {
+              "name": "A cemetery",
+              "desc": "Boring"
+            },
+            {
+              "name": "Disneyland",
+              "desc": "Illegal ashes in the Haunted Mansion"
+            },
+            {
+              "name": "Online on Zoom",
+              "desc": "Mute the crying"
+            }
+          ]
+        },
+        {
+          "name": "Music",
+          "options": [
+            {
+              "name": "Highway to Hell",
+              "desc": "Honest"
+            },
+            {
+              "name": "My Heart Will Go On",
+              "desc": "Dramatic"
+            },
+            {
+              "name": "Another One Bites the Dust",
+              "desc": "Funny"
+            },
+            {
+              "name": "Stayin' Alive",
+              "desc": "Ironic"
+            },
+            {
+              "name": "Celebration by Kool and the Gang",
+              "desc": "Party"
+            },
+            {
+              "name": "Bagpipes",
+              "desc": "Classic sad"
+            },
+            {
+              "name": "Baby Shark",
+              "desc": "Torture"
+            },
+            {
+              "name": "Despacito",
+              "desc": "Sexy"
+            },
+            {
+              "name": "Silence",
+              "desc": "Awkward"
+            },
+            {
+              "name": "Your own voice memos",
+              "desc": "Creepy"
+            }
+          ]
+        },
+        {
+          "name": "Coffin",
+          "options": [
+            {
+              "name": "Gold coffin",
+              "desc": "Pharaoh vibes"
+            },
+            {
+              "name": "Cardboard box",
+              "desc": "Budget"
+            },
+            {
+              "name": "Ikea flat pack",
+              "desc": "Assemble yourself"
+            },
+            {
+              "name": "Shaped like a hot dog",
+              "desc": "Ghana style"
+            },
+            {
+              "name": "Glass coffin",
+              "desc": "Snow White"
+            },
+            {
+              "name": "Your car",
+              "desc": "Buried in your Mustang"
+            },
+            {
+              "name": "A canoe",
+              "desc": "Viking funeral"
+            },
+            {
+              "name": "Bean bag",
+              "desc": "Comfy afterlife"
+            },
+            {
+              "name": "Nothing, donate the body",
+              "desc": "Science"
+            },
+            {
+              "name": "Cremation in a coffee can",
+              "desc": "Big Lebowski"
+            }
+          ]
+        },
+        {
+          "name": "Last words on the tombstone",
+          "options": [
+            {
+              "name": "\"I told you I was sick\"",
+              "desc": "Classic"
+            },
+            {
+              "name": "\"Be right back\"",
+              "desc": "Optimism"
+            },
+            {
+              "name": "\"Sex was good\"",
+              "desc": "Honest"
+            },
+            {
+              "name": "\"Who farted?\"",
+              "desc": "Final joke"
+            },
+            {
+              "name": "\"This sucks\"",
+              "desc": "True"
+            },
+            {
+              "name": "\"Not my fault\"",
+              "desc": "Defensive"
+            },
+            {
+              "name": "\"Check under the floorboards\"",
+              "desc": "Mysterious"
+            },
+            {
+              "name": "\"Game over\"",
+              "desc": "Gamer"
+            },
+            {
+              "name": "\"Out of office\"",
+              "desc": "Corporate"
+            },
+            {
+              "name": "\"Your mom\"",
+              "desc": "Last burn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Make it big in Hollywood",
+      "icon": "🎬",
+      "rounds": [
+        {
+          "name": "First role",
+          "options": [
+            {
+              "name": "Dead body number 2",
+              "desc": "Lies there"
+            },
+            {
+              "name": "A Marvel extra",
+              "desc": "Running from explosions"
+            },
+            {
+              "name": "Porn star",
+              "desc": "Fast start, career ending"
+            },
+            {
+              "name": "Commercial for hemorrhoid cream",
+              "desc": "Paycheck"
+            },
+            {
+              "name": "Voice of a cartoon frog",
+              "desc": "Kid fame"
+            },
+            {
+              "name": "A hot vampire",
+              "desc": "Teen girls go wild"
+            },
+            {
+              "name": "Soap opera villain",
+              "desc": "Evil twin"
+            },
+            {
+              "name": "Reality TV contestant",
+              "desc": "Fame with no talent"
+            },
+            {
+              "name": "Hallmark Christmas movie lead",
+              "desc": "Wholesome forever"
+            },
+            {
+              "name": "Stunt double",
+              "desc": "Broken bones"
+            }
+          ]
+        },
+        {
+          "name": "Agent",
+          "options": [
+            {
+              "name": "A shark",
+              "desc": "Gets results"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Biased"
+            },
+            {
+              "name": "A guy you met at a bar",
+              "desc": "Sketchy"
+            },
+            {
+              "name": "A Scientologist",
+              "desc": "Cult opportunities"
+            },
+            {
+              "name": "Ari Gold",
+              "desc": "Screams, wins"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Takes 50 percent"
+            },
+            {
+              "name": "Harvey Weinstein",
+              "desc": "Absolutely not"
+            },
+            {
+              "name": "A chatbot",
+              "desc": "Accurate contracts, no soul"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Expensive"
+            },
+            {
+              "name": "Nobody",
+              "desc": "Indie career"
+            }
+          ]
+        },
+        {
+          "name": "Career boost",
+          "options": [
+            {
+              "name": "Sex tape",
+              "desc": "Kim K method"
+            },
+            {
+              "name": "Celebrity relationship",
+              "desc": "Paparazzi"
+            },
+            {
+              "name": "Rehab",
+              "desc": "Comeback story"
+            },
+            {
+              "name": "Viral meme",
+              "desc": "Fame"
+            },
+            {
+              "name": "Oscar win",
+              "desc": "Respect"
+            },
+            {
+              "name": "Win a dance show",
+              "desc": "Show off"
+            },
+            {
+              "name": "Divorce a celebrity",
+              "desc": "Drama"
+            },
+            {
+              "name": "Feud with Kanye",
+              "desc": "Publicity"
+            },
+            {
+              "name": "Scientology",
+              "desc": "Tom Cruise wink"
+            },
+            {
+              "name": "Death",
+              "desc": "Legend status"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a Black Friday stampede",
+      "icon": "🛒",
+      "rounds": [
+        {
+          "name": "Armor",
+          "options": [
+            {
+              "name": "Hockey gear",
+              "desc": "Full protection"
+            },
+            {
+              "name": "Bubble wrap suit",
+              "desc": "Pop and roll"
+            },
+            {
+              "name": "Football helmet",
+              "desc": "Head safe"
+            },
+            {
+              "name": "Your grandma's walker",
+              "desc": "Battering ram"
+            },
+            {
+              "name": "Inflatable sumo suit",
+              "desc": "Bounce through crowds"
+            },
+            {
+              "name": "Shopping cart shield",
+              "desc": "Classic"
+            },
+            {
+              "name": "A crying baby",
+              "desc": "Instant path clearing"
+            },
+            {
+              "name": "Mall cop uniform",
+              "desc": "Fake authority"
+            },
+            {
+              "name": "Nothing",
+              "desc": "Pure chaos"
+            },
+            {
+              "name": "A Karen haircut",
+              "desc": "They'll fear you"
+            }
+          ]
+        },
+        {
+          "name": "Target item",
+          "options": [
+            {
+              "name": "85 inch TV for $99",
+              "desc": "Worth dying for"
+            },
+            {
+              "name": "PS5",
+              "desc": "Gamer's dream"
+            },
+            {
+              "name": "Air fryer",
+              "desc": "Basic"
+            },
+            {
+              "name": "Designer bag",
+              "desc": "Fight a socialite"
+            },
+            {
+              "name": "Toilet paper",
+              "desc": "Pandemic flashbacks"
+            },
+            {
+              "name": "Instant Pot",
+              "desc": "Mom's dream"
+            },
+            {
+              "name": "Barbie Dreamhouse",
+              "desc": "Mom fight club"
+            },
+            {
+              "name": "Electric scooter",
+              "desc": "Ride out of the stampede"
+            },
+            {
+              "name": "Mattress",
+              "desc": "Can't carry it"
+            },
+            {
+              "name": "A cheap vibrator",
+              "desc": "Embarrassing at checkout"
+            }
+          ]
+        },
+        {
+          "name": "Strategy",
+          "options": [
+            {
+              "name": "Arrive at 2am",
+              "desc": "Dedication"
+            },
+            {
+              "name": "Push grandmas",
+              "desc": "Morally bankrupt"
+            },
+            {
+              "name": "Hide items in the wrong aisle",
+              "desc": "Pro trick"
+            },
+            {
+              "name": "Fake a heart attack",
+              "desc": "Space clears"
+            },
+            {
+              "name": "Bribe an employee",
+              "desc": "Inside access"
+            },
+            {
+              "name": "Online shopping",
+              "desc": "Sane"
+            },
+            {
+              "name": "Team up with strangers",
+              "desc": "Cooperation"
+            },
+            {
+              "name": "Elbow everyone",
+              "desc": "Violence"
+            },
+            {
+              "name": "Wait until the end",
+              "desc": "Leftovers"
+            },
+            {
+              "name": "Pray",
+              "desc": "God hates Black Friday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Start a cult",
+      "icon": "🕯️",
+      "rounds": [
+        {
+          "name": "Holy book",
+          "options": [
+            {
+              "name": "Fifty Shades of Grey",
+              "desc": "Erotic gospel"
+            },
+            {
+              "name": "IKEA instructions",
+              "desc": "Confusing faith"
+            },
+            {
+              "name": "Harry Potter",
+              "desc": "Magic religion"
+            },
+            {
+              "name": "Your diary from 8th grade",
+              "desc": "Cringe scripture"
+            },
+            {
+              "name": "A Cheesecake Factory menu",
+              "desc": "Holy and endless"
+            },
+            {
+              "name": "The tax code",
+              "desc": "Nobody understands it"
+            },
+            {
+              "name": "Twilight",
+              "desc": "Vampire church"
+            },
+            {
+              "name": "Your Twitter archive",
+              "desc": "Angry gospel"
+            },
+            {
+              "name": "The Bible, but backwards",
+              "desc": "Edgy"
+            },
+            {
+              "name": "Nothing, just vibes",
+              "desc": "Very modern"
+            }
+          ]
+        },
+        {
+          "name": "Ritual",
+          "options": [
+            {
+              "name": "Group naps",
+              "desc": "Popular"
+            },
+            {
+              "name": "Naked yoga",
+              "desc": "Spicy"
+            },
+            {
+              "name": "Chanting Britney lyrics",
+              "desc": "Toxic"
+            },
+            {
+              "name": "Drinking from a goblet",
+              "desc": "Sangria"
+            },
+            {
+              "name": "Burning your ex's photos",
+              "desc": "Healing"
+            },
+            {
+              "name": "Karaoke Sundays",
+              "desc": "Fun"
+            },
+            {
+              "name": "Donating everything",
+              "desc": "Classic cult"
+            },
+            {
+              "name": "Fasting",
+              "desc": "Hungry"
+            },
+            {
+              "name": "Ice baths",
+              "desc": "Painful"
+            },
+            {
+              "name": "Brunch",
+              "desc": "Holy mimosas"
+            }
+          ]
+        },
+        {
+          "name": "Recruitment method",
+          "options": [
+            {
+              "name": "TikTok",
+              "desc": "Viral cult"
+            },
+            {
+              "name": "Door to door",
+              "desc": "Old school"
+            },
+            {
+              "name": "Free pizza",
+              "desc": "College kids"
+            },
+            {
+              "name": "Dating apps",
+              "desc": "Seduction"
+            },
+            {
+              "name": "Hot yoga studio",
+              "desc": "Already brainwashed"
+            },
+            {
+              "name": "Mlm style",
+              "desc": "Pyramid of faith"
+            },
+            {
+              "name": "Conspiracy forums",
+              "desc": "Easy targets"
+            },
+            {
+              "name": "Free therapy",
+              "desc": "Manipulative"
+            },
+            {
+              "name": "Church parking lot",
+              "desc": "Steal members"
+            },
+            {
+              "name": "Family reunion",
+              "desc": "Cousins first"
+            }
+          ]
+        },
+        {
+          "name": "Compound location",
+          "options": [
+            {
+              "name": "Desert in Nevada",
+              "desc": "Classic"
+            },
+            {
+              "name": "Abandoned Walmart",
+              "desc": "Retail religion"
+            },
+            {
+              "name": "Private island",
+              "desc": "Epstein vibes"
+            },
+            {
+              "name": "Your mom's basement",
+              "desc": "Small"
+            },
+            {
+              "name": "Mountain lodge",
+              "desc": "Scenic"
+            },
+            {
+              "name": "Vegas penthouse",
+              "desc": "Party church"
+            },
+            {
+              "name": "Old prison",
+              "desc": "Ironic"
+            },
+            {
+              "name": "Floating barge",
+              "desc": "International waters"
+            },
+            {
+              "name": "Swamp in Florida",
+              "desc": "Gators as guards"
+            },
+            {
+              "name": "Abandoned theme park",
+              "desc": "Creepy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Get rich fast",
+      "icon": "💰",
+      "rounds": [
+        {
+          "name": "Scheme",
+          "options": [
+            {
+              "name": "Crypto",
+              "desc": "Moon or rug"
+            },
+            {
+              "name": "Lottery",
+              "desc": "Pure luck"
+            },
+            {
+              "name": "OnlyFans",
+              "desc": "Feet only"
+            },
+            {
+              "name": "Marry a rich old guy",
+              "desc": "Wait patiently"
+            },
+            {
+              "name": "Rob a bank",
+              "desc": "Classic"
+            },
+            {
+              "name": "Sell kidneys",
+              "desc": "You have two"
+            },
+            {
+              "name": "Start an MLM",
+              "desc": "Ruin friendships"
+            },
+            {
+              "name": "Write a self help book",
+              "desc": "Scam with a hardcover"
+            },
+            {
+              "name": "Sue McDonald's",
+              "desc": "Hot coffee method"
+            },
+            {
+              "name": "Day trading",
+              "desc": "Lose everything"
+            }
+          ]
+        },
+        {
+          "name": "Business partner",
+          "options": [
+            {
+              "name": "Elon Musk",
+              "desc": "Erratic genius"
+            },
+            {
+              "name": "Your grandma",
+              "desc": "Knits and invests"
+            },
+            {
+              "name": "Your drunk uncle",
+              "desc": "Has a \"great idea\""
+            },
+            {
+              "name": "A guy from a spam email",
+              "desc": "Very legit, very urgent"
+            },
+            {
+              "name": "Jordan Belfort",
+              "desc": "Wolf energy"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Bad idea"
+            },
+            {
+              "name": "A mafia boss",
+              "desc": "Fast money"
+            },
+            {
+              "name": "Shark Tank judge",
+              "desc": "Needs equity"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Protects you"
+            },
+            {
+              "name": "Your cat",
+              "desc": "Mascot"
+            }
+          ]
+        },
+        {
+          "name": "Way to spend it",
+          "options": [
+            {
+              "name": "Buy an island",
+              "desc": "Rich solitude"
+            },
+            {
+              "name": "Gold toilet",
+              "desc": "Flex"
+            },
+            {
+              "name": "Pay off your student debt",
+              "desc": "Boring"
+            },
+            {
+              "name": "Lambo",
+              "desc": "Midlife crisis"
+            },
+            {
+              "name": "Buy your ex's house",
+              "desc": "Petty"
+            },
+            {
+              "name": "Retire at 30",
+              "desc": "Dream"
+            },
+            {
+              "name": "Fund a cult",
+              "desc": "Weird"
+            },
+            {
+              "name": "Buy your boss's company",
+              "desc": "Revenge"
+            },
+            {
+              "name": "Give it all away",
+              "desc": "Saint"
+            },
+            {
+              "name": "Blow it in Vegas",
+              "desc": "Classic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive the Titanic",
+      "icon": "🚢",
+      "rounds": [
+        {
+          "name": "Ticket class",
+          "options": [
+            {
+              "name": "First class",
+              "desc": "Lifeboats first"
+            },
+            {
+              "name": "Second class",
+              "desc": "Maybe"
+            },
+            {
+              "name": "Third class",
+              "desc": "Locked below deck"
+            },
+            {
+              "name": "Stowaway",
+              "desc": "Freezing"
+            },
+            {
+              "name": "Captain's crew",
+              "desc": "Duty to die"
+            },
+            {
+              "name": "Band member",
+              "desc": "Keep playing"
+            },
+            {
+              "name": "Ship's chef",
+              "desc": "Kitchen fires"
+            },
+            {
+              "name": "Coal shoveler",
+              "desc": "Doomed"
+            },
+            {
+              "name": "Leonardo's sketch model",
+              "desc": "Very distracting"
+            },
+            {
+              "name": "Rose's mom",
+              "desc": "Lifeboat secured"
+            }
+          ]
+        },
+        {
+          "name": "Survival item",
+          "options": [
+            {
+              "name": "A door",
+              "desc": "Fits two, apparently"
+            },
+            {
+              "name": "Life jacket",
+              "desc": "Basic"
+            },
+            {
+              "name": "Whiskey",
+              "desc": "Warm inside"
+            },
+            {
+              "name": "Inflatable flamingo",
+              "desc": "Fun way to die"
+            },
+            {
+              "name": "Blanket",
+              "desc": "Freezing still"
+            },
+            {
+              "name": "Lifeboat ticket",
+              "desc": "Golden"
+            },
+            {
+              "name": "Swim training",
+              "desc": "Useful"
+            },
+            {
+              "name": "Hot water bottle",
+              "desc": "Lukewarm"
+            },
+            {
+              "name": "A heater",
+              "desc": "Electric, in the ocean"
+            },
+            {
+              "name": "Jack's sketchbook",
+              "desc": "Art, not survival"
+            }
+          ]
+        },
+        {
+          "name": "Plan when it sinks",
+          "options": [
+            {
+              "name": "Climb to the top",
+              "desc": "Final moments with a view"
+            },
+            {
+              "name": "Steal a lifeboat",
+              "desc": "Brave"
+            },
+            {
+              "name": "Pretend to be a woman",
+              "desc": "Classic cowardice"
+            },
+            {
+              "name": "Hug Leo",
+              "desc": "Romance"
+            },
+            {
+              "name": "Jump early",
+              "desc": "Smart"
+            },
+            {
+              "name": "Party with the band",
+              "desc": "Cool death"
+            },
+            {
+              "name": "Swim to an iceberg",
+              "desc": "Bad"
+            },
+            {
+              "name": "Hide in a lifeboat under blankets",
+              "desc": "Sneaky"
+            },
+            {
+              "name": "Pray",
+              "desc": "Useless"
+            },
+            {
+              "name": "Write a goodbye letter",
+              "desc": "Emotional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win a bar fight",
+      "icon": "🍺",
+      "rounds": [
+        {
+          "name": "Weapon",
+          "options": [
+            {
+              "name": "Beer bottle",
+              "desc": "Classic"
+            },
+            {
+              "name": "Pool cue",
+              "desc": "Reach"
+            },
+            {
+              "name": "Bar stool",
+              "desc": "Western style"
+            },
+            {
+              "name": "Dart",
+              "desc": "Pointy"
+            },
+            {
+              "name": "Your belt",
+              "desc": "Old school"
+            },
+            {
+              "name": "Chair",
+              "desc": "WWE style"
+            },
+            {
+              "name": "Bouncer",
+              "desc": "Pay him off"
+            },
+            {
+              "name": "Salt shaker",
+              "desc": "Eyes"
+            },
+            {
+              "name": "Peanuts",
+              "desc": "Annoying"
+            },
+            {
+              "name": "Tequila shot to the face",
+              "desc": "Burning"
+            }
+          ]
+        },
+        {
+          "name": "Fighting style",
+          "options": [
+            {
+              "name": "Drunken boxing",
+              "desc": "Jackie Chan"
+            },
+            {
+              "name": "MMA",
+              "desc": "Professional"
+            },
+            {
+              "name": "Bitch slapping",
+              "desc": "Humiliating"
+            },
+            {
+              "name": "Wrestling",
+              "desc": "Hugging violently"
+            },
+            {
+              "name": "Kicking",
+              "desc": "Karate kid"
+            },
+            {
+              "name": "Screaming",
+              "desc": "Intimidation"
+            },
+            {
+              "name": "Running away",
+              "desc": "Survival"
+            },
+            {
+              "name": "Biting",
+              "desc": "Mike Tyson"
+            },
+            {
+              "name": "Hair pulling",
+              "desc": "Effective"
+            },
+            {
+              "name": "Crying",
+              "desc": "Pity win"
+            }
+          ]
+        },
+        {
+          "name": "Backup",
+          "options": [
+            {
+              "name": "Your gym bro friends",
+              "desc": "Muscle"
+            },
+            {
+              "name": "The bartender with a bat",
+              "desc": "Respect"
+            },
+            {
+              "name": "Bikers",
+              "desc": "Instant win"
+            },
+            {
+              "name": "Your girlfriend",
+              "desc": "Fierce"
+            },
+            {
+              "name": "Your mom on FaceTime",
+              "desc": "Shame"
+            },
+            {
+              "name": "The cops",
+              "desc": "Fight over"
+            },
+            {
+              "name": "A random drunk",
+              "desc": "Joins anyone"
+            },
+            {
+              "name": "The DJ",
+              "desc": "Plays Eye of the Tiger"
+            },
+            {
+              "name": "Nobody",
+              "desc": "Alone"
+            },
+            {
+              "name": "A bachelorette party",
+              "desc": "Vicious"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Seduce someone at a funeral",
+      "icon": "🖤",
+      "rounds": [
+        {
+          "name": "Pickup line",
+          "options": [
+            {
+              "name": "\"Sorry for your loss, can I be your gain?\"",
+              "desc": "Bold"
+            },
+            {
+              "name": "\"I'm also grieving, let's grieve together\"",
+              "desc": "Smooth"
+            },
+            {
+              "name": "\"Did you know the deceased well?\"",
+              "desc": "Safe start"
+            },
+            {
+              "name": "\"He'd want us to be happy\"",
+              "desc": "Manipulative"
+            },
+            {
+              "name": "\"Want to get out of here?\"",
+              "desc": "Direct"
+            },
+            {
+              "name": "\"You look great in black\"",
+              "desc": "Compliment"
+            },
+            {
+              "name": "\"Life is short, as we can see\"",
+              "desc": "Dark"
+            },
+            {
+              "name": "\"Wanna get a drink after?\"",
+              "desc": "Classic"
+            },
+            {
+              "name": "\"I'm in the will\"",
+              "desc": "Gold digger bait"
+            },
+            {
+              "name": "Nothing, just cry sexily",
+              "desc": "Risky"
+            }
+          ]
+        },
+        {
+          "name": "Outfit",
+          "options": [
+            {
+              "name": "All black suit",
+              "desc": "Classic"
+            },
+            {
+              "name": "Low cut black dress",
+              "desc": "Scandalous"
+            },
+            {
+              "name": "Leather jacket",
+              "desc": "Rebel"
+            },
+            {
+              "name": "Sunglasses indoors",
+              "desc": "Mysterious"
+            },
+            {
+              "name": "A veil",
+              "desc": "Widow chic"
+            },
+            {
+              "name": "Hawaiian shirt",
+              "desc": "Wrong event"
+            },
+            {
+              "name": "Gym clothes",
+              "desc": "Disrespectful"
+            },
+            {
+              "name": "Gothic attire",
+              "desc": "On theme"
+            },
+            {
+              "name": "Your best lingerie",
+              "desc": "Under black clothes"
+            },
+            {
+              "name": "A tuxedo",
+              "desc": "Overdressed"
+            }
+          ]
+        },
+        {
+          "name": "Location to make a move",
+          "options": [
+            {
+              "name": "At the open casket",
+              "desc": "Tasteless"
+            },
+            {
+              "name": "Funeral reception buffet",
+              "desc": "Casual"
+            },
+            {
+              "name": "Church bathroom",
+              "desc": "Daring"
+            },
+            {
+              "name": "Parking lot",
+              "desc": "Smooth"
+            },
+            {
+              "name": "Graveside",
+              "desc": "Edgy"
+            },
+            {
+              "name": "In the limo",
+              "desc": "Classy"
+            },
+            {
+              "name": "The wake",
+              "desc": "Drunk and emotional"
+            },
+            {
+              "name": "Funeral home office",
+              "desc": "Kinky"
+            },
+            {
+              "name": "Choir loft",
+              "desc": "Holy"
+            },
+            {
+              "name": "Outside smoking",
+              "desc": "Natural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Escape a timeshare presentation",
+      "icon": "🏖️",
+      "rounds": [
+        {
+          "name": "Excuse",
+          "options": [
+            {
+              "name": "Fake pregnancy",
+              "desc": "Dramatic"
+            },
+            {
+              "name": "Fake heart attack",
+              "desc": "Very effective"
+            },
+            {
+              "name": "Fake food poisoning",
+              "desc": "Gross"
+            },
+            {
+              "name": "Pretend to speak only Klingon",
+              "desc": "Confusing"
+            },
+            {
+              "name": "Say you're broke",
+              "desc": "Honest"
+            },
+            {
+              "name": "Pretend to be on the run from the law",
+              "desc": "Rad"
+            },
+            {
+              "name": "Claim you have a second family waiting",
+              "desc": "Plausible"
+            },
+            {
+              "name": "Burst into tears",
+              "desc": "Uncomfortable"
+            },
+            {
+              "name": "Fall asleep loudly",
+              "desc": "Snore your way out"
+            },
+            {
+              "name": "Say you work for the IRS",
+              "desc": "Instant release"
+            }
+          ]
+        },
+        {
+          "name": "Bargaining chip",
+          "options": [
+            {
+              "name": "Your firstborn",
+              "desc": "Nope"
+            },
+            {
+              "name": "Fake credit card",
+              "desc": "Felony"
+            },
+            {
+              "name": "Your car keys",
+              "desc": "Collateral"
+            },
+            {
+              "name": "An IOU",
+              "desc": "Laughable"
+            },
+            {
+              "name": "Your kidney",
+              "desc": "Painful"
+            },
+            {
+              "name": "Your soul",
+              "desc": "Spooky"
+            },
+            {
+              "name": "Signing with a fake name",
+              "desc": "Fraud"
+            },
+            {
+              "name": "Your dog",
+              "desc": "Heartbreak"
+            },
+            {
+              "name": "Your ex's number",
+              "desc": "Petty"
+            },
+            {
+              "name": "Nothing",
+              "desc": "Stuck"
+            }
+          ]
+        },
+        {
+          "name": "Escape route",
+          "options": [
+            {
+              "name": "Bathroom window",
+              "desc": "Classic"
+            },
+            {
+              "name": "Hide in the gift shop",
+              "desc": "Sneaky"
+            },
+            {
+              "name": "Fire alarm",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Run to the beach",
+              "desc": "Freedom"
+            },
+            {
+              "name": "Free buffet distraction",
+              "desc": "Food first"
+            },
+            {
+              "name": "Take a hostage",
+              "desc": "Felony"
+            },
+            {
+              "name": "Call your mom",
+              "desc": "Embarrassing"
+            },
+            {
+              "name": "Swim away",
+              "desc": "Dramatic"
+            },
+            {
+              "name": "Fake an emergency phone call",
+              "desc": "Easy"
+            },
+            {
+              "name": "Sign the contract",
+              "desc": "Defeat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a night in a haunted house",
+      "icon": "👻",
+      "rounds": [
+        {
+          "name": "Light source",
+          "options": [
+            {
+              "name": "Industrial floodlight",
+              "desc": "Ghosts hate good lighting"
+            },
+            {
+              "name": "A candle",
+              "desc": "Blows out at the worst moment"
+            },
+            {
+              "name": "Your phone at 3%",
+              "desc": "Brief hope"
+            },
+            {
+              "name": "A lighter",
+              "desc": "Burns your thumb"
+            },
+            {
+              "name": "Glow sticks",
+              "desc": "Rave in hell"
+            },
+            {
+              "name": "A headlamp",
+              "desc": "Practical and ugly"
+            },
+            {
+              "name": "Christmas lights",
+              "desc": "Festive possession"
+            },
+            {
+              "name": "A Ouija board that glows",
+              "desc": "Absolutely not"
+            },
+            {
+              "name": "Night vision camera",
+              "desc": "Paranormal Activity vibes"
+            },
+            {
+              "name": "Nothing",
+              "desc": "Pure faith"
+            }
+          ]
+        },
+        {
+          "name": "Protection",
+          "options": [
+            {
+              "name": "A priest",
+              "desc": "Professional exorcist"
+            },
+            {
+              "name": "Holy water from a gas station",
+              "desc": "Questionable blessing"
+            },
+            {
+              "name": "A salt circle",
+              "desc": "Works if you don't sneeze"
+            },
+            {
+              "name": "Sage",
+              "desc": "Smells nice, does nothing"
+            },
+            {
+              "name": "Your grandma's rosary",
+              "desc": "Spiritually heavy"
+            },
+            {
+              "name": "A shotgun",
+              "desc": "Useless against ghosts, good for morale"
+            },
+            {
+              "name": "A psychic",
+              "desc": "Talks to the ghosts, demands payment"
+            },
+            {
+              "name": "A crucifix from Etsy",
+              "desc": "Handmade faith"
+            },
+            {
+              "name": "A cat",
+              "desc": "Sees ghosts, does not help"
+            },
+            {
+              "name": "Pepper spray",
+              "desc": "Ghosts have no eyes"
+            }
+          ]
+        },
+        {
+          "name": "Plan",
+          "options": [
+            {
+              "name": "Make friends with the ghost",
+              "desc": "Roommate vibes"
+            },
+            {
+              "name": "Live stream everything",
+              "desc": "Views if you die"
+            },
+            {
+              "name": "Sleep through it",
+              "desc": "Bold"
+            },
+            {
+              "name": "Hide in the bathtub",
+              "desc": "Classic death spot"
+            },
+            {
+              "name": "Leave at midnight",
+              "desc": "Smart and cowardly"
+            },
+            {
+              "name": "Have sex to scare the ghost",
+              "desc": "Awkward for everyone"
+            },
+            {
+              "name": "Perform an exorcism from YouTube",
+              "desc": "Amateur hour"
+            },
+            {
+              "name": "Read the diary in the attic",
+              "desc": "Terrible idea"
+            },
+            {
+              "name": "Play loud reggaeton",
+              "desc": "Ghosts flee from bad music"
+            },
+            {
+              "name": "Call Ghostbusters",
+              "desc": "Who you gonna call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a week with no phone",
+      "icon": "📵",
+      "rounds": [
+        {
+          "name": "Replacement hobby",
+          "options": [
+            {
+              "name": "Knitting",
+              "desc": "Grandma energy"
+            },
+            {
+              "name": "Masturbation",
+              "desc": "Extremely productive week"
+            },
+            {
+              "name": "Reading actual books",
+              "desc": "Who are you"
+            },
+            {
+              "name": "Talking to your family",
+              "desc": "Terrifying"
+            },
+            {
+              "name": "Day drinking",
+              "desc": "Time flies"
+            },
+            {
+              "name": "Staring at walls",
+              "desc": "Meditation, technically"
+            },
+            {
+              "name": "Gardening",
+              "desc": "Accidental zen"
+            },
+            {
+              "name": "Writing letters",
+              "desc": "Pen pal era"
+            },
+            {
+              "name": "Taking up jogging",
+              "desc": "Running from your problems"
+            },
+            {
+              "name": "Cleaning obsessively",
+              "desc": "Your house sparkles, your mind breaks"
+            }
+          ]
+        },
+        {
+          "name": "Emergency device",
+          "options": [
+            {
+              "name": "A pager",
+              "desc": "1995 vibes"
+            },
+            {
+              "name": "A landline",
+              "desc": "Only your mom calls"
+            },
+            {
+              "name": "Walkie talkie",
+              "desc": "Over and out"
+            },
+            {
+              "name": "Carrier pigeon",
+              "desc": "Slow but adorable"
+            },
+            {
+              "name": "A smoke signal",
+              "desc": "Neighbors call 911"
+            },
+            {
+              "name": "A Tamagotchi",
+              "desc": "Something to care for"
+            },
+            {
+              "name": "A flip phone",
+              "desc": "Snake game only"
+            },
+            {
+              "name": "Your neighbor's Wi-Fi password",
+              "desc": "Temptation"
+            },
+            {
+              "name": "A smartwatch",
+              "desc": "Cheater"
+            },
+            {
+              "name": "A radio",
+              "desc": "Old news"
+            }
+          ]
+        },
+        {
+          "name": "Companion",
+          "options": [
+            {
+              "name": "Your grandpa",
+              "desc": "Will explain the 1950s"
+            },
+            {
+              "name": "A hippie",
+              "desc": "Thrives"
+            },
+            {
+              "name": "A monk",
+              "desc": "Already lives this life"
+            },
+            {
+              "name": "Your therapist",
+              "desc": "Charges for the withdrawal"
+            },
+            {
+              "name": "A Gen Z teenager",
+              "desc": "Dies on day 2"
+            },
+            {
+              "name": "An Amish guy",
+              "desc": "Laughs at you"
+            },
+            {
+              "name": "A dog",
+              "desc": "Never had a phone, still happy"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Emotional withdrawal x2"
+            },
+            {
+              "name": "A prisoner",
+              "desc": "Pro at boredom"
+            },
+            {
+              "name": "Nobody",
+              "desc": "Pure isolation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Become a supervillain",
+      "icon": "🦹",
+      "rounds": [
+        {
+          "name": "Evil lair",
+          "options": [
+            {
+              "name": "Volcano",
+              "desc": "Classic"
+            },
+            {
+              "name": "Underground bunker",
+              "desc": "Cozy evil"
+            },
+            {
+              "name": "Abandoned mall",
+              "desc": "Retail evil"
+            },
+            {
+              "name": "Your mom's basement",
+              "desc": "Embarrassing"
+            },
+            {
+              "name": "Skyscraper penthouse",
+              "desc": "Corporate evil"
+            },
+            {
+              "name": "Moon base",
+              "desc": "Out of this world"
+            },
+            {
+              "name": "Submarine",
+              "desc": "Underwater evil"
+            },
+            {
+              "name": "Haunted castle",
+              "desc": "Dracula style"
+            },
+            {
+              "name": "Space station",
+              "desc": "Bezos vibes"
+            },
+            {
+              "name": "A Chuck E. Cheese",
+              "desc": "Pure evil"
+            }
+          ]
+        },
+        {
+          "name": "Evil plan",
+          "options": [
+            {
+              "name": "Steal the moon",
+              "desc": "Ambitious"
+            },
+            {
+              "name": "Make Mondays last forever",
+              "desc": "Pure evil"
+            },
+            {
+              "name": "Replace all coffee with decaf",
+              "desc": "Monstrous"
+            },
+            {
+              "name": "Turn everyone into pugs",
+              "desc": "Cute evil"
+            },
+            {
+              "name": "Erase all porn from the internet",
+              "desc": "The world riots"
+            },
+            {
+              "name": "Make all toilets spray upward",
+              "desc": "Wet evil"
+            },
+            {
+              "name": "Ban tacos",
+              "desc": "Genocide"
+            },
+            {
+              "name": "Make everyone a Karen",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Make every song Baby Shark",
+              "desc": "Torture"
+            },
+            {
+              "name": "Rename every city to your ex's name",
+              "desc": "Petty evil"
+            }
+          ]
+        },
+        {
+          "name": "Henchman",
+          "options": [
+            {
+              "name": "Minions",
+              "desc": "Cute and stupid"
+            },
+            {
+              "name": "A shark with laser beams",
+              "desc": "Requested"
+            },
+            {
+              "name": "A drunk clown",
+              "desc": "Scary"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Bossy"
+            },
+            {
+              "name": "A ninja",
+              "desc": "Silent"
+            },
+            {
+              "name": "A robot army",
+              "desc": "Glitchy"
+            },
+            {
+              "name": "The guy from accounting",
+              "desc": "Boring but loyal"
+            },
+            {
+              "name": "A goth teenager",
+              "desc": "Moody"
+            },
+            {
+              "name": "A cat",
+              "desc": "Strokable villain accessory"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Loyalty issues"
+            }
+          ]
+        },
+        {
+          "name": "Weakness",
+          "options": [
+            {
+              "name": "Kryptonite",
+              "desc": "Classic"
+            },
+            {
+              "name": "Cute dogs",
+              "desc": "Melt"
+            },
+            {
+              "name": "Lactose intolerance",
+              "desc": "Explosive"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Instant surrender"
+            },
+            {
+              "name": "Tickles",
+              "desc": "Laughing to death"
+            },
+            {
+              "name": "Bad Wi-Fi",
+              "desc": "Plans ruined"
+            },
+            {
+              "name": "Tequila",
+              "desc": "Drunk texting your nemesis"
+            },
+            {
+              "name": "Sunlight",
+              "desc": "Vampire problems"
+            },
+            {
+              "name": "Spiders",
+              "desc": "Screaming"
+            },
+            {
+              "name": "Sex",
+              "desc": "Distracted mid plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Become the CEO of a big tech company",
+      "icon": "💻",
+      "rounds": [
+        {
+          "name": "Product",
+          "options": [
+            {
+              "name": "Smart toilet",
+              "desc": "Monitors your poop"
+            },
+            {
+              "name": "AI girlfriend",
+              "desc": "Lonely men's dream"
+            },
+            {
+              "name": "Crypto toaster",
+              "desc": "Mines while toasting"
+            },
+            {
+              "name": "Self driving shopping cart",
+              "desc": "Chases you"
+            },
+            {
+              "name": "Social media for dogs",
+              "desc": "Dogstagram"
+            },
+            {
+              "name": "Metaverse funeral",
+              "desc": "Virtual mourning"
+            },
+            {
+              "name": "Smart condom",
+              "desc": "Tracks performance"
+            },
+            {
+              "name": "Brain chip",
+              "desc": "Musk vibes"
+            },
+            {
+              "name": "Uber for hugs",
+              "desc": "Weird"
+            },
+            {
+              "name": "Dating app for exes",
+              "desc": "Messy"
+            }
+          ]
+        },
+        {
+          "name": "Company perk",
+          "options": [
+            {
+              "name": "Unlimited vacation",
+              "desc": "Nobody takes it"
+            },
+            {
+              "name": "Free beer on tap",
+              "desc": "Productive?"
+            },
+            {
+              "name": "Nap pods",
+              "desc": "Snoring office"
+            },
+            {
+              "name": "Bring your dog to work",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Free therapy",
+              "desc": "Necessary"
+            },
+            {
+              "name": "Ping pong table",
+              "desc": "Cliché"
+            },
+            {
+              "name": "Free sushi",
+              "desc": "Fancy"
+            },
+            {
+              "name": "Free Uber",
+              "desc": "Getting home drunk"
+            },
+            {
+              "name": "4 day work week",
+              "desc": "Dream"
+            },
+            {
+              "name": "Free OnlyFans subscription",
+              "desc": "HR nightmare"
+            }
+          ]
+        },
+        {
+          "name": "Scandal",
+          "options": [
+            {
+              "name": "Data leak",
+              "desc": "Everyone's nudes online"
+            },
+            {
+              "name": "Sex scandal",
+              "desc": "Classic tech"
+            },
+            {
+              "name": "Tax fraud",
+              "desc": "Everyone does it"
+            },
+            {
+              "name": "Racist AI",
+              "desc": "Oops"
+            },
+            {
+              "name": "Stealing user data",
+              "desc": "Facebook move"
+            },
+            {
+              "name": "CEO tweeting at 3am",
+              "desc": "Musk"
+            },
+            {
+              "name": "Exploding phones",
+              "desc": "Samsung flashback"
+            },
+            {
+              "name": "Sweatshop factories",
+              "desc": "Ethically bankrupt"
+            },
+            {
+              "name": "Fake product",
+              "desc": "Theranos"
+            },
+            {
+              "name": "Hot tub board meeting",
+              "desc": "Bro culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Get the best revenge on an ex",
+      "icon": "😈",
+      "rounds": [
+        {
+          "name": "Tool",
+          "options": [
+            {
+              "name": "Their Netflix password",
+              "desc": "Petty power"
+            },
+            {
+              "name": "Shrimp in the curtain rods",
+              "desc": "Long game stink"
+            },
+            {
+              "name": "Their mom's number",
+              "desc": "Nuclear option"
+            },
+            {
+              "name": "A glitter bomb",
+              "desc": "Eternal"
+            },
+            {
+              "name": "Their search history",
+              "desc": "Screenshot and share"
+            },
+            {
+              "name": "Hot sauce in their lube",
+              "desc": "Burning revenge"
+            },
+            {
+              "name": "A billboard",
+              "desc": "Expensive"
+            },
+            {
+              "name": "Their phone backup",
+              "desc": "Information is power"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Legal pain"
+            },
+            {
+              "name": "A spray paint can",
+              "desc": "Vandalism"
+            }
+          ]
+        },
+        {
+          "name": "Accomplice",
+          "options": [
+            {
+              "name": "Their new partner",
+              "desc": "Unexpected"
+            },
+            {
+              "name": "Your best friend",
+              "desc": "Ride or die"
+            },
+            {
+              "name": "Their dog",
+              "desc": "Loves you more"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Petty queen"
+            },
+            {
+              "name": "A private investigator",
+              "desc": "Professional"
+            },
+            {
+              "name": "Their best friend",
+              "desc": "Traitor"
+            },
+            {
+              "name": "A hacker",
+              "desc": "Dangerous"
+            },
+            {
+              "name": "Their mom",
+              "desc": "Ultimate betrayal"
+            },
+            {
+              "name": "The mailman",
+              "desc": "Knows their schedule"
+            },
+            {
+              "name": "A psychic",
+              "desc": "Curses"
+            }
+          ]
+        },
+        {
+          "name": "Final move",
+          "options": [
+            {
+              "name": "Get hot and ignore them",
+              "desc": "The classic glow up"
+            },
+            {
+              "name": "Date their sibling",
+              "desc": "Thanksgiving drama"
+            },
+            {
+              "name": "Win the lottery",
+              "desc": "Karma"
+            },
+            {
+              "name": "Steal the dog",
+              "desc": "Custody fight"
+            },
+            {
+              "name": "Tell everyone their secrets",
+              "desc": "Messy"
+            },
+            {
+              "name": "Become famous",
+              "desc": "Make them regret it"
+            },
+            {
+              "name": "Marry rich",
+              "desc": "Revenge wedding"
+            },
+            {
+              "name": "Write a book",
+              "desc": "Bestseller"
+            },
+            {
+              "name": "Forgive them",
+              "desc": "Mature, boring"
+            },
+            {
+              "name": "Move on",
+              "desc": "Real revenge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive a road trip with your family",
+      "icon": "🚗",
+      "rounds": [
+        {
+          "name": "Car",
+          "options": [
+            {
+              "name": "Minivan",
+              "desc": "Soccer mom tank"
+            },
+            {
+              "name": "Convertible",
+              "desc": "Bugs in your teeth"
+            },
+            {
+              "name": "Station wagon",
+              "desc": "Vintage vacation"
+            },
+            {
+              "name": "RV",
+              "desc": "Shit tank duty"
+            },
+            {
+              "name": "Smart car",
+              "desc": "Clown car"
+            },
+            {
+              "name": "Pickup truck",
+              "desc": "Someone rides in the back"
+            },
+            {
+              "name": "Limousine",
+              "desc": "Fancy fights"
+            },
+            {
+              "name": "Tesla",
+              "desc": "Stop every 200 miles"
+            },
+            {
+              "name": "Your uncle's van",
+              "desc": "Creepy"
+            },
+            {
+              "name": "School bus",
+              "desc": "Chaos on wheels"
+            }
+          ]
+        },
+        {
+          "name": "Playlist",
+          "options": [
+            {
+              "name": "Disney classics",
+              "desc": "Kids win"
+            },
+            {
+              "name": "Taylor Swift",
+              "desc": "Breakup songs on loop"
+            },
+            {
+              "name": "80s hits",
+              "desc": "Dad rock"
+            },
+            {
+              "name": "Reggaeton",
+              "desc": "Mom twerking"
+            },
+            {
+              "name": "Country",
+              "desc": "Truck songs"
+            },
+            {
+              "name": "Death metal",
+              "desc": "Murder vibes"
+            },
+            {
+              "name": "True crime podcast",
+              "desc": "Paranoia"
+            },
+            {
+              "name": "Audiobook of the Bible",
+              "desc": "Sleep"
+            },
+            {
+              "name": "Silence",
+              "desc": "Uncomfortable"
+            },
+            {
+              "name": "Kidz Bop",
+              "desc": "Hell"
+            }
+          ]
+        },
+        {
+          "name": "Stop on the way",
+          "options": [
+            {
+              "name": "World's biggest ball of yarn",
+              "desc": "America"
+            },
+            {
+              "name": "Strip club",
+              "desc": "Dad's suggestion"
+            },
+            {
+              "name": "Outlet mall",
+              "desc": "Mom happy"
+            },
+            {
+              "name": "Hooters",
+              "desc": "Awkward"
+            },
+            {
+              "name": "Gas station sushi",
+              "desc": "Regret"
+            },
+            {
+              "name": "Waffle House",
+              "desc": "Chaos"
+            },
+            {
+              "name": "Walmart",
+              "desc": "People watching"
+            },
+            {
+              "name": "Casino",
+              "desc": "Grandma's dream"
+            },
+            {
+              "name": "Cemetery",
+              "desc": "Morbid vibes"
+            },
+            {
+              "name": "Nowhere",
+              "desc": "Bladder of steel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Win the lottery and hide it",
+      "icon": "🎟️",
+      "rounds": [
+        {
+          "name": "Cover story",
+          "options": [
+            {
+              "name": "Inheritance from a dead uncle",
+              "desc": "Believable"
+            },
+            {
+              "name": "Crypto",
+              "desc": "Everyone believes it"
+            },
+            {
+              "name": "OnlyFans",
+              "desc": "Shame"
+            },
+            {
+              "name": "Drug dealer",
+              "desc": "Felony vibes"
+            },
+            {
+              "name": "Sold a kidney",
+              "desc": "Weird"
+            },
+            {
+              "name": "Won a lawsuit",
+              "desc": "Plausible"
+            },
+            {
+              "name": "Found treasure",
+              "desc": "Pirate"
+            },
+            {
+              "name": "Gambling",
+              "desc": "Partially true"
+            },
+            {
+              "name": "Started a business",
+              "desc": "Lies"
+            },
+            {
+              "name": "Married rich",
+              "desc": "Sneaky"
+            }
+          ]
+        },
+        {
+          "name": "Spend first",
+          "options": [
+            {
+              "name": "Pay your mom's mortgage",
+              "desc": "Hero"
+            },
+            {
+              "name": "Lamborghini",
+              "desc": "Not hiding it"
+            },
+            {
+              "name": "Plastic surgery",
+              "desc": "Glow up"
+            },
+            {
+              "name": "Buy your ex's house",
+              "desc": "Petty"
+            },
+            {
+              "name": "Pay off debts",
+              "desc": "Boring"
+            },
+            {
+              "name": "Buy a yacht",
+              "desc": "Flex"
+            },
+            {
+              "name": "Private chef",
+              "desc": "Taste of luxury"
+            },
+            {
+              "name": "Charity",
+              "desc": "Saint"
+            },
+            {
+              "name": "Vegas",
+              "desc": "Lose it all"
+            },
+            {
+              "name": "Hire a hitman",
+              "desc": "Weird"
+            }
+          ]
+        },
+        {
+          "name": "Who you tell",
+          "options": [
+            {
+              "name": "Nobody",
+              "desc": "Smart"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Leaks it"
+            },
+            {
+              "name": "Your best friend",
+              "desc": "Asks for money"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Regret"
+            },
+            {
+              "name": "Your therapist",
+              "desc": "Professional"
+            },
+            {
+              "name": "Your dog",
+              "desc": "Secret safe"
+            },
+            {
+              "name": "Your accountant",
+              "desc": "Necessary"
+            },
+            {
+              "name": "Twitter",
+              "desc": "Disaster"
+            },
+            {
+              "name": "Your boss",
+              "desc": "Quit"
+            },
+            {
+              "name": "God",
+              "desc": "Prayer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Survive Hell",
+      "icon": "🔥",
+      "rounds": [
+        {
+          "name": "Job in Hell",
+          "options": [
+            {
+              "name": "Devil's assistant",
+              "desc": "Corporate evil"
+            },
+            {
+              "name": "Torturer",
+              "desc": "Union job"
+            },
+            {
+              "name": "Gatekeeper",
+              "desc": "Power"
+            },
+            {
+              "name": "Chef in Hell's kitchen",
+              "desc": "Gordon Ramsay supervisor"
+            },
+            {
+              "name": "Demon's personal trainer",
+              "desc": "Muscular demons"
+            },
+            {
+              "name": "DJ",
+              "desc": "Eternal rave"
+            },
+            {
+              "name": "Accountant",
+              "desc": "Infinite paperwork"
+            },
+            {
+              "name": "Lava pool lifeguard",
+              "desc": "Hot job"
+            },
+            {
+              "name": "Tour guide",
+              "desc": "Show newcomers the pain"
+            },
+            {
+              "name": "Janitor",
+              "desc": "Brimstone cleanup"
+            }
+          ]
+        },
+        {
+          "name": "Roommate",
+          "options": [
+            {
+              "name": "Hitler",
+              "desc": "Worst roommate ever"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Hell indeed"
+            },
+            {
+              "name": "Jeffrey Epstein",
+              "desc": "Absolutely not"
+            },
+            {
+              "name": "A lawyer",
+              "desc": "Many in Hell"
+            },
+            {
+              "name": "A telemarketer",
+              "desc": "Annoying"
+            },
+            {
+              "name": "Your boss",
+              "desc": "Same as on Earth"
+            },
+            {
+              "name": "A televangelist",
+              "desc": "Ironic"
+            },
+            {
+              "name": "Ted Bundy",
+              "desc": "Charming and terrifying"
+            },
+            {
+              "name": "Henry VIII",
+              "desc": "Divorce stories"
+            },
+            {
+              "name": "A mime",
+              "desc": "Silent torture"
+            }
+          ]
+        },
+        {
+          "name": "Escape plan",
+          "options": [
+            {
+              "name": "Bribe a demon",
+              "desc": "Expensive"
+            },
+            {
+              "name": "Sell someone else's soul",
+              "desc": "Classic"
+            },
+            {
+              "name": "Dig to Heaven",
+              "desc": "Long"
+            },
+            {
+              "name": "Seduce the devil",
+              "desc": "Spicy"
+            },
+            {
+              "name": "Rap battle with Satan",
+              "desc": "Eminem style"
+            },
+            {
+              "name": "Become the devil's pet",
+              "desc": "Comfy"
+            },
+            {
+              "name": "Win a fiddle contest",
+              "desc": "Georgia style"
+            },
+            {
+              "name": "Unionize the damned",
+              "desc": "Political"
+            },
+            {
+              "name": "Pray",
+              "desc": "No signal down here"
+            },
+            {
+              "name": "Accept it",
+              "desc": "Zen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

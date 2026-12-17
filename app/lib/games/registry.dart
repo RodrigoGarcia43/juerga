@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 
 import '../core/app_state.dart';
 import 'auction.dart';
+import 'blind_ranking.dart';
 import 'bomb.dart';
 import 'charades.dart';
 import 'drawing.dart';
@@ -16,8 +17,10 @@ import 'paranoia.dart';
 import 'prompt_games.dart';
 import 'pyramid.dart';
 import 'reflexes.dart';
+import 'suitcases.dart';
 import 'taboo.dart';
 import 'truth_dare.dart';
+import 'who_am_i.dart';
 import 'wit_duel.dart';
 
 enum GameGroup { noJudge, passPhone, drinking }
@@ -82,9 +85,11 @@ final List<GameDef> kGames = [
     descs: {'es': 'Actúa sin hablar, que los demás adivinen', 'en': 'Act it out without a word'},
     rulesText: {
       'es': 'El actor ve la palabra a escondidas y la actúa sin hablar ni hacer sonidos. Tiene el tiempo del turno para que adivinen todas las que pueda.\n\n'
-          'Individual: cuando alguien acierta, se marca quién fue; suman 1 el actor y el que adivinó. Por equipos: solo adivina su equipo y suma el equipo.',
+          'Individual: cuando alguien acierta, se marca quién fue; suman 1 el actor y el que adivinó. Por equipos: solo adivina su equipo y suma el equipo.\n\n'
+          'Opciones: dificultad (fácil = una palabra, media = dos o tres, difícil = frases largas), se puede pasar o no, y hasta 5 minutos por turno.',
       'en': 'The actor secretly sees the word and acts it out with no talking or sounds, as many words as possible before time runs out.\n\n'
-          'Individual: when someone gets it, tap who it was; actor and guesser both score 1. Teams: only the actor\'s team guesses and the team scores.',
+          'Individual: when someone gets it, tap who it was; actor and guesser both score 1. Teams: only the actor\'s team guesses and the team scores.\n\n'
+          'Options: difficulty (easy = one word, medium = two or three, hard = long phrases), passing allowed or not, and up to 5 minutes per turn.',
     },
     builder: () => const MimeGame(),
   ),
@@ -93,12 +98,12 @@ final List<GameDef> kGames = [
     emoji: '🐟',
     group: GameGroup.noJudge,
     minPlayers: 4,
-    names: {'es': 'Pecera', 'en': 'Fishbowl'},
+    names: {'es': 'Papelito', 'en': 'Fishbowl'},
     descs: {'es': '3 rondas con las mismas tarjetas: hablar, una palabra, mímica', 'en': '3 rounds, same cards: talk, one word, mime'},
     rulesText: {
-      'es': 'Por equipos. Se llena la pecera con tarjetas (las escriben ustedes o las pone la app). Se juegan 3 rondas con LAS MISMAS tarjetas:\n\n'
+      'es': 'Por equipos. Se llena el sombrero de papelitos (las escriben ustedes o las pone la app). Se juegan 3 rondas con LAS MISMAS tarjetas:\n\n'
           '1. Describir libremente (sin decir la palabra).\n2. Una sola palabra.\n3. Solo mímica.\n\n'
-          'En cada turno, un jugador del equipo describe todas las que pueda antes de que acabe el tiempo. La ronda termina cuando se vacía la pecera. Cada tarjeta acertada suma 1 al equipo.',
+          'En cada turno, un jugador del equipo describe todas las que pueda antes de que acabe el tiempo. La ronda termina cuando no quedan papelitos. Cada tarjeta acertada suma 1 al equipo.',
       'en': 'Teams. Fill the bowl with cards (you write them or the app picks them). Play 3 rounds with THE SAME cards:\n\n'
           '1. Describe freely (without saying it).\n2. One word only.\n3. Mime only.\n\n'
           'Each turn, one team member clues as many cards as possible before time runs out. A round ends when the bowl is empty. Each card is 1 point for the team.',
@@ -130,8 +135,8 @@ final List<GameDef> kGames = [
     names: {'es': '5 segundos', 'en': '5 Seconds'},
     descs: {'es': 'Di 3 cosas antes de que suene', 'en': 'Name 3 things before the buzzer'},
     rulesText: {
-      'es': 'En tu turno sale una consigna ("3 excusas para no ir a un funeral") tienes 3 segundos para leerla y luego 5 (configurable) para decir 3 respuestas en voz alta. El grupo decide si valen.\n\nLo logras: +1. No lo logras: castigo.',
-      'en': 'On your turn you get a prompt ("3 excuses to skip a funeral") 3 seconds to read it, then 5 (adjustable) to say 3 answers out loud. The group decides if they count.\n\nMade it: +1. Didn\'t: penalty.',
+      'es': 'En tu turno sale una consigna ("3 excusas para no ir a un funeral"). La lees con calma y, cuando tocas la pantalla, empiezan los 5 segundos (configurable) para decir 3 respuestas en voz alta. El grupo decide si valen.\n\nLo logras: +1. No lo logras: castigo.',
+      'en': 'On your turn you get a prompt ("3 excuses to skip a funeral"). Read it calmly; when you tap the screen, the 5 seconds (adjustable) start for 3 answers out loud. The group decides if they count.\n\nMade it: +1. Didn\'t: penalty.',
     },
     builder: () => const FiveSecondsGame(),
   ),
@@ -168,6 +173,21 @@ final List<GameDef> kGames = [
       'en': 'A category appears. In turn, each player says something from it (no repeats) and taps the screen to pass the bomb. It explodes at a random moment: whoever holds it gets a penalty.\n\nIf someone blanks or repeats, the group can make them keep the bomb until they say something valid.',
     },
     builder: () => const BombGame(),
+  ),
+  GameDef(
+    id: 'who_am_i',
+    emoji: '🤔',
+    group: GameGroup.noJudge,
+    minPlayers: 2,
+    names: {'es': '¿Quién soy?', 'en': 'Who Am I?'},
+    descs: {'es': 'En la frente y a preguntas de sí o no', 'en': 'On your forehead, yes-or-no questions only'},
+    rulesText: {
+      'es': 'Un jugador se pone el móvil en la frente. Le sale algo (un famoso, un número, un hecho histórico, algo incómodo…) con su categoría debajo, que ven todos menos él.\n\n'
+          'Hace preguntas de sí o no y el resto responde. Los demás tocan la pantalla para contar cada pregunta. Cuando lo adivina, se marca. Menos preguntas, más puntos. Si se rinde o llega al límite, castigo.',
+      'en': 'One player puts the phone on their forehead. Something appears (a celebrity, a number, a historical event, something awkward…) with its category below, visible to everyone but them.\n\n'
+          'They ask yes-or-no questions and the rest answer. The others tap the screen to count each question. Mark it when they guess. Fewer questions, more points. Giving up or hitting the limit means a penalty.',
+    },
+    builder: () => const WhoAmIGame(),
   ),
   // ------------------------------------------------------- pasando el móvil
   GameDef(
@@ -231,9 +251,11 @@ final List<GameDef> kGames = [
     rulesText: {
       'es': 'Cada uno tiene una mano de cartas blancas. En cada ronda hay un juez (rota) y una carta negra con un hueco.\n\n'
           'Pasando el móvil, cada jugador (menos el juez) elige en secreto la blanca que mejor (o peor) rellena el hueco. Luego el juez lee todas, anónimas, y elige la ganadora: +1 a su autor.\n\n'
+          'Las cartas están separadas por packs (los de Cards Against Humanity y el pack propio Juerga) y se eligen al configurar.\n\n'
           'Opciones: "Votamos todos" (sin juez: juegan todos y el grupo vota la ganadora, con empates) y "Mano nueva cada ronda" (cartas al azar en cada ronda en vez de conservar la mano).',
       'en': 'Everyone holds a hand of white cards. Each round has a judge (rotating) and a black card with a blank.\n\n'
           'Passing the phone, each player except the judge secretly picks the white card that best (or worst) fills the blank. The judge reads them all anonymously and picks a winner: +1 to its author.\n\n'
+          'Cards are split into packs (the Cards Against Humanity ones plus our own Juerga pack), picked in the settings.\n\n'
           'Options: "Everyone votes" (no judge: everyone plays and the group votes the winner, ties allowed) and "New hand every round" (random cards each round instead of keeping your hand).',
     },
     builder: () => const FillBlankGame(),
@@ -262,15 +284,49 @@ final List<GameDef> kGames = [
       'es': 'Una cadena que pasa por todos los jugadores. Al final se ve la secuencia completa, en orden.\n\n'
           '• Clásico: frase → dibujo → descripción del dibujo → dibujo → …\n'
           '• Réplica: solo dibujos. Cada uno copia el dibujo anterior, viéndolo, y se va degenerando poco a poco.\n'
-          '• De memoria: solo dibujos. Ves el anterior unos segundos y lo dibujas de memoria.\n\n'
+          '• De memoria: solo dibujos. Ves el anterior unos segundos y lo dibujas de memoria.\n'
+          '• Escondite: el dibujo original se parte en trozos y cada jugador ve y dibuja solo el suyo. Al final se juntan y se comparan con el original.\n\n'
+          'La cadena puede empezar con una frase de la app, una frase escrita por un jugador, un dibujo libre del primer jugador o un dibujo de ejemplo de la app.\n\n'
           'Al final el grupo puede votar el mejor aporte (+1).',
       'en': 'A chain through all players. At the end the whole sequence is shown in order.\n\n'
           '• Classic: phrase → drawing → description of the drawing → drawing → …\n'
           '• Replica: drawings only. Each player copies the previous drawing while seeing it, and it slowly degenerates.\n'
-          '• From memory: drawings only. You see the previous one for a few seconds and draw it from memory.\n\n'
+          '• From memory: drawings only. You see the previous one for a few seconds and draw it from memory.\n'
+          '• Hide and seek: the original drawing is cut into pieces and each player only sees and draws theirs. At the end they are put together and compared with the original.\n\n'
+          'The chain can start with an app phrase, a phrase written by a player, a free drawing by the first player, or an example drawing from the app.\n\n'
           'At the end the group can vote for the best contribution (+1).',
     },
     builder: () => const DrawingGame(),
+  ),
+  GameDef(
+    id: 'blind_ranking',
+    emoji: '📊',
+    group: GameGroup.passPhone,
+    minPlayers: 2,
+    names: {'es': 'Ranking a ciegas', 'en': 'Blind Ranking'},
+    descs: {'es': 'Ordena 5 cosas sin saber qué viene', 'en': 'Rank 5 things without knowing what\'s next'},
+    rulesText: {
+      'es': 'Sale un tema ("Peores formas de morir") y 5 puestos vacíos. Van saliendo elementos de uno en uno y hay que colocar cada uno en un puesto libre sin saber qué viene después. Lo colocado no se mueve.\n\n'
+          'Al terminar, el resto decide si el ranking se acepta (+1) o es una vergüenza (castigo).',
+      'en': 'A topic appears ("Worst ways to die") with 5 empty slots. Items appear one at a time and each must go into a free slot without knowing what comes next. Placed items can\'t move.\n\n'
+          'At the end, the others decide if the ranking is accepted (+1) or a disgrace (penalty).',
+    },
+    builder: () => const BlindRankingGame(),
+  ),
+  GameDef(
+    id: 'suitcases',
+    emoji: '🧳',
+    group: GameGroup.passPhone,
+    minPlayers: 2,
+    names: {'es': 'Las maletas', 'en': 'The Suitcases'},
+    descs: {'es': 'Abre, quédatela o cámbiala', 'en': 'Open it, keep it or swap it'},
+    rulesText: {
+      'es': 'Sale una misión ("Defenderte de Thanos") con varias rondas (arma, compañero, superpoder…). En cada ronda hay 6 maletas cerradas: abres una y decides si te la quedas o la cambias por otra al azar, y con esa te quedas.\n\n'
+          'Al final presentas tu combinación y el resto decide si se acepta (+1) o no (castigo).',
+      'en': 'A mission appears ("Defend yourself from Thanos") with several rounds (weapon, sidekick, superpower…). Each round has 6 closed suitcases: open one and decide to keep it or swap it for a random other, which you must keep.\n\n'
+          'At the end you pitch your combo and the others decide if it is accepted (+1) or not (penalty).',
+    },
+    builder: () => const SuitcasesGame(),
   ),
   // ------------------------------------------------------------- de beber
   GameDef(

@@ -14,6 +14,8 @@ class MimeGame extends StatelessWidget {
         needsGuesser: true,
         hasForbidden: false,
         privateTurn: true,
+        hasDifficulty: true,
+        hasPassOption: true,
         turnBuilder: (a) => CardTurn(args: a, showForbidden: false, needsGuesser: true),
       );
 }
