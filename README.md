@@ -18,11 +18,15 @@ El APK de cada versión está en [Releases](https://github.com/RodrigoGarcia43/j
 
 | Grupo | Juegos |
 |---|---|
-| Sin juez | Charadas, Mímica, Pecera, Tabú, 5 segundos, Reflejos, Bomba de tiempo |
-| Pasando el móvil | Impostor escrito, Impostor, Subasta, Rellena el hueco, Duelo de ingenio, Teléfono dibujado |
+| Sin juez | Charadas, Mímica, Papelito, Tabú, 5 segundos, Reflejos, Bomba de tiempo, ¿Quién soy? |
+| Pasando el móvil | Impostor escrito, Impostor, Subasta, Rellena el hueco, Duelo de ingenio, Teléfono dibujado, Ranking a ciegas, Las maletas |
 | Para beber | Copa del rey, La pirámide (con autobús), ¿Quién es más probable?, Yo nunca, Verdad o reto, ¿Qué prefieres?, Paranoia |
 
 Las reglas de cada juego están dentro de la app, en el botón de ayuda.
+
+## Contribuir
+
+Lo más útil es contar qué pasó en una partida: abre un [issue](https://github.com/RodrigoGarcia43/juerga/issues/new/choose) con la plantilla de feedback. Para proponer contenido o código, lee [CONTRIBUTING.md](CONTRIBUTING.md). La documentación técnica está en [docs/](docs/) y los cambios de cada versión en [CHANGELOG.md](CHANGELOG.md).
 
 ## Compilar desde el código
 
@@ -31,6 +35,7 @@ Hace falta Flutter (estable, 3.50 o superior), un JDK 21 y el SDK de Android.
 ```bash
 cd app
 flutter pub get
+flutter analyze
 flutter test
 flutter build apk --release --split-per-abi
 ```

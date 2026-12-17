@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Validar JSON de contenido
+        run: |
+          for f in assets/content/*/*.json assets/drawings/index.json; do
+            python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f" || { echo "JSON inválido: $f"; exit 1; }
+          done
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test

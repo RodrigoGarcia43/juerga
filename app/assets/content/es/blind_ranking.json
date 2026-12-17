@@ -1,0 +1,3088 @@
+{
+  "topics": [
+    {
+      "title": "Peores formas de morir",
+      "hint": "1 = la peor",
+      "items": [
+        "Ahogado en un pozo séptico",
+        "Comido por tu propio perro",
+        "Atragantado con un consolador",
+        "Aplastado por una máquina expendedora",
+        "En un incendio en Ikea",
+        "De un infarto en pleno sexo",
+        "Electrocutado en la bañera",
+        "Picado por mil avispas",
+        "Atrapado en un ascensor sin aire",
+        "Mordido por un tiburón en tu luna de miel",
+        "De risa viendo un video de gatos",
+        "Resbalando en la ducha de un motel",
+        "Cayendo a una cuba de cerveza"
+      ]
+    },
+    {
+      "title": "Peores lugares para que te dé diarrea",
+      "hint": "1 = el peor",
+      "items": [
+        "En tu boda",
+        "En una primera cita",
+        "En un avión con turbulencia",
+        "En el metro a hora pico",
+        "En el funeral de tu abuela",
+        "En una entrevista de trabajo",
+        "En casa de tus suegros con un solo baño",
+        "En una carpa en un festival",
+        "En una playa nudista",
+        "En un ascensor atascado",
+        "En medio de un examen final",
+        "En misa",
+        "En la cama de alguien que acabas de conocer"
+      ]
+    },
+    {
+      "title": "Peores cosas que tu mamá puede encontrar en tu celular",
+      "hint": "1 = la peor",
+      "items": [
+        "Fotos de tus partes íntimas",
+        "Tu historial de búsqueda porno",
+        "El chat con tu dealer",
+        "Un grupo de WhatsApp criticándola",
+        "Una app de citas con 300 matches",
+        "Mensajes a tu ex a las 3 a.m.",
+        "Selfies practicando poses sexis",
+        "Transferencias a un casino en línea",
+        "Audios a tu terapeuta hablando de ella",
+        "Videos tuyos borracho llorando",
+        "Una nota con tu testamento",
+        "Memes de humor negro sobre ella"
+      ]
+    },
+    {
+      "title": "Mejores excusas para no ir a trabajar",
+      "hint": "1 = la mejor",
+      "items": [
+        "Se murió mi abuela (por cuarta vez)",
+        "Tengo diarrea explosiva",
+        "Estoy preso",
+        "Me abdujeron",
+        "Mi perro está deprimido",
+        "Me quedé encerrado en el baño",
+        "Resaca de nivel hospitalario",
+        "Me robaron el carro con mis pantalones dentro",
+        "Me están desalojando",
+        "Estoy en el funeral de mi ex",
+        "Me fracturé el pene",
+        "Me dio un ataque de pánico en el Uber",
+        "Tengo que testificar en un juicio"
+      ]
+    },
+    {
+      "title": "Peores cosas para gritar en pleno orgasmo",
+      "hint": "1 = la peor",
+      "items": [
+        "El nombre de tu ex",
+        "\"¡Mamá!\"",
+        "\"¿Ya?\"",
+        "\"Te amo\" en la primera cita",
+        "\"Gracias\"",
+        "El nombre de tu jefe",
+        "\"¡Gooool!\"",
+        "\"¿Me pasas el control?\"",
+        "\"¡Aleluya!\"",
+        "Tu número de cuenta",
+        "\"Ay, mi espalda\"",
+        "\"Esto va para Instagram\"",
+        "\"¡Papi!\""
+      ]
+    },
+    {
+      "title": "Peores regalos de cumpleaños",
+      "hint": "1 = el peor",
+      "items": [
+        "Una prueba de embarazo positiva",
+        "Una urna vacía con tu nombre",
+        "Una membresía de gimnasio con indirecta",
+        "Calcetines usados",
+        "Una tarjeta firmada por tu ex",
+        "El vibrador viejo de tu abuela",
+        "Un curso de higiene personal",
+        "Una foto enmarcada de tu suegra",
+        "Un pez muerto",
+        "Una cita con un terapeuta",
+        "Una deuda a tu nombre",
+        "Un test de paternidad",
+        "Un libro de cómo superar la calvicie"
+      ]
+    },
+    {
+      "title": "Peores momentos para que te llamen",
+      "hint": "1 = el peor",
+      "items": [
+        "Durante el sexo",
+        "Cuando estás en el baño del jefe",
+        "En un funeral en silencio",
+        "En el cine con \"Despacito\" de tono",
+        "En plena declaración de amor",
+        "Mientras te escondes de un ladrón",
+        "En una entrevista de trabajo",
+        "En el altar durante tu boda",
+        "En plena colonoscopia",
+        "En la ducha",
+        "En el confesionario",
+        "Cuando finges que no estás en casa"
+      ]
+    },
+    {
+      "title": "Mejores lugares para esconder un cadáver",
+      "hint": "1 = el mejor",
+      "items": [
+        "En el congelador de un restaurante",
+        "Debajo del jacuzzi",
+        "En una obra en construcción",
+        "En el mar con piedras",
+        "En el ataúd de otro funeral",
+        "En la casa de tu suegra",
+        "En la jaula de los cocodrilos",
+        "En la maleta de un vuelo internacional",
+        "En una granja de cerdos",
+        "En el patio de tu ex",
+        "En un relleno sanitario",
+        "En el set de una película de terror",
+        "En el maletero de un carro robado"
+      ]
+    },
+    {
+      "title": "Peores cosas para decir en un funeral",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Se ve mejor muerto\"",
+        "\"¿Y quién hereda la casa?\"",
+        "\"Me debía plata\"",
+        "\"Yo me acostaba con él\"",
+        "\"¿Ya podemos comer?\"",
+        "\"Bueno, uno menos\"",
+        "\"Al menos ya no va a cantar\"",
+        "\"¿Lo van a cremar? Con este calor...\"",
+        "\"Es mi tercer funeral esta semana, qué flojera\"",
+        "\"Siempre supe que iba a terminar así\"",
+        "\"¿Me puedo quedar con su celular?\"",
+        "\"¡Que viva el muerto!\""
+      ]
+    },
+    {
+      "title": "Peores sustancias para tomar antes de tu boda",
+      "hint": "1 = la peor",
+      "items": [
+        "Viagra",
+        "Laxante",
+        "Tequila de garrafón",
+        "LSD",
+        "Ayahuasca",
+        "Cocaína",
+        "Hongos",
+        "Pastillas para dormir",
+        "Café con Red Bull",
+        "Ketamina",
+        "Ansiolíticos con vino",
+        "Brownies de marihuana",
+        "Ozempic"
+      ]
+    },
+    {
+      "title": "Peores personas para encontrarte en un sex shop",
+      "hint": "1 = la peor",
+      "items": [
+        "Tu mamá",
+        "Tu jefe",
+        "El cura de tu parroquia",
+        "Tu ex con su nueva pareja",
+        "Tu suegro",
+        "Tu maestra de primaria",
+        "Tu psicólogo",
+        "Tu abuela comprando lo mismo que tú",
+        "Tu vecino chismoso",
+        "Tu dentista",
+        "El novio de tu mejor amiga",
+        "La cajera del súper",
+        "Tu pastor de la iglesia"
+      ]
+    },
+    {
+      "title": "Peores trabajos del mundo",
+      "hint": "1 = el peor",
+      "items": [
+        "Limpiador de baños de festival",
+        "Probador de condones",
+        "Embalsamador",
+        "Recolector de semen de caballo",
+        "Atención al cliente de una aerolínea",
+        "Animador de fiestas infantiles con resaca",
+        "Buzo de alcantarillas",
+        "Desactivador de bombas",
+        "Moderador de contenido de internet",
+        "Cobrador de deudas",
+        "Olfateador de axilas",
+        "Cuidador de baños portátiles",
+        "Vendedor de multinivel"
+      ]
+    },
+    {
+      "title": "Peores lugares para una primera cita",
+      "hint": "1 = el peor",
+      "items": [
+        "Un funeral",
+        "Una clínica de ETS",
+        "La casa de tu mamá",
+        "Un McDonald's a las 4 a.m.",
+        "Una misa",
+        "Una charla de multinivel",
+        "Un cementerio de noche",
+        "El velorio de tu ex",
+        "Una sala de urgencias",
+        "Un matadero",
+        "Un karaoke vacío",
+        "Una reunión de Alcohólicos Anónimos",
+        "El trabajo de tu ex"
+      ]
+    },
+    {
+      "title": "Peores excusas después de una infidelidad",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Fue sin querer\"",
+        "\"Estaba muy borracho\"",
+        "\"Mercurio estaba retrógrado\"",
+        "\"Me resbalé y caí encima\"",
+        "\"Fue con tu hermana, así que queda en familia\"",
+        "\"Era mi gemelo malvado\"",
+        "\"Solo fue la puntita\"",
+        "\"Lo hice por ti\"",
+        "\"Me lo recomendó mi terapeuta\"",
+        "\"No cuenta, era en otro país\"",
+        "\"Estábamos en un break\"",
+        "\"Lo soñé y pensé que no era real\"",
+        "\"Fue durante el apagón\""
+      ]
+    },
+    {
+      "title": "Mejores formas de vengarte de tu ex",
+      "hint": "1 = la mejor",
+      "items": [
+        "Suscribirle a mil boletines de spam",
+        "Casarte con su papá",
+        "Esconder camarones en sus cortinas",
+        "Contarle todo a su mamá",
+        "Volverte millonario y famoso",
+        "Salir con su mejor amigo",
+        "Llenarle el Spotify de reguetón viejo",
+        "Mandarle una caja de grillos",
+        "Pegar sus fotos de bebé por toda la ciudad",
+        "Dejarle reseñas de \"pésimo en la cama\" en Google",
+        "Ser feliz y que se entere",
+        "Abrirle un Tinder con su foto de bautizo",
+        "Mandarle pizza a domicilio todos los días"
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en tu comida",
+      "hint": "1 = la peor",
+      "items": [
+        "Una uña postiza",
+        "Un pelo púbico",
+        "Una cucaracha viva",
+        "Medio gusano",
+        "Un diente",
+        "Una curita usada",
+        "Un condón",
+        "Una pestaña",
+        "El anillo de compromiso de otra persona",
+        "Una tuerca",
+        "Un ojo",
+        "Un moco",
+        "Una cola de rata"
+      ]
+    },
+    {
+      "title": "Peores famosos para tener de papá",
+      "hint": "1 = el peor",
+      "items": [
+        "Donald Trump",
+        "Elon Musk",
+        "Charlie Sheen",
+        "Kanye West",
+        "Ozzy Osbourne",
+        "Mel Gibson",
+        "Diddy",
+        "Diego Maradona",
+        "Pablo Escobar",
+        "Chris Brown",
+        "Johnny Depp",
+        "Steve Jobs",
+        "Luis Miguel",
+        "Tom Cruise"
+      ]
+    },
+    {
+      "title": "Mejores planes para el último día antes del fin del mundo",
+      "hint": "1 = el mejor",
+      "items": [
+        "Una orgía con tus amigos",
+        "Gastarte todo en cocaína",
+        "Decirle a tu jefe lo que piensas",
+        "Comer hasta reventar",
+        "Llamar a tu ex para decirle que nunca te gustó",
+        "Robar un banco",
+        "Ir a misa por si acaso",
+        "Confesar todos tus secretos",
+        "Acostarte con tu crush imposible",
+        "Emborracharte con tu abuela",
+        "Pegarle a tu bully del colegio",
+        "Tirarte en paracaídas sin instructor",
+        "Dormir",
+        "Ver Titanic llorando"
+      ]
+    },
+    {
+      "title": "Peores apodos para tus partes íntimas",
+      "hint": "1 = el peor",
+      "items": [
+        "\"El Chiquitín\"",
+        "\"Mi abuelito\"",
+        "\"La cueva del terror\"",
+        "\"Excalibur\"",
+        "\"El tío Fofo\"",
+        "\"La momia\"",
+        "\"Pikachu\"",
+        "\"El cajero automático\"",
+        "\"Don Ramón\"",
+        "\"El pasajero\"",
+        "\"La reliquia\"",
+        "\"Baby Yoda\"",
+        "\"El exiliado\""
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en el cajón de tu pareja",
+      "hint": "1 = la peor",
+      "items": [
+        "Un anillo de compromiso para otra persona",
+        "Fotos tuyas durmiendo",
+        "Un frasco lleno de uñas",
+        "Un test de embarazo positivo",
+        "Un pasaporte con otro nombre",
+        "Una lista de tus defectos",
+        "Cartas a su ex sin enviar",
+        "Un muñeco vudú con tu cara",
+        "Una peluca y un uniforme de policía",
+        "Un diario sobre tu mejor amigo",
+        "Facturas de un motel",
+        "Un mechón de pelo de su ex",
+        "Una pistola"
+      ]
+    },
+    {
+      "title": "Peores cosas para que te pillen buscando en el trabajo",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Cómo envenenar a mi jefe sin dejar rastro\"",
+        "\"Porno de Shrek\"",
+        "\"Síntomas de sífilis\"",
+        "\"Trabajos mejor pagados que este\"",
+        "\"Cómo fingir mi propia muerte\"",
+        "\"Nombre del jefe + desnudo\"",
+        "\"¿Es normal que me pique ahí?\"",
+        "\"Cómo demandar a mi empresa\"",
+        "\"Hongos alucinógenos a domicilio\"",
+        "\"Cómo dormir en el baño sin que se note\"",
+        "\"Fotos de la esposa de mi jefe\"",
+        "\"Cuánto cobra un sicario\"",
+        "\"Test: ¿soy psicópata?\""
+      ]
+    },
+    {
+      "title": "Peores lugares para despertarte después de una borrachera",
+      "hint": "1 = el peor",
+      "items": [
+        "En la cárcel",
+        "Casado en Las Vegas",
+        "En la cama de tu suegra",
+        "En otro país",
+        "En un contenedor de basura",
+        "En la cama de tu profesor",
+        "Al lado de un cadáver",
+        "En el hospital con un tatuaje en la cara",
+        "Dentro de un ataúd",
+        "En la iglesia en plena misa",
+        "En el techo de tu casa",
+        "En un barco pesquero rumbo a Alaska",
+        "En la jaula del zoológico"
+      ]
+    },
+    {
+      "title": "Mejores superpoderes para el sexo",
+      "hint": "1 = el mejor",
+      "items": [
+        "Teletransportación",
+        "Leer mentes",
+        "Detener el tiempo",
+        "Invisibilidad",
+        "Volar",
+        "Elasticidad",
+        "Duplicarte",
+        "Superfuerza",
+        "Visión de rayos X",
+        "Regeneración",
+        "Supervelocidad",
+        "Controlar el clima",
+        "Hablar con animales"
+      ]
+    },
+    {
+      "title": "Peores cosas que pueden pasar en tu boda",
+      "hint": "1 = la peor",
+      "items": [
+        "Que el novio no llegue",
+        "Que tu ex se oponga",
+        "Que el cura se muera en el altar",
+        "Que se proyecte tu historial sexual en la pantalla",
+        "Que tu suegra vaya de blanco",
+        "Diarrea con vestido blanco",
+        "Que el padrino se acueste con tu mamá",
+        "Que llegue la policía por ti",
+        "Que se acabe el alcohol a las 10 p.m.",
+        "Que el pastel tenga cucarachas",
+        "Que digas otro nombre en los votos",
+        "Que tu papá se emborrache y llore",
+        "Que llueva en tu boda en la playa"
+      ]
+    },
+    {
+      "title": "Peores enfermedades para tener de por vida",
+      "hint": "1 = la peor",
+      "items": [
+        "Diarrea crónica",
+        "Hipo eterno",
+        "Erección permanente",
+        "Herpes",
+        "Gases incontrolables",
+        "Sudor excesivo",
+        "Picazón anal",
+        "Alergia al alcohol",
+        "Insomnio total",
+        "Mal aliento",
+        "Eyaculación precoz",
+        "Calvicie a los 20",
+        "Alergia al sol"
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir un médico",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Ups\"",
+        "\"¿Alguien ha visto mi reloj?\"",
+        "\"Es la primera vez que hago esto\"",
+        "\"Mejor llama a tu familia\"",
+        "\"Es benigno... creo\"",
+        "\"¿Ese es tu tamaño real?\"",
+        "\"Vamos a necesitar un cura\"",
+        "\"Nunca había visto algo así\"",
+        "\"¿Tiene seguro?\"",
+        "\"Esto va directo a mi congreso\"",
+        "\"Te quedan 3 días o 30 años, no entiendo mi letra\"",
+        "\"Habrá que amputar... algo\"",
+        "\"Mi turno terminó hace una hora\""
+      ]
+    },
+    {
+      "title": "Mejores cosas para encontrar en el testamento de tu abuelo",
+      "hint": "1 = la mejor",
+      "items": [
+        "Una mansión en Miami",
+        "Un hijo secreto millonario",
+        "Bitcoin comprado en 2010",
+        "Un lingote de oro",
+        "Su colección de porno",
+        "Un perro que te odia",
+        "Un mapa del tesoro",
+        "Una deuda de 2 millones",
+        "Su dentadura postiza",
+        "Un yate",
+        "La confesión de un asesinato",
+        "Acciones de Apple",
+        "Un burdel en Tijuana"
+      ]
+    },
+    {
+      "title": "Peores vecinos posibles",
+      "hint": "1 = el peor",
+      "items": [
+        "Uno que toca batería a las 3 a.m.",
+        "Una pareja swinger que te invita cada semana",
+        "Una secta",
+        "Un evangelizador insistente",
+        "Un DJ de reguetón",
+        "Un narco con un tigre",
+        "Tu ex",
+        "Un viejo que te graba",
+        "Una pareja que grita en el sexo",
+        "Un youtuber de bromas",
+        "Tu suegra",
+        "Un taxidermista aficionado",
+        "Un gallo"
+      ]
+    },
+    {
+      "title": "Peores mensajes para recibir a las 3 a.m.",
+      "hint": "1 = el peor",
+      "items": [
+        "\"Estoy embarazada\"",
+        "\"¿Despierto?\" de tu ex",
+        "\"Tenemos que hablar\" de tu jefe",
+        "\"Dio positivo\"",
+        "\"Mira detrás de ti\"",
+        "\"Abre la puerta, estoy afuera\"",
+        "\"Transferencia de $5.000 aprobada\"",
+        "\"Papá ya no respira\"",
+        "\"¿Esa foto tuya es real?\"",
+        "\"Perdón, no era para ti\"",
+        "\"La policía está preguntando por ti\"",
+        "\"Te quiero, nunca lo olvides\"",
+        "\"Te dejé algo debajo de la cama\""
+      ]
+    },
+    {
+      "title": "Peores lugares para un polvo rápido",
+      "hint": "1 = el peor",
+      "items": [
+        "La casa de tus abuelos",
+        "Una carpa bajo la lluvia",
+        "El asiento trasero de un taxi",
+        "El baño de una discoteca",
+        "Un velorio",
+        "Un camión de helados",
+        "La playa con arena por todos lados",
+        "Un probador de ropa",
+        "Un retiro espiritual",
+        "Un sótano lleno de arañas",
+        "Una carpa de circo",
+        "Un motel con espejos rotos",
+        "La cama de tus papás"
+      ]
+    },
+    {
+      "title": "Mejores formas de anunciar tu divorcio",
+      "hint": "1 = la mejor",
+      "items": [
+        "Una fiesta de revelación de divorcio",
+        "Un pastel que diga \"Libre\"",
+        "Un post en LinkedIn",
+        "Un tatuaje",
+        "Un TikTok bailando",
+        "Cambiando tu estado de Facebook",
+        "En la cena de Navidad",
+        "Con globos negros",
+        "Por el altavoz del supermercado",
+        "En el brindis de la boda de tu hermana",
+        "Con una carta notarial a todos",
+        "Con fuegos artificiales"
+      ]
+    },
+    {
+      "title": "Cosas más vergonzosas que te pueden pasar en el gimnasio",
+      "hint": "1 = la más vergonzosa",
+      "items": [
+        "Tirarte un pedo haciendo sentadillas",
+        "Una erección en clase de yoga",
+        "Que se te rompa el pantalón",
+        "Caerte de la caminadora",
+        "Que se te vea la tanga",
+        "Vomitar en spinning",
+        "Llorar levantando la barra",
+        "Que el entrenador te tenga que rescatar",
+        "Que te graben fallando y te vuelvas viral",
+        "Gemir en cada repetición",
+        "Que se te moje de sudor la entrepierna",
+        "Que te pillen mirando al de al lado",
+        "Que te regañen por dejar la máquina sudada"
+      ]
+    },
+    {
+      "title": "Peores cosas que tu papá puede gritar en tu graduación",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¡Por fin, carajo!\"",
+        "\"¡No es mi hijo!\"",
+        "\"¡Las tareas te las hice yo!\"",
+        "\"¡Ahora devuélveme todo lo que gasté!\"",
+        "\"¡Tu mamá me dejó por tu profesor!\"",
+        "\"¡Ese diploma lo compré yo!\"",
+        "\"¡Estoy borracho!\"",
+        "\"¡Me voy a divorciar!\"",
+        "\"¡Ahora sí te largas de la casa!\"",
+        "\"¡Siempre fuiste el feo de la familia!\"",
+        "\"¡El de enfrente es tu hermano!\"",
+        "\"¡Cuidado con ella, que tiene herpes!\"",
+        "\"¡Te amo, pero no te soporto!\""
+      ]
+    },
+    {
+      "title": "Mejores cosas para robarte de un hotel",
+      "hint": "1 = la mejor",
+      "items": [
+        "La bata",
+        "Las toallas",
+        "El control de la tele",
+        "El minibar entero",
+        "La Biblia",
+        "El secador de pelo",
+        "Los champús",
+        "El cuadro de la pared",
+        "La almohada",
+        "El colchón",
+        "Una lámpara",
+        "El carrito de la limpieza",
+        "La caja fuerte"
+      ]
+    },
+    {
+      "title": "Peores cosas para tatuarte borracho",
+      "hint": "1 = la peor",
+      "items": [
+        "El nombre de tu ex",
+        "Shrek en una nalga",
+        "\"No soy alcohólico\" en la frente",
+        "Un pene en la espalda",
+        "La cara de tu jefe",
+        "Un código QR a un porno",
+        "\"Mamá\" mal escrito",
+        "Tu nombre en Comic Sans",
+        "Tu número de teléfono",
+        "Bob Esponja desnudo",
+        "El nombre de una stripper",
+        "Una frase en chino que dice \"sopa barata\"",
+        "El horario del metro"
+      ]
+    },
+    {
+      "title": "Personajes de Disney con los que tendrías algo",
+      "hint": "1 = el que más",
+      "items": [
+        "Hércules",
+        "Megara",
+        "Flynn Rider",
+        "Elsa",
+        "Hades",
+        "Úrsula",
+        "El Genio",
+        "Shang",
+        "Esmeralda",
+        "Kristoff",
+        "La Bestia",
+        "Gastón",
+        "Tarzán",
+        "Robin Hood (el zorro)"
+      ]
+    },
+    {
+      "title": "Peores cosas que hacer con la plata de un préstamo",
+      "hint": "1 = la peor",
+      "items": [
+        "Apostarla en peleas de gallos",
+        "Comprar una criptomoneda de meme",
+        "Operarte en una clínica de garaje",
+        "Pagar una noche con un escort",
+        "Invertir en el negocio de tu cuñado",
+        "Comprar un caballo",
+        "Una boda de 300 invitados",
+        "Hacerte la nariz",
+        "Un viaje a Cancún con tu amante",
+        "Un carro que no sabes manejar",
+        "Prestársela a tu ex",
+        "Meterla en una pirámide",
+        "Ponerle bótox a tu perro"
+      ]
+    },
+    {
+      "title": "Peores frases para ligar",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¿Tu papá es terrorista? Porque eres una bomba\"",
+        "\"Tengo herpes, pero estoy en paz con eso\"",
+        "\"Le vas a encantar a mi mamá\"",
+        "\"¿Te gusta mi colección de uñas?\"",
+        "\"Me recuerdas a mi ex muerta\"",
+        "\"¿Tienes seguro médico?\"",
+        "\"Soy casado, pero no mucho\"",
+        "\"¿Cuánto cobras?\"",
+        "\"Tengo 4 hijos, pero no los veo\"",
+        "\"¿Estás buena o es la cerveza?\"",
+        "\"Hueles a cigarro, me encanta\"",
+        "\"¿Escorpio? Huye\"",
+        "\"¿Me prestas $200?\""
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en un Airbnb",
+      "hint": "1 = la peor",
+      "items": [
+        "Una cámara en el baño",
+        "Un señor viviendo en el clóset",
+        "Manchas en el colchón",
+        "Una muñeca de porcelana mirándote",
+        "Un altar satánico",
+        "Una tumba en el jardín",
+        "Cucarachas en la cafetera",
+        "Un dueño que se queda a dormir",
+        "Pelos en la ducha",
+        "Un gato muerto",
+        "Fiesta en el piso de arriba todas las noches",
+        "Una puerta que no abre desde adentro",
+        "Un reglamento de 12 páginas"
+      ]
+    },
+    {
+      "title": "Mejores formas de escapar de una cita aburrida",
+      "hint": "1 = la mejor",
+      "items": [
+        "Fingir un infarto",
+        "Decir que te llamó la policía",
+        "Pedirle matrimonio",
+        "Hablar de tu ex dos horas",
+        "Ir al baño y no volver",
+        "Pedir que pague todo",
+        "Hablar de criptomonedas",
+        "Fingir que estás poseído",
+        "Decir que tienes 6 hijos",
+        "Llamar a tu mamá para que te recoja",
+        "Comer con la boca abierta",
+        "Invitarle a tu secta",
+        "Hablar de tus heces"
+      ]
+    },
+    {
+      "title": "Peores cosas para decirle a tu suegra",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Su hijo es malísimo en la cama\"",
+        "\"¿Usted todavía tiene sexo?\"",
+        "\"Me casé por la herencia\"",
+        "\"Su comida sabe a tristeza\"",
+        "\"Ya le escogimos asilo\"",
+        "\"La vi en Tinder\"",
+        "\"Su marido me escribe\"",
+        "\"El bebé no es de su hijo\"",
+        "\"¿Ese pelo es suyo?\"",
+        "\"Usted es el tema de todas mis terapias\"",
+        "\"¿Y cuándo se muere? Pregunto por la casa\"",
+        "\"Mi mamá cocina mejor\""
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir la policía",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Encontramos su ADN\"",
+        "\"Su hijo está detenido\"",
+        "\"Hay un video\"",
+        "\"Su amante lo delató\"",
+        "\"Sus huellas estaban en el cuchillo\"",
+        "\"Tiene derecho a guardar silencio\"",
+        "\"Desnúdese\"",
+        "\"¿Este carro es suyo? Tiene un cadáver\"",
+        "\"Su mamá nos llamó\"",
+        "\"Queda arrestado por exhibicionismo\"",
+        "\"Sople aquí, por favor\"",
+        "\"Tenemos testigos\"",
+        "\"Llame a su abogado, a uno de verdad\""
+      ]
+    },
+    {
+      "title": "Peores cosas para que salgan en tu autopsia",
+      "hint": "1 = la peor",
+      "items": [
+        "Un control remoto en el recto",
+        "Un estómago lleno de Doritos",
+        "Alcohol de tres botellas de vodka",
+        "Un tatuaje con el nombre de tu prima",
+        "Sífilis, gonorrea y clamidia",
+        "Un corcho de vino en la garganta",
+        "Sobredosis de Viagra",
+        "Un anillo que te tragaste en 1998",
+        "Un piercing en el sitio más raro",
+        "Cocaína hasta en las cejas",
+        "Hígado de 80 años a los 30",
+        "Un huevo de Pascua sin digerir",
+        "Pelo de perro en el estómago"
+      ]
+    },
+    {
+      "title": "Mejores lugares para tener sexo",
+      "hint": "1 = el mejor",
+      "items": [
+        "Un yate",
+        "La playa al atardecer",
+        "Un jacuzzi",
+        "El baño de un avión",
+        "Un ascensor",
+        "La oficina de tu jefe",
+        "Un carro en un mirador",
+        "Un probador",
+        "Una cabaña con chimenea",
+        "La cocina de tus papás",
+        "Una rueda de la fortuna",
+        "Un hotel de lujo",
+        "El cine"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en un avión",
+      "hint": "1 = la peor",
+      "items": [
+        "Que te toque al lado de tu ex",
+        "Un bebé gritando 12 horas",
+        "Diarrea con el baño ocupado",
+        "Turbulencia con el piloto rezando",
+        "Que el de al lado se muera",
+        "Un ataque de pánico sin ansiolíticos",
+        "Que te revisen el recto en aduana",
+        "Que pierdan la maleta con tus juguetes sexuales",
+        "Que el de adelante recline todo",
+        "Vuelo de 14 horas sin pantalla",
+        "Amerizaje forzoso",
+        "Una pelea a puños en el pasillo",
+        "Que el de al lado se quite los zapatos"
+      ]
+    },
+    {
+      "title": "Peores cosas que pueden pasar en una videollamada de trabajo",
+      "hint": "1 = la peor",
+      "items": [
+        "Que se vea a tu pareja desnuda detrás",
+        "Dejar la cámara prendida en el baño",
+        "Que tu perro haga caca en vivo",
+        "Insultar al jefe sin silenciarte",
+        "Compartir pantalla con porno abierto",
+        "Que te pillen dormido",
+        "Pararte sin pantalones",
+        "Que se vea tu cama llena de botellas",
+        "Un filtro de gato que no se quita",
+        "Que tu mamá entre gritando",
+        "Que se escuche tu pedo",
+        "Que te hurgues la nariz creyendo que no te ven",
+        "Que tu ex llame en medio de la reunión"
+      ]
+    },
+    {
+      "title": "Mejores excusas para no ir a un funeral",
+      "hint": "1 = la mejor",
+      "items": [
+        "\"Soy alérgico a las flores\"",
+        "\"El muerto me caía mal\"",
+        "\"No tengo ropa negra\"",
+        "\"Ya lo vi en Instagram\"",
+        "\"Me pone triste\"",
+        "\"Le debía plata\"",
+        "\"No soy de despedidas\"",
+        "\"Voy al próximo\"",
+        "\"Tengo resaca del velorio\"",
+        "\"El muerto me odiaba\"",
+        "\"Mi horóscopo me lo prohíbe\"",
+        "\"Sus hijos me están buscando\"",
+        "\"Estoy en otro funeral\""
+      ]
+    },
+    {
+      "title": "Peores lugares para quedarte dormido",
+      "hint": "1 = el peor",
+      "items": [
+        "En tu boda",
+        "En la playa sin protector",
+        "En el metro hasta la última estación",
+        "En un funeral roncando",
+        "En pleno sexo",
+        "En la silla del dentista",
+        "En un examen final",
+        "En la cama del vecino",
+        "En un ataúd de exhibición",
+        "En una reunión con el jefe",
+        "En el baño de una discoteca",
+        "En un vuelo y despertar en otro país",
+        "En el zoológico"
+      ]
+    },
+    {
+      "title": "Mejores famosos para tener de mejor amigo",
+      "hint": "1 = el mejor",
+      "items": [
+        "Snoop Dogg",
+        "Keanu Reeves",
+        "Bad Bunny",
+        "Ryan Reynolds",
+        "Shakira",
+        "Elon Musk",
+        "Dwayne Johnson",
+        "Kim Kardashian",
+        "Gordon Ramsay",
+        "Messi",
+        "Rihanna",
+        "Jack Black",
+        "Taylor Swift",
+        "Danny DeVito"
+      ]
+    },
+    {
+      "title": "Peores destinos para la luna de miel",
+      "hint": "1 = el peor",
+      "items": [
+        "Chernóbil",
+        "La casa de tus suegros",
+        "Un crucero donde trabaja tu ex",
+        "Corea del Norte",
+        "Un campamento sin baños",
+        "Un retiro de silencio",
+        "Un motel de carretera",
+        "Disney lleno de niños gritando",
+        "La Antártida",
+        "Un hotel con chinches",
+        "Un todo incluido sin alcohol",
+        "Un monasterio"
+      ]
+    },
+    {
+      "title": "Peores cosas para olvidar en casa de tu ex",
+      "hint": "1 = la peor",
+      "items": [
+        "Tu vibrador",
+        "Tu diario",
+        "Tus calzones",
+        "Tu celular desbloqueado",
+        "Tu perro",
+        "Tu dentadura postiza",
+        "El anillo de compromiso de tu nueva pareja",
+        "Tu laptop con fotos",
+        "Tu dignidad",
+        "Las cenizas de tu abuelo",
+        "Tu pasaporte antes de un viaje",
+        "Tu prueba de embarazo",
+        "Tus pastillas del psiquiatra"
+      ]
+    },
+    {
+      "title": "Cosas más asquerosas que alguien puede hacer en público",
+      "hint": "1 = la más asquerosa",
+      "items": [
+        "Comerse los mocos",
+        "Cortarse las uñas de los pies en el metro",
+        "Escupir en el piso",
+        "Rascarse el trasero y olerse los dedos",
+        "Lamer la baranda del metro",
+        "Orinar en la piscina",
+        "Sonarse sin pañuelo",
+        "Sacarse la cera del oído y probarla",
+        "Eructar en la cara de alguien",
+        "Toser sin taparse",
+        "Quitarse los zapatos en el avión",
+        "Exprimirse un grano",
+        "Chuparse los dedos de los pies"
+      ]
+    },
+    {
+      "title": "Peores sabores de condón",
+      "hint": "1 = el peor",
+      "items": [
+        "Ajo",
+        "Atún",
+        "Cebolla",
+        "Chicharrón",
+        "Café de oficina",
+        "Jalapeño",
+        "Morcilla",
+        "Menta extrafuerte",
+        "Queso azul",
+        "Pescado frito",
+        "Cilantro",
+        "Vinagre",
+        "Hígado encebollado"
+      ]
+    },
+    {
+      "title": "Mejores personajes de ficción para una noche loca",
+      "hint": "1 = el mejor",
+      "items": [
+        "Jack Sparrow",
+        "Deadpool",
+        "Homero Simpson",
+        "Barney Stinson",
+        "Harley Quinn",
+        "Tony Stark",
+        "Thor",
+        "Gatúbela",
+        "Christian Grey",
+        "El Joker",
+        "Rick Sánchez",
+        "James Bond",
+        "Shrek"
+      ]
+    },
+    {
+      "title": "Peores cosas que hacer en una entrevista de trabajo",
+      "hint": "1 = la peor",
+      "items": [
+        "Llegar borracho",
+        "Llorar sin motivo",
+        "Preguntar cuánto gana el entrevistador",
+        "Confesar un crimen",
+        "Tirarte un pedo",
+        "Contestarle a tu dealer",
+        "Preguntar si hay romances en la oficina",
+        "Llevar a tu mamá",
+        "Coquetear con el entrevistador",
+        "Decir que odias trabajar",
+        "Comerte su almuerzo",
+        "Quedarte dormido",
+        "Enseñar tus tatuajes íntimos"
+      ]
+    },
+    {
+      "title": "Peores cosas que puede hacer tu mascota",
+      "hint": "1 = la peor",
+      "items": [
+        "Tragarse tu anillo de compromiso",
+        "Morder a tu suegra",
+        "Montarse en la pierna del cura",
+        "Vomitar tus calzones frente a las visitas",
+        "Sacar tu vibrador a la sala",
+        "Hacer caca en tu cama",
+        "Comerse las cenizas de tu abuela",
+        "Lamerse frente a tu cita",
+        "Escaparse y embarazar a la perra del vecino",
+        "Matar al canario del vecino",
+        "Morirse el día de tu boda",
+        "Robarle la comida a tu jefe"
+      ]
+    },
+    {
+      "title": "Peores formas de terminar una relación",
+      "hint": "1 = la peor",
+      "items": [
+        "Por WhatsApp con un sticker",
+        "Con un post en Instagram",
+        "Desapareciendo para siempre",
+        "En su cumpleaños",
+        "Con un audio de 10 minutos",
+        "Con un mariachi",
+        "En el funeral de su abuela",
+        "En la boda de su hermana",
+        "Con una nota pegada en la nevera",
+        "A través de su mamá",
+        "Con una presentación de PowerPoint",
+        "Mudándote de país sin avisar",
+        "En el altar"
+      ]
+    },
+    {
+      "title": "Lugares más asquerosos de una casa",
+      "hint": "1 = el más asqueroso",
+      "items": [
+        "El colchón",
+        "El cepillo de dientes",
+        "La esponja de la cocina",
+        "El control remoto",
+        "El celular",
+        "El trapeador",
+        "El filtro de la lavadora",
+        "La almohada",
+        "El teclado",
+        "La tabla de picar",
+        "Debajo de la nevera",
+        "Las sábanas de un soltero",
+        "La regadera"
+      ]
+    },
+    {
+      "title": "Peores búsquedas para encontrar en el historial de tu papá",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Cómo divorciarme sin que mi esposa se entere\"",
+        "\"Test de ADN para hijos fuera del matrimonio\"",
+        "\"Clubes swinger cerca de mí\"",
+        "\"¿Mi hijo es tonto o es genético?\"",
+        "\"Viagra sin receta\"",
+        "\"Cómo sacar a mi hijo de la herencia\"",
+        "\"Tinder para mayores de 50\"",
+        "\"Cuántos años dan por evasión de impuestos\"",
+        "\"Masaje con final feliz cerca de mí\"",
+        "\"¿Se puede devolver a un hijo?\"",
+        "\"Reseñas de prostíbulos\"",
+        "\"Cómo fingir mi muerte en Brasil\"",
+        "\"Porno de suegras\""
+      ]
+    },
+    {
+      "title": "Peores situaciones en el baño de una fiesta",
+      "hint": "1 = la peor",
+      "items": [
+        "Que no haya papel",
+        "Que se tape el inodoro",
+        "Que la puerta no cierre",
+        "Que alguien esté vomitando adentro",
+        "Encontrar a dos personas en plena faena",
+        "Que tu caca flote",
+        "Que se vaya el agua",
+        "Que se te caiga el celular al inodoro",
+        "Que entre tu crush",
+        "Que se trabe la cerradura y te quedes 2 horas",
+        "Un charco sospechoso",
+        "Que en la sala se escuche todo",
+        "Que el anfitrión te pida explicaciones"
+      ]
+    },
+    {
+      "title": "Mejores formas de gastarte un millón de dólares en una noche",
+      "hint": "1 = la mejor",
+      "items": [
+        "Una fiesta en un yate",
+        "Una noche con tu famoso favorito",
+        "Comprar un tigre",
+        "Pagar todas tus deudas",
+        "Apostarlo todo al rojo",
+        "Comprar el bar entero",
+        "Un concierto privado de Bad Bunny",
+        "Un tatuaje con diamantes",
+        "Un viaje al espacio",
+        "Un mariachi para tu ex de por vida",
+        "Hacer llover billetes en el club",
+        "Comprar tu antiguo colegio para cerrarlo",
+        "Cocaína para un ejército"
+      ]
+    },
+    {
+      "title": "Peores olores del mundo",
+      "hint": "1 = el peor",
+      "items": [
+        "Pies después de un maratón",
+        "Pescado podrido",
+        "Pañal lleno",
+        "Aliento de resaca",
+        "Axila en el metro en verano",
+        "Baño de festival el tercer día",
+        "Pedo después de huevos",
+        "Basurero al sol",
+        "Perro mojado",
+        "Rata muerta en la pared",
+        "Vómito en el carro",
+        "Vestuario de futbolistas",
+        "Queso olvidado en la mochila"
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir tu pareja después del sexo",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¿Ya empezamos?\"",
+        "\"Mi ex lo hacía mejor\"",
+        "\"Te grabé\"",
+        "\"Creo que se rompió el condón\"",
+        "\"Tengo que confesarte algo\"",
+        "\"Estoy casado\"",
+        "\"Son $500\"",
+        "\"¿Cómo era tu nombre?\"",
+        "\"Me recordaste a mi papá\"",
+        "\"Tranquilo, a muchos les pasa\"",
+        "\"Ahora tienes que conocer a mi mamá\"",
+        "\"¿Otra vez? Ah, no, ya vi que no\"",
+        "\"Necesito bañarme en agua bendita\""
+      ]
+    },
+    {
+      "title": "Peores resultados de un test de ADN",
+      "hint": "1 = el peor",
+      "items": [
+        "Que tu papá no es tu papá",
+        "Que tu pareja es tu primo",
+        "Que eres 50% neandertal",
+        "Que eres hijo del cartero",
+        "Que tienes 47 hermanos de donante de semen",
+        "Que eres pariente de Hitler",
+        "Que tu abuelo era asesino en serie",
+        "Que eres adoptado y nadie te dijo",
+        "Que te cambiaron en el hospital",
+        "Que tienes el gen de la calvicie",
+        "Que eres familia del cura del pueblo",
+        "Que eres heredero de una dinastía en quiebra",
+        "Que tu hijo no es tuyo"
+      ]
+    },
+    {
+      "title": "Peores villanos para que te secuestren",
+      "hint": "1 = el peor",
+      "items": [
+        "Hannibal Lecter",
+        "Jigsaw",
+        "Freddy Krueger",
+        "El Joker",
+        "Chucky",
+        "Pennywise",
+        "Darth Vader",
+        "Voldemort",
+        "Thanos",
+        "Annabelle",
+        "Úrsula",
+        "Gru",
+        "Jason Voorhees",
+        "Patrick Bateman"
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en la mochila de tu hijo adolescente",
+      "hint": "1 = la peor",
+      "items": [
+        "Una navaja",
+        "Marihuana",
+        "Una carta de expulsión",
+        "El celular de su profesor",
+        "Tu tarjeta de crédito",
+        "Una botella de tu tequila",
+        "Un vape sabor algodón de azúcar",
+        "Un manual para fabricar bombas",
+        "Una libreta de notas llena de ceros",
+        "Un frasco de tus pastillas",
+        "Una invitación a una secta",
+        "Un hámster muerto",
+        "Una calculadora robada"
+      ]
+    },
+    {
+      "title": "Cosas más difíciles de dejar",
+      "hint": "1 = la más difícil",
+      "items": [
+        "El cigarro",
+        "El alcohol",
+        "Tu ex tóxico",
+        "El celular",
+        "El azúcar",
+        "El porno",
+        "TikTok",
+        "La cocaína",
+        "El café",
+        "Las apuestas",
+        "El chisme",
+        "La pereza",
+        "El reguetón",
+        "La masturbación"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en la playa",
+      "hint": "1 = la peor",
+      "items": [
+        "Que una medusa te pique ahí abajo",
+        "Que una ola se lleve tu bikini",
+        "Que te entierren en la arena y te dejen",
+        "Quemarte con la forma de la mano de tu ex",
+        "Que se te salga un testículo del traje de baño",
+        "Que una gaviota te robe la comida",
+        "Que te arrastre la corriente",
+        "Pisar una jeringa",
+        "Que te roben todo mientras nadas",
+        "Diarrea a 2 kilómetros del baño",
+        "Un tiburón",
+        "Encontrarte a tu jefe en la playa nudista",
+        "Arena en lugares imposibles"
+      ]
+    },
+    {
+      "title": "Mejores cosas que hacer borracho",
+      "hint": "1 = la mejor",
+      "items": [
+        "Karaoke",
+        "Llamar a tu mamá para decirle que la quieres",
+        "Tacos a las 4 a.m.",
+        "Bailar encima de la mesa",
+        "Pedir comida rara por app",
+        "Hacerte amigo de un desconocido en el baño",
+        "Comprar cosas en Amazon",
+        "Escribirle a tu ex",
+        "Llorar con canciones de Juan Gabriel",
+        "Declararte a tu mejor amigo",
+        "Hacerte un tatuaje",
+        "Confesar secretos",
+        "Pelear con un poste"
+      ]
+    },
+    {
+      "title": "Peores famosos para quedarte encerrado en un ascensor",
+      "hint": "1 = el peor",
+      "items": [
+        "Kanye West",
+        "Logan Paul",
+        "Steven Seagal",
+        "Gwyneth Paltrow",
+        "Jared Leto",
+        "Chris Brown",
+        "Andrew Tate",
+        "Elon Musk",
+        "Alex Jones",
+        "Tom Cruise",
+        "Ricardo Arjona",
+        "Sean Penn",
+        "Shia LaBeouf",
+        "Russell Brand"
+      ]
+    },
+    {
+      "title": "Peores tipos de ex",
+      "hint": "1 = el peor",
+      "items": [
+        "El que te stalkea con cuentas falsas",
+        "El que ahora sale con tu hermana",
+        "El que te debe plata",
+        "El que vuelve cada diciembre",
+        "El que sigue en tu grupo familiar",
+        "El que te dejó por WhatsApp",
+        "El que se casó un mes después",
+        "El que te pide sexo \"como amigos\"",
+        "El que le cuenta todo a todos",
+        "El que finge que no te conoce",
+        "El que se volvió coach motivacional",
+        "El que ahora es tu jefe",
+        "El que se mudó al apartamento de al lado"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar el primer día de trabajo",
+      "hint": "1 = la peor",
+      "items": [
+        "Decirle \"papá\" a tu jefe",
+        "Romper la impresora",
+        "Mandar un correo a toda la empresa por error",
+        "Que tu jefe sea tu ex",
+        "Tapar el baño",
+        "Llegar con resaca",
+        "Dormirte en la inducción",
+        "Que la de recursos humanos sea tu polvo de una noche",
+        "Derramar café sobre el gerente",
+        "Que te pillen buscando otro trabajo",
+        "Que tu mamá llame a tu jefe",
+        "Que se te rompa el pantalón por detrás",
+        "Mandar un meme sucio al grupo equivocado"
+      ]
+    },
+    {
+      "title": "Mejores formas de morir",
+      "hint": "1 = la mejor",
+      "items": [
+        "Dormido en tu cama a los 100",
+        "En pleno orgasmo",
+        "Riéndote",
+        "En un yate",
+        "Comiendo tu plato favorito",
+        "De un infarto al ganar la lotería",
+        "En el espacio",
+        "Peleando con un oso",
+        "Salvando a un perrito",
+        "Saltando en paracaídas",
+        "Borracho en un concierto",
+        "En un trío",
+        "Con tu ex llorando a tu lado"
+      ]
+    },
+    {
+      "title": "Peores lugares para vivir",
+      "hint": "1 = el peor",
+      "items": [
+        "Encima de una discoteca",
+        "Al lado de un aeropuerto",
+        "En casa de tu suegra",
+        "Junto a un cementerio",
+        "Encima de una pescadería",
+        "En un sótano sin ventanas",
+        "En el clóset de un amigo",
+        "Con tu ex de roomie",
+        "En una casa embrujada",
+        "Al lado de una iglesia con campanas a las 6 a.m.",
+        "Al lado de una granja de cerdos",
+        "En un barco",
+        "En la oficina"
+      ]
+    },
+    {
+      "title": "Peores promesas de Año Nuevo",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Este año sí bajo de peso\"",
+        "\"Año nuevo, vida nueva\"",
+        "\"Este año no tomo\"",
+        "\"Este año me olvido de mi ex\"",
+        "\"Este año ahorro\"",
+        "\"Este año me voy del país\"",
+        "\"Este año empiezo el gym\"",
+        "\"Este año termino la tesis\"",
+        "\"Este año no le escribo a nadie borracho\"",
+        "\"Este es mi año\"",
+        "\"Este año me caso\"",
+        "\"Este año dejo de fumar\"",
+        "\"Este año perdono a mi familia\""
+      ]
+    },
+    {
+      "title": "Peores profesiones para tu pareja",
+      "hint": "1 = la peor",
+      "items": [
+        "Influencer",
+        "Payaso",
+        "Proctólogo",
+        "Policía",
+        "Coach de vida",
+        "Agente inmobiliario",
+        "Político",
+        "Actor porno",
+        "Empleado de funeraria",
+        "DJ",
+        "Músico de banda",
+        "Vendedor de multinivel",
+        "Tatuador",
+        "Cura"
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en la cama de un hotel",
+      "hint": "1 = la peor",
+      "items": [
+        "Un condón usado",
+        "Un pelo largo",
+        "Una mancha sospechosa",
+        "Chinches",
+        "Un diente",
+        "Una nota que dice \"corre\"",
+        "Una jeringa",
+        "Unos calzones",
+        "Una cucaracha",
+        "Un dedo",
+        "Una cámara",
+        "Un cuchillo",
+        "Una persona dormida"
+      ]
+    },
+    {
+      "title": "Peores cosas por las que te pueden pillar tus papás cuando ya tienes 30",
+      "hint": "1 = la peor",
+      "items": [
+        "Masturbándote",
+        "Teniendo sexo",
+        "Viendo porno de anime",
+        "Bailando sexy frente al espejo",
+        "Practicando besos con la almohada",
+        "Vomitando en sus zapatos",
+        "Fumando marihuana",
+        "Robándoles plata",
+        "Llorando por tu ex",
+        "Hablando mal de ellos",
+        "Probándote su ropa interior",
+        "Grabando un TikTok",
+        "Comprando juguetes sexuales con su tarjeta"
+      ]
+    },
+    {
+      "title": "Peores lugares para pedir matrimonio",
+      "hint": "1 = el peor",
+      "items": [
+        "En un funeral",
+        "En la pantalla gigante del estadio",
+        "En la sala de partos",
+        "En el juicio de tu divorcio",
+        "En un McDonald's",
+        "En la boda de otra persona",
+        "En un psiquiátrico",
+        "En el baño",
+        "Por Zoom",
+        "En la primera cita de Tinder",
+        "Durante el sexo",
+        "En el aniversario de muerte de su papá",
+        "En la cárcel"
+      ]
+    },
+    {
+      "title": "Mejores momentos para tirarse un pedo",
+      "hint": "1 = el mejor",
+      "items": [
+        "En el metro justo antes de bajarte",
+        "En una piscina",
+        "En un concierto de metal",
+        "En el ascensor antes de salir",
+        "Durante un discurso aburrido",
+        "En la ducha",
+        "Cuando pasa una moto",
+        "En el cine durante una explosión",
+        "En un velorio",
+        "En la cara de tu hermano dormido",
+        "En clase de yoga",
+        "En medio de una pelea de pareja",
+        "En la iglesia"
+      ]
+    },
+    {
+      "title": "Peores frases para tu biografía",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Nunca terminó nada\"",
+        "\"Su mamá prefería a su hermano\"",
+        "\"Fue amante de su suegra\"",
+        "\"Debía $80.000 a un prestamista\"",
+        "\"Tuvo un OnlyFans de pies\"",
+        "\"Era malo en la cama, según 14 testigos\"",
+        "\"Lloró en su propia boda\"",
+        "\"Murió debiéndole a todos\"",
+        "\"Votó por el que no era\"",
+        "\"Le pagó a su ex para que volviera\"",
+        "\"Mintió sobre su estatura toda su vida\"",
+        "\"Inventó un hijo para faltar al trabajo\"",
+        "\"Lo dejaron plantado en el altar 3 veces\""
+      ]
+    },
+    {
+      "title": "Peores lugares para un trío",
+      "hint": "1 = el peor",
+      "items": [
+        "Un ataúd",
+        "El carro de tu papá",
+        "La cama de tus suegros",
+        "Una carpa individual",
+        "El baño de un avión",
+        "La sala de espera del dentista",
+        "Un sofá cama que se cierra",
+        "El confesionario",
+        "Un ascensor de vidrio",
+        "La playa llena de turistas",
+        "Una litera",
+        "El jacuzzi del gimnasio",
+        "La cocina de un restaurante"
+      ]
+    },
+    {
+      "title": "Mejores mentiras para pedirle plata a tu familia",
+      "hint": "1 = la mejor",
+      "items": [
+        "\"Es para la universidad\"",
+        "\"Me secuestraron\"",
+        "\"Estoy embarazada\"",
+        "\"Es para un tratamiento\"",
+        "\"Me van a desalojar\"",
+        "\"Me robaron\"",
+        "\"Es para tu regalo de cumpleaños\"",
+        "\"Es para el funeral de un amigo\"",
+        "\"Me voy a casar\"",
+        "\"Es un negocio seguro\"",
+        "\"Es para el abogado\"",
+        "\"Me atropelló un Uber\"",
+        "\"Es para el veterinario\""
+      ]
+    },
+    {
+      "title": "Peores famosos para tener una cita",
+      "hint": "1 = el peor",
+      "items": [
+        "Charlie Sheen",
+        "Kanye West",
+        "Chris Brown",
+        "Johnny Depp",
+        "Amber Heard",
+        "Tom Cruise",
+        "Russell Crowe",
+        "Elon Musk",
+        "Leonardo DiCaprio (si tienes más de 25)",
+        "Mel Gibson",
+        "Diddy",
+        "Andrew Tate",
+        "Logan Paul",
+        "Justin Bieber"
+      ]
+    },
+    {
+      "title": "Peores cosas para tragarte sin querer",
+      "hint": "1 = la peor",
+      "items": [
+        "Una pila",
+        "Un diente",
+        "Un anillo de compromiso",
+        "Una mosca",
+        "Agua de piscina pública",
+        "Un lente de contacto",
+        "El chicle de otra persona",
+        "Una espina de pescado",
+        "Un pelo",
+        "Cloro",
+        "Un tornillo",
+        "Una moneda",
+        "Un pedazo de uña"
+      ]
+    },
+    {
+      "title": "Mejores formas de renunciar",
+      "hint": "1 = la mejor",
+      "items": [
+        "Con una banda de mariachis",
+        "Con un pastel que diga \"Renuncio\"",
+        "Por megáfono",
+        "Desnudo",
+        "Con un PowerPoint de los errores de tu jefe",
+        "Con un TikTok viral",
+        "Con un correo a toda la empresa",
+        "En la fiesta de Navidad",
+        "Con un baile coreografiado",
+        "Desapareciendo sin decir nada",
+        "Contestando el teléfono con \"ya no trabajo aquí\"",
+        "Con una carta escrita con sangre falsa",
+        "Llevándote la impresora"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden hackear",
+      "hint": "1 = la peor",
+      "items": [
+        "Tu galería de fotos",
+        "Tu WhatsApp",
+        "Tu app de citas",
+        "Tu banco",
+        "Tus notas del celular",
+        "Tu historial de Google",
+        "Tu correo del trabajo",
+        "Tu Spotify",
+        "Tu app de ovulación",
+        "Tu historial de Uber Eats",
+        "Tu OnlyFans",
+        "Tu Instagram",
+        "Tus mensajes de voz"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en tu cumpleaños",
+      "hint": "1 = la peor",
+      "items": [
+        "Que nadie llegue",
+        "Que te despidan",
+        "Que te dejen",
+        "Que tu familia se olvide",
+        "Que tu ex se case ese día",
+        "Que se te queme el pelo con las velas",
+        "Que te canten en el restaurante y llores",
+        "Que te den resultados médicos",
+        "Que te llegue una multa",
+        "Que se muera tu mascota",
+        "Que tu pareja te pida un tiempo",
+        "Que cocine tu suegra",
+        "Que la sorpresa sea una intervención por alcoholismo"
+      ]
+    },
+    {
+      "title": "Peores personajes para tener de suegro",
+      "hint": "1 = el peor",
+      "items": [
+        "Darth Vader",
+        "Homero Simpson",
+        "Walter White",
+        "Tony Soprano",
+        "Don Corleone",
+        "Hannibal Lecter",
+        "El señor Burns",
+        "Michael Scott",
+        "Logan Roy",
+        "Shrek",
+        "Gru",
+        "Tywin Lannister",
+        "Mufasa",
+        "Dr. House"
+      ]
+    },
+    {
+      "title": "Peores frases para escuchar en un quirófano",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¿Dónde está el corazón?\"",
+        "\"Ups\"",
+        "\"Eso no era el apéndice\"",
+        "\"¿Le dejé el reloj adentro?\"",
+        "\"Esto lo vi en YouTube\"",
+        "\"¿Ya lo desconectamos?\"",
+        "\"¿Alguien tiene un tutorial?\"",
+        "\"Es mi primer día\"",
+        "\"Este tipo me robó la novia en la secundaria\"",
+        "\"¿Cuál pierna era?\"",
+        "\"Se nos va, pero ya es la hora del almuerzo\"",
+        "\"Llamen al cura\"",
+        "\"Guarden ese riñón, lo vendemos\""
+      ]
+    },
+    {
+      "title": "Mejores lugares para emborracharte",
+      "hint": "1 = el mejor",
+      "items": [
+        "Una boda ajena",
+        "Un crucero",
+        "Un bautizo",
+        "Las Vegas",
+        "Un concierto",
+        "La playa",
+        "Un velorio irlandés",
+        "Tu sala, solo",
+        "Oktoberfest",
+        "La fiesta de la oficina",
+        "El carnaval de Río",
+        "Una despedida de soltero",
+        "Primera clase de un avión con barra libre"
+      ]
+    },
+    {
+      "title": "Peores cosas para decir en una primera cita",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Mi mamá nos espera en casa\"",
+        "\"Tengo 7 hijos\"",
+        "\"¿Cómo está tu sistema inmune?\"",
+        "\"Acabo de salir de la cárcel\"",
+        "\"Mi ex está aquí\"",
+        "\"¿Pagas tú? No traje cartera\"",
+        "\"Soy coach\"",
+        "\"Yo no me baño seguido\"",
+        "\"¿Cuántos hijos quieres?\"",
+        "\"Te tengo una propuesta de inversión\"",
+        "\"Tengo herpes, pero si te cuidas no pasa nada\"",
+        "\"Soñé que nos casábamos\"",
+        "\"Eres igualita a mi mamá\""
+      ]
+    },
+    {
+      "title": "Peores formas de enterarte de que te pusieron los cuernos",
+      "hint": "1 = la peor",
+      "items": [
+        "Por la Kiss Cam de un concierto",
+        "En tu propia boda",
+        "Por un video viral",
+        "Por tu hijo",
+        "Por una ETS",
+        "Por el GPS",
+        "Porque te lo contó tu suegra",
+        "Por tu mejor amigo, que era el cómplice",
+        "Leyendo su diario",
+        "En su funeral, por su amante llorando",
+        "Porque la amante te agregó a Facebook",
+        "Por un recibo de motel en la lavadora",
+        "Porque te llegó la invitación a su otra boda"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden servir en un restaurante",
+      "hint": "1 = la peor",
+      "items": [
+        "Sopa con un dedo",
+        "Sushi de gasolinera",
+        "Pollo crudo",
+        "Ensalada con un caracol vivo",
+        "Hamburguesa con un pelo púbico",
+        "Pizza con piña",
+        "Ceviche de 3 días",
+        "Mariscos de mercado a mediodía",
+        "Carne \"de res\" que maúlla",
+        "Hígado",
+        "Huevo con pollito adentro",
+        "Café frío con nata",
+        "Pescado entero mirándote"
+      ]
+    },
+    {
+      "title": "Peores lugares para cagar",
+      "hint": "1 = el peor",
+      "items": [
+        "El baño de un autobús",
+        "La letrina de un festival",
+        "Detrás de un arbusto con ortigas",
+        "La casa de tu crush",
+        "Un baño sin puerta en la cárcel",
+        "El baño de la oficina, al lado del jefe",
+        "La playa",
+        "El baño de un avión con turbulencia",
+        "El baño de una gasolinera",
+        "El baño del gimnasio",
+        "Un tren lleno",
+        "Una bolsa en un trancón",
+        "La casa de tus suegros con paredes delgadas"
+      ]
+    },
+    {
+      "title": "Mejores ideas para tu propio funeral",
+      "hint": "1 = la mejor",
+      "items": [
+        "Despertar en mitad de la misa",
+        "Un video revelando todos tus secretos",
+        "Barra libre",
+        "Que pongan reguetón",
+        "Que lean tus chats en voz alta",
+        "Que tu ex tenga que dar el discurso",
+        "Repartir la herencia en una piñata",
+        "Ataúd con luces LED",
+        "Un stripper",
+        "Cobrar entrada",
+        "Mensajes grabados saliendo del ataúd",
+        "Que te disequen y te sienten en el sofá",
+        "Un DJ"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en una discoteca",
+      "hint": "1 = la peor",
+      "items": [
+        "Vomitarle encima a tu crush",
+        "Que te pillen con el ex de tu amiga",
+        "Que te roben el celular",
+        "Que suene la canción de tu ex y llores",
+        "Una cuenta de $500",
+        "Que te saquen a la fuerza",
+        "Pelear con el de seguridad",
+        "Desmayarte en el baño",
+        "Que tu mamá esté ahí",
+        "Que te graben bailando mal",
+        "Que se te rompa el tacón",
+        "Besar a alguien y descubrir que es tu primo",
+        "Que se acabe el alcohol"
+      ]
+    },
+    {
+      "title": "Peores deportes para practicar desnudo",
+      "hint": "1 = el peor",
+      "items": [
+        "Ciclismo",
+        "Lucha libre",
+        "Esgrima",
+        "Trampolín",
+        "Equitación",
+        "Polo",
+        "Hockey",
+        "Patinaje sobre hielo",
+        "Escalada",
+        "Rugby",
+        "Gimnasia",
+        "Boxeo",
+        "Natación entre medusas"
+      ]
+    },
+    {
+      "title": "Mejores mentiras para decirle a tu pareja",
+      "hint": "1 = la mejor",
+      "items": [
+        "\"Nunca había sentido algo así\"",
+        "\"Mi ex no significaba nada\"",
+        "\"Eres lo mejor que he tenido\"",
+        "\"Ni me fijé en ella\"",
+        "\"Me encanta tu mamá\"",
+        "\"Yo no veo porno\"",
+        "\"Ya había terminado\"",
+        "\"Me encanta tu comida\"",
+        "\"El tamaño no importa\"",
+        "\"Ya voy saliendo\"",
+        "\"No te escuché\"",
+        "\"Lo pensé mucho antes de comprarlo\"",
+        "\"Nunca le escribo a mi ex\""
+      ]
+    },
+    {
+      "title": "Peores animales para tener de mascota",
+      "hint": "1 = el peor",
+      "items": [
+        "Un cocodrilo",
+        "Un mapache",
+        "Una tarántula",
+        "Un pulpo",
+        "Un chimpancé",
+        "Una pitón",
+        "Un cerdo",
+        "Un zorrillo",
+        "Un hipopótamo bebé",
+        "Un pavo real",
+        "Un ganso",
+        "Un tigre",
+        "Un loro que repite tus gemidos"
+      ]
+    },
+    {
+      "title": "Peores cosas para escribir en el grupo familiar",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Estoy embarazada y no sé de quién\"",
+        "Un nude por error",
+        "\"¿Quién de ustedes me robó la plata?\"",
+        "\"Papá tiene otra familia\"",
+        "\"Soy adicto\"",
+        "Un audio de 9 minutos borracho",
+        "\"Me voy a vivir con mi profesor\"",
+        "\"Ya no creo en Dios\"",
+        "\"Voté por el otro\"",
+        "\"Quiero mi herencia ya\"",
+        "Un meme sobre la abuela muerta",
+        "\"La tía Carmen está en Tinder\"",
+        "\"Renuncié y vuelvo a vivir con ustedes\""
+      ]
+    },
+    {
+      "title": "Famosos con los que harías un trío",
+      "hint": "1 = el favorito",
+      "items": [
+        "Bad Bunny",
+        "Shakira",
+        "Rihanna",
+        "Chris Hemsworth",
+        "Zendaya",
+        "Jason Momoa",
+        "Margot Robbie",
+        "Ana de Armas",
+        "Pedro Pascal",
+        "Dua Lipa",
+        "Brad Pitt",
+        "Megan Fox",
+        "Henry Cavill",
+        "Sofía Vergara"
+      ]
+    },
+    {
+      "title": "Peores cosas que puede hacer tu abuela en una fiesta",
+      "hint": "1 = la peor",
+      "items": [
+        "Perrear",
+        "Contar tus secretos de infancia",
+        "Tomarse tu trago",
+        "Ligar con tu amigo",
+        "Morirse en la pista",
+        "Fumar marihuana",
+        "Pelear con el DJ",
+        "Llorar por el abuelo",
+        "Pedir reguetón",
+        "Vomitar en el pastel",
+        "Enseñar tus fotos de bebé desnudo",
+        "Preguntar por tu ex",
+        "Contar que fuiste un accidente"
+      ]
+    },
+    {
+      "title": "Peores trabajos para ir con resaca",
+      "hint": "1 = el peor",
+      "items": [
+        "Piloto de avión",
+        "Cirujano",
+        "Payaso infantil",
+        "Catador de vinos",
+        "Controlador aéreo",
+        "Locutor de radio",
+        "Cocinero de mariscos",
+        "Maestro de kínder",
+        "Taxista",
+        "Domador de leones",
+        "Salvavidas",
+        "Fotógrafo de bodas",
+        "Instructor de spinning"
+      ]
+    },
+    {
+      "title": "Lo peor de cumplir 40",
+      "hint": "1 = lo peor",
+      "items": [
+        "Dolor de espalda por dormir mal",
+        "Resacas de 3 días",
+        "Que te digan \"señor\"",
+        "Pelos en la nariz y las orejas",
+        "La primera colonoscopia",
+        "Tus amigos se divorcian",
+        "No entiendes los memes",
+        "Te acuestas a las 9",
+        "Te cansas subiendo escaleras",
+        "El tacto de próstata",
+        "Ya nadie te pide la cédula",
+        "Te emociona una aspiradora nueva",
+        "Tu ex ya tiene nietos"
+      ]
+    },
+    {
+      "title": "Peores invitados para tu fiesta sorpresa",
+      "hint": "1 = el peor",
+      "items": [
+        "Tu ex",
+        "Un stripper que resulta ser tu primo",
+        "Tu jefe",
+        "Tu amante y tu pareja juntos",
+        "Un payaso",
+        "Tu suegra",
+        "Tu terapeuta",
+        "El cura",
+        "Tu dealer",
+        "Tu bully del colegio",
+        "Tu profesor de matemáticas",
+        "Tu primo que te debe plata",
+        "Tu exsuegra"
+      ]
+    },
+    {
+      "title": "Peores marcas para patrocinar tu boda",
+      "hint": "1 = la peor",
+      "items": [
+        "Durex",
+        "Viagra",
+        "Pepto-Bismol",
+        "Activia",
+        "Corona",
+        "Tinder",
+        "Ashley Madison",
+        "Monster Energy",
+        "Herbalife",
+        "Ikea",
+        "Uber",
+        "Red Bull",
+        "Ozempic",
+        "Una funeraria local"
+      ]
+    },
+    {
+      "title": "Peores excusas para llegar tarde a tu propia boda",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Estaba con mi ex\"",
+        "\"Me quedé dormido\"",
+        "\"Estaba cagando\"",
+        "\"Me perdí\"",
+        "\"Tenía resaca de la despedida\"",
+        "\"Me estaba arrepintiendo\"",
+        "\"Me estaba tatuando tu nombre\"",
+        "\"Se me olvidó\"",
+        "\"Estaba viendo el partido\"",
+        "\"Me detuvieron en la despedida\"",
+        "\"Lo estaba pensando\"",
+        "\"Fui a la iglesia equivocada\"",
+        "\"Me estaba despidiendo de alguien\""
+      ]
+    },
+    {
+      "title": "Peores momentos para tener una erección",
+      "hint": "1 = el peor",
+      "items": [
+        "En un funeral",
+        "En la playa con traje ajustado",
+        "En clase de yoga",
+        "En el médico",
+        "Recibiendo un premio en el escenario",
+        "Abrazando a tu suegra",
+        "En la piscina con tus primos",
+        "En un examen oral",
+        "En misa",
+        "En el metro",
+        "En la foto de graduación",
+        "Mientras te cortan el pelo",
+        "En clase de baile"
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir un tatuador",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Uy\"",
+        "\"¿Así se escribe?\"",
+        "\"Es mi primer tatuaje en piel humana\"",
+        "\"Ya llevo 3 cervezas\"",
+        "\"Te va a quedar parecido\"",
+        "\"¿Era la cara de tu mamá o de tu suegra?\"",
+        "\"Esto se puede borrar, ¿verdad?\"",
+        "\"Se me acabó la tinta negra\"",
+        "\"¿Lo hacemos sin guantes?\"",
+        "\"La aguja ya la usé, pero la lavé\"",
+        "\"Me equivoqué de brazo\"",
+        "\"Te puse el nombre de mi ex\"",
+        "\"¿Es normal tanta sangre?\""
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en Tinder",
+      "hint": "1 = la peor",
+      "items": [
+        "Hacer match con tu primo",
+        "Hacer match con tu papá",
+        "Que tu cita sea tu jefe",
+        "Que te ghosteen después del sexo",
+        "Que tu cita llegue con su mamá",
+        "Que tu cita sea un estafador",
+        "Que tu cita esté casada",
+        "Que tu ex te dé like",
+        "Que tu cita tenga 20 años más que en la foto",
+        "Que tu cita sea coach motivacional",
+        "Que te pida plata para el taxi",
+        "Que te invite a su secta",
+        "Que tu cita llore toda la noche por su ex"
+      ]
+    },
+    {
+      "title": "Peores comidas para cocinar en una cita",
+      "hint": "1 = la peor",
+      "items": [
+        "Frijoles",
+        "Huevos duros",
+        "Brócoli",
+        "Ajo crudo",
+        "Ceviche dudoso",
+        "Comida picante extrema",
+        "Sushi casero",
+        "Hígado",
+        "Repollo",
+        "Espárragos",
+        "Langosta que no sabes abrir",
+        "Pescado lleno de espinas",
+        "Sopa de cebolla"
+      ]
+    },
+    {
+      "title": "Peores desastres naturales",
+      "hint": "1 = el peor",
+      "items": [
+        "Tsunami",
+        "Terremoto",
+        "Huracán",
+        "Erupción volcánica",
+        "Tornado",
+        "Plaga de langostas",
+        "Avalancha",
+        "Sequía",
+        "Inundación",
+        "Pandemia",
+        "Meteorito",
+        "Lluvia de ranas",
+        "Ola de calor sin aire acondicionado"
+      ]
+    },
+    {
+      "title": "Peores fiestas temáticas",
+      "hint": "1 = la peor",
+      "items": [
+        "Pijamada con tu suegra",
+        "Fiesta de exparejas",
+        "Fiesta Titanic con hielo de verdad",
+        "Fiesta de funerales",
+        "Fiesta sin alcohol",
+        "Fiesta de los 2000 con Crocs",
+        "Baby shower de un perro",
+        "Revelación de sexo con explosivos",
+        "Fiesta de divorcio",
+        "Fiesta por Zoom",
+        "Fiesta de multinivel",
+        "Jubilación de un mafioso",
+        "Halloween disfrazados de tu jefe"
+      ]
+    },
+    {
+      "title": "Mejores lugares para conocer pareja",
+      "hint": "1 = el mejor",
+      "items": [
+        "Tinder",
+        "Un bar",
+        "El gimnasio",
+        "La iglesia",
+        "Un funeral",
+        "El trabajo",
+        "Una boda",
+        "Alcohólicos Anónimos",
+        "La fila del supermercado",
+        "Un festival",
+        "La terapia de grupo",
+        "La sala de espera del dermatólogo",
+        "Un crucero para solteros",
+        "El velorio de tu ex"
+      ]
+    },
+    {
+      "title": "Peores cosas para llevar a una cena familiar",
+      "hint": "1 = la peor",
+      "items": [
+        "A tu ex",
+        "A tu amante",
+        "Un novio nuevo de 70 años",
+        "Tu prueba de embarazo",
+        "Una deuda",
+        "Tu nueva religión",
+        "Un tatuaje en la cara",
+        "Un vegano militante",
+        "Un perro sin bañar",
+        "Tu dealer",
+        "Tu demanda contra tu papá",
+        "Un debate de política",
+        "Tu nuevo OnlyFans"
+      ]
+    },
+    {
+      "title": "Peores formas de que te despidan",
+      "hint": "1 = la peor",
+      "items": [
+        "Por mensaje de voz",
+        "En la fiesta de Navidad",
+        "Después de 20 años",
+        "Por un bot",
+        "El día de tu cumpleaños",
+        "Tu ex, que ahora es tu jefe",
+        "En una reunión con todos",
+        "Con seguridad escoltándote",
+        "Por llevarte papel higiénico",
+        "Por un tuit",
+        "Por un meme",
+        "Por error, y no te devuelven el puesto",
+        "Después de entrenar a tu reemplazo"
+      ]
+    },
+    {
+      "title": "Mejores cosas para encontrarte en la calle",
+      "hint": "1 = la mejor",
+      "items": [
+        "Un billete de $100",
+        "Un iPhone",
+        "Un perro",
+        "Una maleta con dinero",
+        "Un boleto de lotería premiado",
+        "Un anillo de diamantes",
+        "Una botella de whisky cerrada",
+        "Un sofá",
+        "Un mapa del tesoro",
+        "Un gato",
+        "Un consolador sin estrenar",
+        "Una tarjeta de crédito",
+        "Un cadáver"
+      ]
+    },
+    {
+      "title": "Peores cosas que pueden gritar tus hijos en público",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¡Esa es la novia de papá!\"",
+        "\"¡Papá dice que usted es una bruja!\"",
+        "\"¡Mi mamá esconde botellas en el baño!\"",
+        "\"¡Papá se tira pedos en la cama!\"",
+        "\"¡Mamá dice que la abuela ya se va a morir!\"",
+        "\"¡Este no es mi papá de verdad!\"",
+        "\"¡Mamá llora todas las noches!\"",
+        "\"¡Papá fuma marihuana!\"",
+        "\"¡Mi papá estuvo en la cárcel!\"",
+        "\"¡Papá dice que el pastor es un ladrón!\"",
+        "\"¡Mamá, ese es el señor de tu celular!\"",
+        "\"¡Usted huele como mi abuelo muerto!\""
+      ]
+    },
+    {
+      "title": "Peores cosas que pueden pasar en Navidad",
+      "hint": "1 = la peor",
+      "items": [
+        "Que tu suegra se quede una semana",
+        "Darle a tu pareja el regalo de tu amante",
+        "Que el pavo esté crudo",
+        "Pelear por política en la cena",
+        "Que tu tío borracho cuente tu secreto",
+        "Que nadie te regale nada",
+        "Que te regalen un libro de autoayuda",
+        "Que se queme el árbol",
+        "Que llegue tu ex con su nuevo novio",
+        "Que se acabe el ron",
+        "Que la abuela se muera en la cena",
+        "Que te pidan hacer la oración",
+        "Que tu amigo secreto sea tu jefe"
+      ]
+    },
+    {
+      "title": "Peores enemigos que puedes tener",
+      "hint": "1 = el peor",
+      "items": [
+        "Un hacker",
+        "Tu suegra",
+        "Un narco",
+        "Un abogado",
+        "Tu peluquero",
+        "Hacienda",
+        "Un periodista de chismes",
+        "El chef que te cocina",
+        "Tu ex con tus fotos",
+        "Tu dentista",
+        "Un mafioso ruso",
+        "Tu vecino jubilado con mucho tiempo libre",
+        "Tu mamá"
+      ]
+    },
+    {
+      "title": "Mejores momentos para revelar que tienes un hijo secreto",
+      "hint": "1 = el mejor",
+      "items": [
+        "En tu boda",
+        "En el funeral de tu papá",
+        "En la cena de Navidad",
+        "En tu lecho de muerte",
+        "En una charla TED",
+        "En la primera cita",
+        "En el baby shower de tu esposa",
+        "En tu testamento",
+        "Por TikTok",
+        "En la reunión de exalumnos",
+        "En tu aniversario de bodas",
+        "En un programa de televisión",
+        "Nunca"
+      ]
+    },
+    {
+      "title": "Peores cosas para olvidar en un viaje",
+      "hint": "1 = la peor",
+      "items": [
+        "El pasaporte",
+        "Las pastillas anticonceptivas",
+        "El cargador",
+        "Los condones",
+        "El ansiolítico",
+        "La ropa interior",
+        "Al bebé",
+        "La tarjeta de crédito",
+        "Las pastillas del corazón",
+        "El desodorante",
+        "Tu dignidad",
+        "El papel higiénico de emergencia",
+        "A tu pareja en la gasolinera"
+      ]
+    },
+    {
+      "title": "Peores cosas que puedes hacer en el metro",
+      "hint": "1 = la peor",
+      "items": [
+        "Cortarte las uñas",
+        "Comer huevo duro",
+        "Hablar por altavoz",
+        "Poner reguetón en un parlante",
+        "Tener sexo",
+        "Quitarte los zapatos",
+        "Dormirte en el hombro de un desconocido",
+        "Vomitar",
+        "Predicar",
+        "Cantar ópera",
+        "Tirarte un pedo y culpar a otro",
+        "Pedir plata con un discurso de 10 minutos",
+        "Ver porno sin audífonos"
+      ]
+    },
+    {
+      "title": "Peores lugares para un tatuaje",
+      "hint": "1 = el peor",
+      "items": [
+        "El párpado",
+        "La planta del pie",
+        "El pene",
+        "La frente",
+        "Las encías",
+        "La lengua",
+        "El ano",
+        "Las costillas",
+        "El cuello",
+        "El codo",
+        "La axila",
+        "Los dedos",
+        "El pezón"
+      ]
+    },
+    {
+      "title": "Mejores cosas que harías si fueras invisible",
+      "hint": "1 = la mejor",
+      "items": [
+        "Robar un banco",
+        "Espiar a tu pareja",
+        "Leer el celular de tu ex",
+        "Escuchar lo que dicen de ti",
+        "Asustar a tu suegra",
+        "Colarte en un concierto",
+        "Comer gratis en un buffet",
+        "Viajar gratis en avión",
+        "Hacer bromas en un funeral",
+        "Entrar a la Casa Blanca",
+        "Viajar en el carro de un famoso",
+        "Sabotear la boda de tu ex",
+        "Robarte las respuestas del examen"
+      ]
+    },
+    {
+      "title": "Peores cosas que puede decir un piloto por el altavoz",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Nunca he aterrizado este modelo\"",
+        "Una carcajada que no para",
+        "Un padrenuestro",
+        "\"¿Alguien sabe manejar esto?\"",
+        "\"Ups\"",
+        "Cantar \"Despacito\"",
+        "Llorar por su ex",
+        "\"Nos quedamos sin gasolina\"",
+        "\"Bueno, fue un gusto\"",
+        "Un chiste de aviones caídos",
+        "\"¡Agárrense, que aquí vamos!\"",
+        "\"¿Alguien ve el aeropuerto?\"",
+        "\"Abróchense y despídanse\""
+      ]
+    },
+    {
+      "title": "Peores consejos de un psicólogo",
+      "hint": "1 = el peor",
+      "items": [
+        "\"Vuelve con tu ex\"",
+        "\"Llama más a tu mamá\"",
+        "\"Tómate un trago\"",
+        "\"Escríbele a tu ex por Instagram\"",
+        "\"Todo es tu culpa\"",
+        "\"Rómpele el celular a tu pareja\"",
+        "\"Créete el mejor\"",
+        "\"Deja de comer\"",
+        "\"Acuéstate con tu jefe\"",
+        "\"Múdate con tus suegros\"",
+        "\"Ten un hijo para salvar la relación\"",
+        "\"Invierte en criptomonedas\"",
+        "\"Duerme con la luz prendida\""
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar con tu crush",
+      "hint": "1 = la peor",
+      "items": [
+        "Que te vea vomitando",
+        "Que te pille dándole like a una foto de 2015",
+        "Que resulte ser tu primo",
+        "Que te diga \"eres como un hermano\"",
+        "Que salga con tu mejor amigo",
+        "Mandarle a él un audio hablando mal de él",
+        "Que te vea con la cara llena de crema",
+        "Que te escuche cagando",
+        "Que te pida el número de tu hermana",
+        "Que te llame por otro nombre",
+        "Que te vea llorando con Titanic",
+        "Que te invite a su boda",
+        "Que te pida plata prestada"
+      ]
+    },
+    {
+      "title": "Peores cosas que puede hacer tu pareja en la cama",
+      "hint": "1 = la peor",
+      "items": [
+        "Llorar",
+        "Hablar de su ex",
+        "Llamar a su mamá",
+        "Ver el celular",
+        "Comer",
+        "Contar en voz alta",
+        "Ladrar",
+        "Rezar",
+        "Pedirte que le digas \"papi\" y luego pedir perdón",
+        "Dormirse",
+        "Tirarse un pedo",
+        "Calificarte del 1 al 10",
+        "Imitar a un delfín"
+      ]
+    },
+    {
+      "title": "Peores comidas para la resaca",
+      "hint": "1 = la peor",
+      "items": [
+        "Ostras",
+        "Sushi de gasolinera",
+        "Un vaso de leche",
+        "Caldo de pescado",
+        "Ensalada",
+        "Huevos crudos",
+        "Chiles toreados",
+        "Sardinas",
+        "Comida china recalentada",
+        "Tamal de 4 días",
+        "Batido de kale",
+        "Pizza fría con anchoas",
+        "Hígado"
+      ]
+    },
+    {
+      "title": "Peores cosas para que te encuentren en la maleta en la aduana",
+      "hint": "1 = la peor",
+      "items": [
+        "Cocaína que no es tuya",
+        "Un vibrador vibrando",
+        "Un gato muerto",
+        "Un pasaporte falso",
+        "Tu ex",
+        "50.000 dólares en efectivo",
+        "Un mono vivo",
+        "Una granada",
+        "Semillas de marihuana",
+        "Una dentadura usada",
+        "Unas esposas peludas",
+        "Un hámster disecado",
+        "Ropa interior con olor"
+      ]
+    },
+    {
+      "title": "Mejores cosas para robarte del trabajo",
+      "hint": "1 = la mejor",
+      "items": [
+        "Papel higiénico",
+        "La impresora",
+        "Café",
+        "Plumas",
+        "El carro de la empresa",
+        "Las galletas del jefe",
+        "Una silla ergonómica",
+        "Clips",
+        "El laptop",
+        "Tiempo",
+        "La planta de la recepción",
+        "El sándwich de un compañero",
+        "Licencias de software"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden decir en un spa",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Es mi primer día\"",
+        "\"¿Quiere final feliz?\"",
+        "\"Eso no era un lunar\"",
+        "\"Perdón, tengo las manos sudadas\"",
+        "\"¿Le gusta que lo toquen ahí?\"",
+        "\"Su espalda tiene vida propia\"",
+        "\"Nunca había visto tantos pelos\"",
+        "\"Ups, se me cayó la cera\"",
+        "\"¿Esa mancha es contagiosa?\"",
+        "\"Quítese todo\"",
+        "\"Son $900\"",
+        "\"Huele raro aquí\"",
+        "\"Mi ex tenía el mismo tatuaje\""
+      ]
+    },
+    {
+      "title": "Mejores excusas cuando te pillan viendo porno",
+      "hint": "1 = la mejor",
+      "items": [
+        "\"Era un anuncio\"",
+        "\"Me hackearon\"",
+        "\"Estaba estudiando anatomía\"",
+        "\"Lo veía por el guion\"",
+        "\"Es para un trabajo de la universidad\"",
+        "\"Buscaba recetas\"",
+        "\"Es un documental\"",
+        "\"Lo estaba denunciando\"",
+        "\"Me lo mandó mi tía\"",
+        "\"Era para aprender a complacerte\"",
+        "\"Me quedé dormido y se puso solo\"",
+        "\"Lo puso mi amigo\"",
+        "\"Estaba buscando a alguien parecido a ti\""
+      ]
+    },
+    {
+      "title": "Personajes históricos para irte de fiesta",
+      "hint": "1 = el mejor",
+      "items": [
+        "Cleopatra",
+        "Napoleón",
+        "Rasputín",
+        "Calígula",
+        "Gengis Kan",
+        "Enrique VIII",
+        "Marilyn Monroe",
+        "Jim Morrison",
+        "Frida Kahlo",
+        "El Che Guevara",
+        "Fidel Castro",
+        "Pablo Escobar",
+        "Mozart",
+        "Ernest Hemingway"
+      ]
+    },
+    {
+      "title": "Peores momentos para que te dé hipo",
+      "hint": "1 = el peor",
+      "items": [
+        "Diciendo \"sí, acepto\"",
+        "En el confesionario",
+        "Declarando en un juicio",
+        "Escondido de un asesino",
+        "En una entrevista en televisión",
+        "Durante el sexo oral",
+        "En misa",
+        "Cantando el himno",
+        "Leyendo un testamento",
+        "Dando el discurso en un funeral",
+        "En una cena romántica",
+        "En una videollamada con el jefe",
+        "En el examen de manejo"
+      ]
+    },
+    {
+      "title": "Peores lugares para pelear con tu pareja",
+      "hint": "1 = el peor",
+      "items": [
+        "En un avión",
+        "En la boda de tu hermana",
+        "En Ikea",
+        "En el supermercado",
+        "En un velorio",
+        "En la playa",
+        "En la cena con tus suegros",
+        "En un concierto",
+        "En el carro con tus papás",
+        "En la sala de partos",
+        "Por WhatsApp",
+        "En la terapia de pareja",
+        "En Navidad"
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en el celular de tu pareja",
+      "hint": "1 = la peor",
+      "items": [
+        "Chats con tu mamá",
+        "Un contacto \"Plomero\" con 300 llamadas",
+        "Fotos de tus amigas",
+        "Tinder activo",
+        "Una nota con tus defectos",
+        "Un grupo de WhatsApp sobre ti",
+        "Una carpeta oculta con fotos de su ex",
+        "Chats con su terapeuta sobre ti",
+        "Una app espía conectada a tu celular",
+        "Selfies con otro anillo",
+        "La búsqueda \"cómo dejar a alguien con depresión\"",
+        "Un video tuyo roncando",
+        "Una cuenta de OnlyFans"
+      ]
+    },
+    {
+      "title": "Mejores cosas que te pueden pasar estando borracho",
+      "hint": "1 = la mejor",
+      "items": [
+        "Ganarte la lotería",
+        "Conocer al amor de tu vida",
+        "Que te contraten",
+        "No acordarte de nada vergonzoso",
+        "Que te inviten a un yate",
+        "Bailar con un famoso",
+        "Despertarte en un hotel cinco estrellas",
+        "Que tu ex te vea feliz",
+        "Que te paguen la cuenta",
+        "Encontrarte $100",
+        "Llegar sano y salvo a casa",
+        "Que tu karaoke se vuelva viral para bien",
+        "Tener el mejor sexo de tu vida"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en un retiro espiritual",
+      "hint": "1 = la peor",
+      "items": [
+        "Que el gurú sea un estafador",
+        "Compartir cuarto con tu ex",
+        "Diarrea con ayahuasca",
+        "Que te pillen fumando",
+        "Que no haya wifi",
+        "Que te pidan donar tu casa",
+        "Enamorarte del gurú",
+        "Que te hagan llorar delante de todos",
+        "Diez días de silencio",
+        "Comer solo lentejas",
+        "Que te pillen con alguien en el baño",
+        "Descubrir que es una secta",
+        "Que te bauticen desnudo"
+      ]
+    },
+    {
+      "title": "Peores formas de pedir perdón",
+      "hint": "1 = la peor",
+      "items": [
+        "Con un meme",
+        "Con un \"perdón si te ofendí\"",
+        "Con un audio borracho",
+        "Con flores robadas de un cementerio",
+        "Con un post en Facebook",
+        "Mandando a tu mamá",
+        "Con una tarjeta de regalo de $5",
+        "Diez años después",
+        "Con plata",
+        "En su funeral",
+        "Con una canción de Arjona",
+        "Por LinkedIn",
+        "Tatuándote su nombre"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden gritar en la calle",
+      "hint": "1 = la peor",
+      "items": [
+        "\"¡Te conozco de OnlyFans!\"",
+        "\"¡Págame lo que me debes!\"",
+        "\"¡Tu esposa es una fiera en la cama!\"",
+        "\"¡Papá, vuelve a casa!\"",
+        "\"¡Asesino!\"",
+        "\"¡Tienes caca en la espalda!\"",
+        "\"¡Se te ve todo!\"",
+        "\"¡Fuiste mi primer amor!\"",
+        "\"¡Te vi en el noticiero!\"",
+        "\"¡Ladrón!\"",
+        "\"¡Te dejaste la bragueta abierta!\"",
+        "\"¡Tu mamá me debe plata!\"",
+        "\"¡Sé lo que hiciste anoche!\""
+      ]
+    },
+    {
+      "title": "Peores resultados para tus exámenes médicos",
+      "hint": "1 = el peor",
+      "items": [
+        "Clamidia",
+        "Embarazo",
+        "Hígado graso nivel foie gras",
+        "Colesterol de 400",
+        "Cocaína",
+        "Un objeto extraño en el recto",
+        "Lombrices",
+        "Gonorrea",
+        "Edad biológica de 70 años",
+        "Falta de vitamina D por no salir de casa",
+        "Alergia al alcohol",
+        "Que te falta un riñón y no sabías",
+        "Herpes"
+      ]
+    },
+    {
+      "title": "Mejores epitafios",
+      "hint": "1 = el mejor",
+      "items": [
+        "\"Te dije que estaba enfermo\"",
+        "\"Por fin un domicilio fijo\"",
+        "\"Aquí yace, como siempre, sin hacer nada\"",
+        "\"Volveré\"",
+        "\"Ya no me escriban\"",
+        "\"Le debo plata a todos los presentes\"",
+        "\"Esto no es lo que esperaba\"",
+        "\"Perdón por el olor\"",
+        "\"No lloren, aquí no hay wifi\"",
+        "\"No me desentierren, hay deudas\"",
+        "\"Morí como viví: debiendo\"",
+        "\"Lo bueno: ya no pago renta\"",
+        "\"¿Y ahora qué?\""
+      ]
+    },
+    {
+      "title": "Peores lugares para que se te caiga el celular",
+      "hint": "1 = el peor",
+      "items": [
+        "El inodoro de un festival",
+        "Un volcán",
+        "La jaula de los leones",
+        "La fosa en un funeral",
+        "La piscina",
+        "El mar",
+        "Una olla de sopa",
+        "Un ataúd que se está cerrando",
+        "La cama del vecino",
+        "La caja de arena del gato",
+        "El hoyo de un baño portátil",
+        "El trago de un desconocido",
+        "Una alcantarilla"
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir tu jefe",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Vi tus fotos\"",
+        "\"¿Tienes un minuto?\"",
+        "\"Aquí somos una familia\"",
+        "\"Necesito que vengas el sábado\"",
+        "\"Vamos a recortar sueldos\"",
+        "\"Recursos humanos te está buscando\"",
+        "\"Me voy a casar con tu mamá\"",
+        "\"Tu reemplazo empieza mañana\"",
+        "\"Sé lo que hiciste en la fiesta\"",
+        "\"Este año no hay bonos, pero hay pizza\"",
+        "\"¿Quieres ser mi padrino?\"",
+        "\"Te vi en Tinder\"",
+        "\"Tenemos que hablar de tu actitud\""
+      ]
+    },
+    {
+      "title": "Peores lugares para declararte",
+      "hint": "1 = el peor",
+      "items": [
+        "La sala de urgencias",
+        "Un funeral",
+        "Un baño público",
+        "La Kiss Cam",
+        "La radio",
+        "El altar de otra boda",
+        "El juzgado de divorcios",
+        "Una reunión de trabajo",
+        "La fila del banco",
+        "Un retiro de silencio",
+        "Una visita conyugal en la cárcel",
+        "Una clase de spinning",
+        "Un correo masivo"
+      ]
+    },
+    {
+      "title": "Peores cosas que te puede decir tu mamá",
+      "hint": "1 = la peor",
+      "items": [
+        "\"Fuiste un error\"",
+        "\"Tu papá no es tu papá\"",
+        "\"Me voy a casar con tu ex\"",
+        "\"Me abrí un OnlyFans\"",
+        "\"Vendí tu cuarto\"",
+        "\"Tu hermano es mi favorito\"",
+        "\"Encontré tus juguetes sexuales\"",
+        "\"Ya no te voy a mandar plata\"",
+        "\"Estoy en Tinder\"",
+        "\"Te vi en un video\"",
+        "\"Tengo un novio de tu edad\"",
+        "\"Leí tu diario\"",
+        "\"Me mudo contigo\""
+      ]
+    },
+    {
+      "title": "Mejores excusas para dejar de tomar en una fiesta",
+      "hint": "1 = la mejor",
+      "items": [
+        "\"Estoy con antibióticos\"",
+        "\"Yo manejo\"",
+        "\"Estoy embarazada\"",
+        "\"Mañana tengo audiencia\"",
+        "\"Me hice mormón\"",
+        "\"Mi hígado presentó la renuncia\"",
+        "\"Estoy en un experimento\"",
+        "\"Ya vomité dos veces\"",
+        "\"Mañana me caso\"",
+        "\"Mañana veo a mi ex\"",
+        "\"Me lo prohibió el médico\"",
+        "\"Estoy en AA... desde ayer\"",
+        "\"Se me acabó la plata\""
+      ]
+    },
+    {
+      "title": "Peores cosas para encontrar en tu casa nueva",
+      "hint": "1 = la peor",
+      "items": [
+        "Un cuarto secreto",
+        "Una tumba en el patio",
+        "Cucarachas gigantes",
+        "Un vecino nudista",
+        "Un fantasma",
+        "Moho negro",
+        "Una muñeca en el ático",
+        "Un baño sin desagüe",
+        "La cama manchada del dueño anterior",
+        "Un señor en el sótano",
+        "Ratas en las paredes",
+        "Cámaras ocultas",
+        "Una deuda de luz de $10.000"
+      ]
+    },
+    {
+      "title": "Peores cosas que puedes hacer en la fiesta de la oficina",
+      "hint": "1 = la peor",
+      "items": [
+        "Besar a tu jefe",
+        "Vomitar en el karaoke",
+        "Fotocopiarte las nalgas",
+        "Pelearte con contabilidad",
+        "Llorar en el discurso",
+        "Decir cuánto ganas",
+        "Bailar sexy con el gerente",
+        "Desmayarte en el baño",
+        "Robarte las botellas",
+        "Anunciar que renuncias",
+        "Hablar mal del jefe con su esposa",
+        "Llevar a tu amante",
+        "Desnudarte"
+      ]
+    },
+    {
+      "title": "Peores lugares para quedarte encerrado",
+      "hint": "1 = el peor",
+      "items": [
+        "Un ascensor con tu ex",
+        "Un baño portátil",
+        "Una morgue",
+        "Un Ikea de noche",
+        "Un sótano con arañas",
+        "El clóset de tus suegros mientras tienen sexo",
+        "Una cueva",
+        "Un submarino",
+        "Un avión parado en la pista 8 horas",
+        "Una iglesia",
+        "Un congelador",
+        "Un escape room con tu jefe",
+        "Un carro con un perro mojado"
+      ]
+    },
+    {
+      "title": "Peores formas de conocer a tus suegros",
+      "hint": "1 = la peor",
+      "items": [
+        "Desnudo en su cama",
+        "Borracho en una boda",
+        "En urgencias por tu culpa",
+        "En la cárcel",
+        "Resulta que tu suegro es tu jefe",
+        "En el funeral de tu pareja",
+        "En la cama con su hija",
+        "En Tinder",
+        "Atropellándolos",
+        "Por videollamada saliendo de la ducha",
+        "Colándote en su aniversario",
+        "Pidiéndoles plata",
+        "Vomitando en la iglesia"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en un concierto",
+      "hint": "1 = la peor",
+      "items": [
+        "Que te vomiten encima",
+        "Que te roben el celular",
+        "Orinarte encima",
+        "Perder a tus amigos",
+        "Que cancelen el concierto",
+        "Que tu ex esté en primera fila con su nueva pareja",
+        "Que te bajen el pantalón haciendo crowd surfing",
+        "Que el cantante haga playback",
+        "Desmayarte",
+        "Que tu pareja se vaya con el baterista",
+        "Que te toque detrás de un gigante",
+        "Que te suban al escenario y no te sepas la letra",
+        "Que la cerveza cueste $20"
+      ]
+    },
+    {
+      "title": "Mejores cosas para hacer con tu ex",
+      "hint": "1 = la mejor",
+      "items": [
+        "Volver",
+        "Acostarte una última vez",
+        "Ser amigos",
+        "Bloquearlo",
+        "Ignorarlo para siempre",
+        "Pedirle tus cosas",
+        "Tomarte un café",
+        "Hacerle un ritual",
+        "Mandarle una carta",
+        "Contarle tus logros",
+        "Compartir la custodia del perro",
+        "Contratarlo como tu empleado",
+        "Invitarlo a tu boda"
+      ]
+    },
+    {
+      "title": "Peores cosas para tener en la nevera cuando llega visita",
+      "hint": "1 = la peor",
+      "items": [
+        "Una cabeza de cerdo",
+        "Una muestra de semen",
+        "Las cenizas de tu abuela",
+        "Leche vencida desde 2019",
+        "Medicamentos para ETS",
+        "Bótox",
+        "Un pez muerto en una bolsa",
+        "Comida con moho verde",
+        "Un pastel con tu foto desnudo",
+        "Un frasco con algo indescriptible",
+        "Ratones para tu serpiente",
+        "Tu placenta",
+        "Leche materna sin etiqueta"
+      ]
+    },
+    {
+      "title": "Peores lugares para tu despedida de soltero",
+      "hint": "1 = el peor",
+      "items": [
+        "La casa de tu suegra",
+        "Un convento",
+        "Un McDonald's",
+        "Tijuana sin pasaporte",
+        "Las Vegas con tu papá",
+        "Un club de strippers donde trabaja tu prima",
+        "Una iglesia",
+        "Un velorio",
+        "Un crucero de jubilados",
+        "La cárcel",
+        "Un spa de abuelas",
+        "La oficina",
+        "Una clase de cocina"
+      ]
+    },
+    {
+      "title": "Peores cosas que hacer en un velorio",
+      "hint": "1 = la peor",
+      "items": [
+        "Tomarte una selfie con el muerto",
+        "Ligar con la viuda",
+        "Comerte todos los bocaditos",
+        "Pedir la clave del wifi",
+        "Revisar el celular del muerto",
+        "Llorar más fuerte que la familia",
+        "Contar chistes del muerto",
+        "Quedarte dormido",
+        "Llevar a tu amante",
+        "Poner reguetón",
+        "Hacer un live",
+        "Preguntar por la herencia",
+        "Tocarle la cara al muerto"
+      ]
+    },
+    {
+      "title": "Mejores deseos para pedirle al genio de la lámpara",
+      "hint": "1 = el mejor",
+      "items": [
+        "Dinero infinito",
+        "Juventud eterna",
+        "Que tu ex se arrepienta",
+        "Un pene más grande",
+        "Que tu jefe sea tu esclavo",
+        "Volar",
+        "Hablar todos los idiomas",
+        "No volver a tener resaca",
+        "Comer sin engordar",
+        "Mandar a tu suegra a Marte",
+        "Más deseos",
+        "Inmunidad legal",
+        "Que tus papás por fin te aprueben"
+      ]
+    },
+    {
+      "title": "Peores cosas que te pueden pasar en un crucero",
+      "hint": "1 = la peor",
+      "items": [
+        "Un brote de diarrea en todo el barco",
+        "Que te toque camarote con tu ex",
+        "Caerte por la borda",
+        "Que el barco se hunda como el Titanic",
+        "Mareo los 7 días",
+        "Que la barra libre sea de cerveza aguada",
+        "Que el show sea de un mago malo",
+        "Quedarte en tierra en una isla",
+        "Compartir jacuzzi con 40 jubilados",
+        "Que el capitán sea tu exsuegro",
+        "Que el bufé te dé intoxicación",
+        "Piratas somalíes",
+        "Que te pillen en el bote salvavidas con alguien"
+      ]
+    },
+    {
+      "title": "Peores cosas para que pasen en un bautizo",
+      "hint": "1 = la peor",
+      "items": [
+        "Que el padrino llegue borracho",
+        "Que el cura se equivoque de nombre",
+        "Que se descubra quién es el verdadero papá",
+        "Que la madrina sea la amante",
+        "Que el bebé vomite al cura",
+        "Que se acabe la comida",
+        "Que tu ex sea el fotógrafo",
+        "Que la abuela pelee con la consuegra",
+        "Que el agua bendita sea de la llave",
+        "Que alguien pida un brindis con tequila en misa",
+        "Que el tío cuente cómo engendraron al bebé",
+        "Que nadie lleve regalo",
+        "Que el bebé se llame como el ex de la mamá"
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@ const Strings _s = {
     'hidden': 'La consigna sale al pulsar',
     'didIt': '¿Lo logró?',
     'say3': 'Di 3 en voz alta',
-    'read': 'Lee…',
+    'tapToStart': 'Léela y toca la pantalla para empezar',
     'answer': '¡Responde!',
   },
   'en': {
@@ -19,7 +19,7 @@ const Strings _s = {
     'hidden': 'The prompt shows when you press',
     'didIt': 'Did they make it?',
     'say3': 'Say 3 out loud',
-    'read': 'Read…',
+    'tapToStart': 'Read it and tap the screen to start',
     'answer': 'Answer!',
   },
 };
@@ -65,29 +65,27 @@ class _FiveSecondsGameState extends State<FiveSecondsGame> {
     super.dispose();
   }
 
-  static const readSeconds = 3;
   bool reading = false;
 
+  /// Muestra la consigna sin límite de tiempo: la cuenta empieza al tocar la pantalla.
   void _go() {
     index = context.read<AppState>().draw(id, prompts!.length);
-    // Primero 3 segundos para leer la consigna; luego arranca el tiempo de responder.
     reading = true;
-    left = readSeconds;
     phase = _Phase.running;
     Sfx.play('flip');
+    setState(() {});
+  }
+
+  void _startAnswer() {
+    if (!reading) return;
+    reading = false;
+    left = seconds;
+    Sfx.play('go');
+    Sfx.vibrate();
+    _timer?.cancel();
     _timer = Timer.periodic(const Duration(seconds: 1), (t) {
       if (!mounted) return;
       left--;
-      if (reading) {
-        if (left <= 0) {
-          reading = false;
-          left = seconds;
-          Sfx.play('go');
-          Sfx.vibrate();
-        }
-        setState(() {});
-        return;
-      }
       if (left <= 0) {
         t.cancel();
         Sfx.play('buzzer');
@@ -158,16 +156,25 @@ class _FiveSecondsGameState extends State<FiveSecondsGame> {
                 child: FilledButton(onPressed: _go, child: Text(tr('go'))),
               ),
             ]),
-          _Phase.running => Column(children: [
-              PlayerBadge(p, size: 44),
-              const SizedBox(height: 16),
-              BigCard(prompts![index], header: trg(_s, 'say3'), color: C.surface2, fontSize: 30),
-              const Spacer(),
-              Text(trg(_s, reading ? 'read' : 'answer'), style: display(30, color: reading ? C.cyan : C.pink)),
-              Text('$left',
-                  style: display(reading ? 90 : 150, color: reading ? C.cyan : (left <= 2 ? C.red : C.yellow))),
-              const Spacer(),
-            ]),
+          _Phase.running => GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: _startAnswer,
+              child: Column(children: [
+                PlayerBadge(p, size: 44),
+                const SizedBox(height: 16),
+                BigCard(prompts![index], header: trg(_s, 'say3'), color: C.surface2, fontSize: 30),
+                const Spacer(),
+                if (reading) ...[
+                  const Icon(Icons.touch_app_rounded, size: 64, color: C.cyan),
+                  const SizedBox(height: 8),
+                  Text(trg(_s, 'tapToStart'), style: display(26, color: C.cyan), textAlign: TextAlign.center),
+                ] else ...[
+                  Text(trg(_s, 'answer'), style: display(30, color: C.pink)),
+                  Text('$left', style: display(150, color: left <= 2 ? C.red : C.yellow)),
+                ],
+                const Spacer(),
+              ]),
+            ),
           _Phase.judging => Column(children: [
               BigCard(prompts![index], color: C.surface2, fontSize: 24),
               const Spacer(),

@@ -1,13 +1,14 @@
-# Especificación del contenido de la app "Juerga"
+# Contenido de Juerga
 
-App personal (no comercial, nunca se publica) de juegos de fiesta para adultos, en Flutter, 100% offline. Todo el contenido escrito vive en archivos JSON en `app/assets/content/es/` y `app/assets/content/en/`. Cada archivo existe en los dos idiomas con el mismo nombre y la misma estructura. Los `id` de categoría son idénticos en los dos idiomas (en inglés, snake_case), solo cambian `name` y el texto.
+Qué tono buscamos y qué formato tiene cada archivo de contenido. Juerga es un proyecto no comercial que funciona sin internet. Todo el contenido escrito vive en archivos JSON en `app/assets/content/es/` y `app/assets/content/en/`. Cada archivo existe en los dos idiomas con el mismo nombre y la misma estructura. Los `id` de categoría son idénticos en los dos idiomas (en inglés, snake_case), solo cambian `name` y el texto.
 
 ## Tono (lo más importante)
 
 - Público: grupo de amigos adultos de fiesta, muchos tomando. Lo quieren MUY picante, adulto, con mucho humor negro y ácido. Nada de contenido blandito de app familiar: si una carta podría salir en un juego para niños, sobra.
 - Humor negro bienvenido: muerte, funerales, tragedias absurdas, decadencia, resacas, exes tóxicos, familias disfuncionales, sexo, fluidos corporales, vergüenza ajena, autodesprecio, trabajos miserables, terapia, crisis existencial, dinero, religión como institución, política en general, celebridades y figuras públicas.
-- Límites duros (no negociables): nada sexual con menores ni que lo insinúe; nada de insultos ni burlas que tengan como blanco a la gente por raza, etnia, origen, religión como fe de las personas, discapacidad, orientación sexual o identidad de género; nada sobre personas privadas reales; nada de autolesión como reto; los retos no pueden ser peligrosos (nada de conducir, cantidades peligrosas de alcohol, fuego, alturas, ni nada ilegal ni sin consentimiento). Lo ácido sale de las situaciones, de las decisiones de cada uno y de la condición humana, no de atacar colectivos.
-- Variedad enorme: que no se repitan estructuras ("¿Quién es más probable que...?" no debe parecer siempre la misma frase con otra palabra). Mezclar temas, longitudes y niveles de crudeza.
+- Lo que no entra: nada sexual que involucre o insinúe menores (ojo con las cartas que se combinan al azar: una carta con niños más una blanca sexual ya cruza la línea), nada de insultos contra colectivos ni cartas cuya única gracia sea denigrar a alguien por raza, etnia, origen, fe, discapacidad, orientación o identidad de género, y nada sobre personas privadas reales. La sátira sobre esos temas sí entra. Los retos no pueden ser peligrosos (conducir, cantidades peligrosas de alcohol, fuego, alturas, nada ilegal ni sin consentimiento).
+- Menos es más: tras la primera fiesta quedó claro que importa más que todo haga gracia que tener mucha variedad. Las cartas largas no funcionan.
+- Que no se repitan estructuras ("¿Quién es más probable que...?" no debe parecer siempre la misma frase con otra palabra). Mezclar temas, longitudes y niveles de crudeza.
 - Español: latino neutro, tuteo y "ustedes" (nunca "vosotros"), "tomar", "trago", "bebida". Se permite algún giro caribeño. Nada de raya larga (—) ni semirraya (–): usar paréntesis, comas o dos puntos. Escribir "array", nunca "arreglo" (si hiciera falta).
 - Inglés: inglés de EE. UU. casual, igual de crudo. No traducir literalmente: adaptar o escribir contenido propio equivalente en cantidad y tono (las películas, famosos y marcas pueden ser los mismos si son globales, con su título en inglés). Tampoco raya larga en inglés.
 - Referencias culturales: globales (Hollywood, música latina y anglo, internet, series conocidas). En español se valen también referencias latinas.
@@ -26,7 +27,7 @@ App personal (no comercial, nunca se publica) de juegos de fiesta para adultos, 
 Categorías (ids exactos): movies, series, celebrities, characters (personajes de ficción), cartoons (dibujos animados y de la infancia), animals, food (comida y bebida), professions, objects, places (países, ciudades, lugares), brands, music (cantantes, grupos y canciones), sports (deportes, deportistas, cosas de deporte), history (personajes y hechos históricos), internet (memes, redes, apps, fenómenos virales), party (fiesta, alcohol, resaca, ligar), adult (+18, sexo, cosas picantes), dark (humor negro: muertes absurdas, funerales, desgracias, cosas macabras pero conocidas). Mínimo 110 palabras por categoría y por idioma.
 
 ### mime.json (mímica: un jugador actúa sin hablar)
-Mismo esquema que charades. Categorías (ids exactos): movies, actions (acciones absurdas), awkward (situaciones incómodas), professions, animals (animales haciendo cosas), sports, celebrities (famosos haciendo algo concreto), adult (+18, situaciones picantes actuables), dark (humor negro actuable: muertes absurdas, accidentes ridículos, funerales), disasters (desastres cotidianos: "se te cae el móvil al váter"). Mínimo 80 por categoría y por idioma. Tienen que ser actuables con gestos.
+Mismo esquema que charades. Categorías (ids exactos): movies, actions, awkward, professions, animals, sports, celebrities, adult, dark, disasters. La app calcula la dificultad por número de palabras: 1 palabra es fácil, 2 o 3 es media, 4 o más es difícil. Cada categoría necesita al menos 40 entradas de cada dificultad y por idioma, todas actuables con gestos.
 
 ### taboo.json (tabú: describir la palabra sin decir las prohibidas)
 `{"cards":[{"word":"Resaca","forbidden":["alcohol","cabeza","mañana","tomar","dolor"]}]}`
@@ -50,11 +51,11 @@ Categorías (ids exactos): places, food, objects, animals, professions, celebrit
 
 ### auction.json (subasta: $20 por jugador, se puja en voz alta por elementos para lograr el objetivo, gana quien lo logre mejor por votación del grupo)
 `{"scenarios":[{"goal":"Arma tu isla privada","icon":"🏝️","items":[{"name":"Playa de agua cristalina","desc":"Arena blanca, sin turistas","value":"high"}]}]}`
-Sin puja forzada ni elementos negativos: todos son ventajas, unas mucho más valiosas que otras. Si nadie quiere algo, queda sin vender. value: "high" (3 o 4 por escenario), "mid" (5 o 6) o "low" (3 o 4); no se muestra en la app. Entre 12 y 16 elementos por escenario.
+Sin puja forzada ni elementos negativos: todos son ventajas, unas mucho más valiosas que otras. Si nadie quiere algo, queda sin vender. La app saca de 10 elementos (2 jugadores) a 20 (20 jugadores) respetando la proporción de valores, así que cada escenario tiene entre 22 y 24 elementos: unos 6 "high", 10 "mid" y 7 "low". El valor no se muestra en la app. Escenarios locos y originales.
 
-### fill_blank.json (rellena el hueco: cartas negras con hueco y cartas blancas de respuesta; el juez del turno elige la más graciosa)
-`{"black":["Lo último que dijo el abuelo antes de morir fue: ____.", ...],"white":["Un consolador con Bluetooth", ...]}`
-El hueco se escribe siempre como `____` (4 guiones bajos), una sola vez por carta. Las blancas tienen que encajar gramaticalmente en muchas negras (sustantivos o frases nominales). Mínimo 250 negras y 700 blancas por idioma. Aquí el humor negro, adulto y ácido es el corazón del juego.
+### fill_blank.json (rellena el hueco: cartas negras con hueco y cartas blancas de respuesta)
+`{"packs":[{"id":"base","name":"Base Set","black":["Lo último que dijo el abuelo antes de morir fue: ____."],"white":["Un consolador con Bluetooth"]}]}`
+Las cartas van por packs, que el grupo elige al configurar: los oficiales de Cards Against Humanity con su nombre original en inglés (Base Set, First Expansion…, cajas y packs temáticos) y el pack propio "Juerga". El hueco se escribe siempre como `____` (4 guiones bajos), una sola vez por carta. Solo cartas de una respuesta. Criterio tras la primera fiesta: menos cartas pero todas graciosas y crudas; negras de unos 100 caracteres como mucho y blancas de unos 40. Las blancas en español llevan artículo para encajar en muchas negras.
 
 ### wit_duel.json (duelo de ingenio: dos jugadores escriben la respuesta más graciosa, los demás votan)
 `{"prompts":["El peor nombre para un crematorio", ...]}`
@@ -83,3 +84,18 @@ Los retos se hacen ahí mismo, en una fiesta, con lo que hay a mano (móvil, beb
 ### would_rather.json (¿qué prefieres? todos votan a la vez, la minoría bebe)
 `{"prompts":[{"a":"Que tu madre lea tu historial de búsqueda","b":"Que tu jefe lea tus chats"}]}`
 Dilemas difíciles, crudos y equilibrados (que no haya respuesta obvia). La app antepone "¿Qué prefieres?". Mínimo 250 por idioma.
+
+### who_am_i.json (¿quién soy?: móvil en la frente, preguntas de sí o no)
+Mismo esquema que charades. Categorías (ids exactos): celebrities, characters, movies, history, numbers, objects, places, animals, awkward, professions. Cosas conocidas que se puedan adivinar con preguntas de sí o no, mejor si son medio incómodas. En numbers la palabra es el número tal cual (69, 420, 666). Al menos 60 por categoría e idioma (40 en numbers).
+
+### blind_ranking.json (ranking a ciegas: colocar 5 elementos en puestos del 1 al 5 sin ver los siguientes)
+`{"topics":[{"title":"Peores formas de morir","hint":"1 = la peor","items":["...", "..."]}]}`
+"hint" dice qué significa el puesto 1. Entre 10 y 14 elementos por tema (la app elige 5 al azar). Temas ácidos que den rankings polémicos.
+
+### suitcases.json (las maletas: una maleta por ronda, quedársela o cambiarla)
+`{"scenarios":[{"goal":"Defenderte de Thanos","icon":"🧤","rounds":[{"name":"Arma","options":[{"name":"La chancla de tu mamá","desc":"Precisión letal"}]}]}]}`
+Entre 3 y 5 rondas por escenario, distintas según el escenario. Entre 9 y 12 opciones por ronda (la app sortea 6), mezclando muy buenas, inútiles y absurdas para que cambiar o no tenga drama.
+
+### Dibujos de ejemplo (teléfono dibujado)
+No están en `assets/content/` sino en `app/assets/drawings/`: un PNG de 480x480 por dibujo (line art negro sobre blanco, de OpenMoji) y `index.json` con `[{"id":"octopus","es":"Pulpo","en":"Octopus"}]`. Para añadir uno, el PNG se llama `<id>.png` y se añade su entrada al índice.
+

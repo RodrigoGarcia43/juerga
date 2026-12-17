@@ -1,2512 +1,3997 @@
 {
-  "scenarios": [
+ "scenarios": [
+  {
+   "goal": "Fake your death and enjoy your own funeral",
+   "icon": "⚰️",
+   "items": [
     {
-      "goal": "Build your private island",
-      "icon": "🏝️",
-      "items": [
-        {
-          "name": "Mansion with an infinity pool",
-          "desc": "Ten bedrooms, zero neighbors, ocean view from the toilet",
-          "value": "high"
-        },
-        {
-          "name": "Freshwater spring",
-          "desc": "Without it your island is a prison with palm trees",
-          "value": "high"
-        },
-        {
-          "name": "Beach bar with an immortal bartender",
-          "desc": "Pours margaritas until the day you die, and at the wake too",
-          "value": "high"
-        },
-        {
-          "name": "Helipad and a helicopter",
-          "desc": "For when the debt collectors show up",
-          "value": "high"
-        },
-        {
-          "name": "Crystal-clear beach",
-          "desc": "White sand, zero tourists",
-          "value": "mid"
-        },
-        {
-          "name": "Gigabit Wi-Fi",
-          "desc": "In the middle of the ocean, don't ask how",
-          "value": "mid"
-        },
-        {
-          "name": "Local tribe that worships you",
-          "desc": "They think you're a god and bring offerings, coconuts and gossip from the other islands",
-          "value": "mid"
-        },
-        {
-          "name": "Buried pirate treasure",
-          "desc": "40 million in gold, and the curse expired a century ago",
-          "value": "mid"
-        },
-        {
-          "name": "Private chef",
-          "desc": "Cooks lobster like he owes you money",
-          "value": "mid"
-        },
-        {
-          "name": "100-foot yacht",
-          "desc": "For flexing on the neighboring islands",
-          "value": "mid"
-        },
-        {
-          "name": "Monkey butler",
-          "desc": "Pours drinks, irons shirts, snitches on no one",
-          "value": "low"
-        },
-        {
-          "name": "Hammock between two palms",
-          "desc": "Perfect tension, no coconuts overhead",
-          "value": "low"
-        },
-        {
-          "name": "Industrial bug spray",
-          "desc": "Not one mosquito bite for the rest of your life",
-          "value": "low"
-        },
-        {
-          "name": "Dock with your name on it",
-          "desc": "Gold letters, for the ego",
-          "value": "low"
-        }
-      ]
+     "name": "Italian widow disguise",
+     "desc": "Black veil, big sunglasses, nobody looks twice",
+     "value": "high"
     },
     {
-      "goal": "Plan the wedding of the century",
-      "icon": "💍",
-      "items": [
-        {
-          "name": "Top-shelf open bar all night",
-          "desc": "18-year Scotch, not well vodka",
-          "value": "high"
-        },
-        {
-          "name": "Castle in Tuscany",
-          "desc": "Vineyard views and no cell signal for the relatives",
-          "value": "high"
-        },
-        {
-          "name": "Michelin-star banquet",
-          "desc": "Real portions, not three peas and a foam",
-          "value": "high"
-        },
-        {
-          "name": "Private Taylor Swift set",
-          "desc": "Three songs, then she leaves without meeting your in-laws",
-          "value": "high"
-        },
-        {
-          "name": "Photographer who takes off 20 pounds",
-          "desc": "Photoshop included",
-          "value": "mid"
-        },
-        {
-          "name": "Paid honeymoon in Bali",
-          "desc": "Two weeks, just the two of you, your mom stays home",
-          "value": "mid"
-        },
-        {
-          "name": "Mother-in-law muted for a day",
-          "desc": "Not one comment about the dress, not one",
-          "value": "mid"
-        },
-        {
-          "name": "Surprise million-dollar gift",
-          "desc": "Cash, no card, no weird sender",
-          "value": "mid"
-        },
-        {
-          "name": "Wedding planner who fixes everything",
-          "desc": "Even hides the drunk uncle before the toast",
-          "value": "mid"
-        },
-        {
-          "name": "Couture dress or tux",
-          "desc": "Your exes see it on Instagram and quietly regret everything",
-          "value": "mid"
-        },
-        {
-          "name": "Free officiant",
-          "desc": "Wraps the ceremony in 12 minutes flat",
-          "value": "low"
-        },
-        {
-          "name": "Endless dessert table",
-          "desc": "Three-tier cake and a chocolate fountain",
-          "value": "low"
-        },
-        {
-          "name": "Light-up dance floor",
-          "desc": "Even your father-in-law looks like he can dance",
-          "value": "low"
-        },
-        {
-          "name": "Backup comfy shoes",
-          "desc": "For when the DJ plays Mr. Brightside",
-          "value": "low"
-        }
-      ]
+     "name": "Wax body that looks just like you",
+     "desc": "Hotter than you, people will notice",
+     "value": "high"
     },
     {
-      "goal": "Plan your own funeral",
-      "icon": "⚰️",
-      "items": [
-        {
-          "name": "Open bar at the wake",
-          "desc": "So people show up and stay",
-          "value": "high"
-        },
-        {
-          "name": "Posthumous speech recorded by you",
-          "desc": "You finally say everything, and nobody gets to talk back",
-          "value": "high"
-        },
-        {
-          "name": "Professional gospel choir",
-          "desc": "They make even the lawyer cry",
-          "value": "high"
-        },
-        {
-          "name": "Standing room only",
-          "desc": "Even your exes come, and they actually cry",
-          "value": "high"
-        },
-        {
-          "name": "Casket with a built-in minibar",
-          "desc": "For the thirsty mourners",
-          "value": "mid"
-        },
-        {
-          "name": "Live band playing Highway to Hell",
-          "desc": "As they lower the casket",
-          "value": "mid"
-        },
-        {
-          "name": "Slideshow of your best photos",
-          "desc": "None from before filters",
-          "value": "mid"
-        },
-        {
-          "name": "Ashes turned into a diamond",
-          "desc": "Worn by your favorite person, not your ex",
-          "value": "mid"
-        },
-        {
-          "name": "Hired professional mourners",
-          "desc": "They wail so well it looks like people liked you",
-          "value": "mid"
-        },
-        {
-          "name": "Guaranteed browser wipe",
-          "desc": "A tech clears your history before your mom sees it",
-          "value": "mid"
-        },
-        {
-          "name": "Mahogany casket",
-          "desc": "Padded, just in case",
-          "value": "low"
-        },
-        {
-          "name": "Giant flower wreath",
-          "desc": "Your name in gold letters",
-          "value": "low"
-        },
-        {
-          "name": "Priest who knows your name",
-          "desc": "Doesn't mix you up with the dead guy next door",
-          "value": "low"
-        },
-        {
-          "name": "Bottomless catering trays",
-          "desc": "Nobody grieves well on an empty stomach",
-          "value": "low"
-        }
-      ]
+     "name": "Hidden mic in the bathroom",
+     "desc": "That's where they say what they really thought of you",
+     "value": "high"
     },
     {
-      "goal": "Plan the perfect date",
-      "icon": "🌹",
-      "items": [
-        {
-          "name": "Instant chemistry",
-          "desc": "The kind even the waiter notices",
-          "value": "high"
-        },
-        {
-          "name": "Effortless conversation",
-          "desc": "Not one awkward silence all night",
-          "value": "high"
-        },
-        {
-          "name": "Gorgeous date",
-          "desc": "Doesn't mention their ex once",
-          "value": "high"
-        },
-        {
-          "name": "Hotel suite with a hot tub",
-          "desc": "Clean, which is the hard part",
-          "value": "high"
-        },
-        {
-          "name": "Rooftop dinner with a city view",
-          "desc": "Private table, nobody around",
-          "value": "mid"
-        },
-        {
-          "name": "Actually expensive wine",
-          "desc": "Not the kind that just \"looks expensive\"",
-          "value": "mid"
-        },
-        {
-          "name": "Sunset boat ride",
-          "desc": "Calm water and a stomach of steel",
-          "value": "mid"
-        },
-        {
-          "name": "Billionaire date",
-          "desc": "Pays for everything, doesn't even look at the check",
-          "value": "mid"
-        },
-        {
-          "name": "Your best angle all night",
-          "desc": "Candlelight that flatters you even in the bathroom",
-          "value": "mid"
-        },
-        {
-          "name": "Emergency-call friend",
-          "desc": "Calls at 10 just in case, and you don't need to pick up",
-          "value": "mid"
-        },
-        {
-          "name": "Mint gum in your pocket",
-          "desc": "For the first kiss",
-          "value": "low"
-        },
-        {
-          "name": "Uber already outside",
-          "desc": "Your place or theirs in 10 minutes",
-          "value": "low"
-        },
-        {
-          "name": "Discreet waiter",
-          "desc": "Never interrupts right when you're confessing something",
-          "value": "low"
-        },
-        {
-          "name": "Perfect background song",
-          "desc": "\"Your song\" plays before you even have one",
-          "value": "low"
-        }
-      ]
+     "name": "Crooked lawyer",
+     "desc": "Reads a fake will that exposes everyone",
+     "value": "high"
     },
     {
-      "goal": "Plan the bachelor or bachelorette party",
-      "icon": "🎉",
-      "items": [
-        {
-          "name": "Mansion in Vegas",
-          "desc": "Pool, no security cameras",
-          "value": "high"
-        },
-        {
-          "name": "Guaranteed zero hangover",
-          "desc": "Magic pill included",
-          "value": "high"
-        },
-        {
-          "name": "Self-destructing group chat",
-          "desc": "What happens there dies there",
-          "value": "high"
-        },
-        {
-          "name": "Party bus with open bar",
-          "desc": "The driver swears eternal silence",
-          "value": "high"
-        },
-        {
-          "name": "Professional stripper with rhythm",
-          "desc": "And who is not your cousin",
-          "value": "mid"
-        },
-        {
-          "name": "VIP entry to the hottest club",
-          "desc": "No line, a table and bottle service with sparklers",
-          "value": "mid"
-        },
-        {
-          "name": "Best friend who plans everything",
-          "desc": "Reservations booked, alibis ready, bail money saved",
-          "value": "mid"
-        },
-        {
-          "name": "Private Magic Mike show",
-          "desc": "Performed by someone nobody is related to",
-          "value": "mid"
-        },
-        {
-          "name": "Photographer with judgment",
-          "desc": "Only takes pics you can show at the wedding",
-          "value": "mid"
-        },
-        {
-          "name": "Lawyer on call",
-          "desc": "Picks up at 4 a.m. and asks zero questions",
-          "value": "mid"
-        },
-        {
-          "name": "Free midnight tattoo",
-          "desc": "You pick it, sober, with a reference",
-          "value": "low"
-        },
-        {
-          "name": "Matching shirts",
-          "desc": "With your face, in a flattering version",
-          "value": "low"
-        },
-        {
-          "name": "Hangover breakfast burritos",
-          "desc": "Can raise the dead",
-          "value": "low"
-        },
-        {
-          "name": "Portable charger",
-          "desc": "Nobody gets lost in Vegas with a full battery",
-          "value": "low"
-        }
-      ]
+     "name": "Passport under a new name",
+     "desc": "When the show's over, your life as Randy begins",
+     "value": "high"
     },
     {
-      "goal": "Create your superhero",
-      "icon": "🦸",
-      "items": [
-        {
-          "name": "Flight",
-          "desc": "No vertigo, no pigeons to the face",
-          "value": "high"
-        },
-        {
-          "name": "Teleportation",
-          "desc": "Goodbye traffic forever",
-          "value": "high"
-        },
-        {
-          "name": "Mind reading",
-          "desc": "No more surprises on dates",
-          "value": "high"
-        },
-        {
-          "name": "Immortality",
-          "desc": "No wrinkles either: your enemies die of envy, and old age",
-          "value": "high"
-        },
-        {
-          "name": "Super strength",
-          "desc": "Open any jar, move everyone's couch",
-          "value": "mid"
-        },
-        {
-          "name": "Invisibility",
-          "desc": "Clothes included, which is rarer than you'd think",
-          "value": "mid"
-        },
-        {
-          "name": "Super speed",
-          "desc": "Except in bed, where you take your time",
-          "value": "mid"
-        },
-        {
-          "name": "Talking to animals",
-          "desc": "The pigeons tell you all the neighborhood gossip",
-          "value": "mid"
-        },
-        {
-          "name": "Suit that makes you look incredible",
-          "desc": "Shows off everything worth showing",
-          "value": "mid"
-        },
-        {
-          "name": "Regeneration",
-          "desc": "Anything you lose grows back, liver included",
-          "value": "mid"
-        },
-        {
-          "name": "Secret lair",
-          "desc": "Under a laundromat, nobody suspects a thing",
-          "value": "low"
-        },
-        {
-          "name": "Butler who keeps the secret",
-          "desc": "Irons the cape, asks no questions",
-          "value": "low"
-        },
-        {
-          "name": "Epic battle catchphrase",
-          "desc": "Sounds cool even with your mouth full",
-          "value": "low"
-        },
-        {
-          "name": "Night vision",
-          "desc": "Bathroom trips without turning on the light",
-          "value": "low"
-        }
-      ]
+     "name": "Life insurance in your name",
+     "desc": "You cash it yourself, from Cabo",
+     "value": "high"
     },
     {
-      "goal": "Start your own cult",
-      "icon": "🕯️",
-      "items": [
-        {
-          "name": "Televangelist charisma",
-          "desc": "You talk, people Venmo you",
-          "value": "high"
-        },
-        {
-          "name": "Tax-exempt church status",
-          "desc": "The IRS can't touch you",
-          "value": "high"
-        },
-        {
-          "name": "Fanatical followers",
-          "desc": "Loyal to the death, zero questions about the money",
-          "value": "high"
-        },
-        {
-          "name": "Celebrity recruit",
-          "desc": "Brings their fans and doesn't want your job",
-          "value": "high"
-        },
-        {
-          "name": "Desert compound",
-          "desc": "Pool and very tall walls",
-          "value": "mid"
-        },
-        {
-          "name": "Viral TikTok testimonials",
-          "desc": "A million followers in a week",
-          "value": "mid"
-        },
-        {
-          "name": "Holy book written by you",
-          "desc": "So well written even atheists highlight it",
-          "value": "mid"
-        },
-        {
-          "name": "Celebrity lawyer",
-          "desc": "Already got three gurus out of prison",
-          "value": "mid"
-        },
-        {
-          "name": "Prophecy that comes true",
-          "desc": "You called Tuesday's rain and now you're infallible",
-          "value": "mid"
-        },
-        {
-          "name": "Self-sufficient ranch",
-          "desc": "The faithful farm, you collect the tithe",
-          "value": "mid"
-        },
-        {
-          "name": "Designer robes and logo",
-          "desc": "Aesthetic is everything",
-          "value": "low"
-        },
-        {
-          "name": "Catchy ritual chant",
-          "desc": "Gets stuck in your head like a Super Bowl jingle",
-          "value": "low"
-        },
-        {
-          "name": "Secret handshake",
-          "desc": "Followers recognize each other at Costco",
-          "value": "low"
-        },
-        {
-          "name": "Bulk scented candles",
-          "desc": "Mystical vibes don't pay for themselves",
-          "value": "low"
-        }
-      ]
+     "name": "Professional mourners",
+     "desc": "They wail, faint and bill by the hour",
+     "value": "mid"
     },
     {
-      "goal": "Build your unicorn startup",
-      "icon": "🦄",
-      "items": [
-        {
-          "name": "Investor who signs without reading",
-          "desc": "Blank check from Sand Hill Road",
-          "value": "high"
-        },
-        {
-          "name": "An actually good idea",
-          "desc": "Not \"Uber for dogs\"",
-          "value": "high"
-        },
-        {
-          "name": "Genius coder",
-          "desc": "Works for pizza and memes",
-          "value": "high"
-        },
-        {
-          "name": "Acquired by Google",
-          "desc": "In six months, all cash",
-          "value": "high"
-        },
-        {
-          "name": "Elon Musk as an investor",
-          "desc": "Wires the money and never tweets about you",
-          "value": "mid"
-        },
-        {
-          "name": "Viral product",
-          "desc": "For the right reasons, for once",
-          "value": "mid"
-        },
-        {
-          "name": "Forbes 30 Under 30",
-          "desc": "And never in the fraud section",
-          "value": "mid"
-        },
-        {
-          "name": "Billion-dollar valuation",
-          "desc": "And the bank actually accepts it",
-          "value": "mid"
-        },
-        {
-          "name": "Loyal co-founder",
-          "desc": "Doesn't run off to Dubai with the cash",
-          "value": "mid"
-        },
-        {
-          "name": "Patent lawyer",
-          "desc": "If Apple copies you, Apple pays",
-          "value": "mid"
-        },
-        {
-          "name": "Office with a slide and free beer",
-          "desc": "The LinkedIn photo takes itself",
-          "value": "low"
-        },
-        {
-          "name": "Minimalist logo",
-          "desc": "Looks like 2 million, cost 50 bucks",
-          "value": "low"
-        },
-        {
-          "name": "Intern who does everything",
-          "desc": "For \"experience\" and a latte",
-          "value": "low"
-        },
-        {
-          "name": "Branded hoodies",
-          "desc": "For looking busy in airports",
-          "value": "low"
-        }
-      ]
+     "name": "Posthumous video",
+     "desc": "Ten minutes of truths you never had the balls to say",
+     "value": "mid"
     },
     {
-      "goal": "Throw the most legendary party",
-      "icon": "🪩",
-      "items": [
-        {
-          "name": "A real open bar",
-          "desc": "Nothing watered down, no store brand",
-          "value": "high"
-        },
-        {
-          "name": "House with a pool",
-          "desc": "And no parents",
-          "value": "high"
-        },
-        {
-          "name": "Neighbors on vacation",
-          "desc": "A whole month on another continent",
-          "value": "high"
-        },
-        {
-          "name": "DJ who reads the room",
-          "desc": "Knows exactly when to drop the breakup song",
-          "value": "high"
-        },
-        {
-          "name": "Your crush confirmed",
-          "desc": "Coming, and single",
-          "value": "mid"
-        },
-        {
-          "name": "Beyoncé crashes",
-          "desc": "And takes requests",
-          "value": "mid"
-        },
-        {
-          "name": "Cops show up at 3 a.m.",
-          "desc": "To join the party, not shut it down",
-          "value": "mid"
-        },
-        {
-          "name": "Backup generator",
-          "desc": "If the power dies, the party doesn't notice",
-          "value": "mid"
-        },
-        {
-          "name": "10 a.m. cleaning crew",
-          "desc": "Your place ends up cleaner than before the party",
-          "value": "mid"
-        },
-        {
-          "name": "Free neon shots",
-          "desc": "Taste amazing, zero hangover",
-          "value": "mid"
-        },
-        {
-          "name": "Fog machine",
-          "desc": "Club vibes without setting off a single alarm",
-          "value": "low"
-        },
-        {
-          "name": "Neon lights",
-          "desc": "Everyone looks ten years younger",
-          "value": "low"
-        },
-        {
-          "name": "Bathroom with toilet paper till dawn",
-          "desc": "A modern miracle",
-          "value": "low"
-        },
-        {
-          "name": "Infinite red Solo cups",
-          "desc": "Like in every frat movie",
-          "value": "low"
-        }
-      ]
+     "name": "Open bar at the wake",
+     "desc": "Your drunk ex confessing things is the best show in town",
+     "value": "mid"
     },
     {
-      "goal": "Design your ideal partner",
-      "icon": "❤️",
-      "items": [
-        {
-          "name": "Loyal as a golden retriever",
-          "desc": "Minus the drool",
-          "value": "high"
-        },
-        {
-          "name": "Wild imagination in bed",
-          "desc": "No limits, no judgment, no cramps",
-          "value": "high"
-        },
-        {
-          "name": "Dark sense of humor",
-          "desc": "Laughs at your funeral jokes",
-          "value": "high"
-        },
-        {
-          "name": "Magazine-cover body",
-          "desc": "No Instagram filters",
-          "value": "high"
-        },
-        {
-          "name": "Cooks like a chef",
-          "desc": "And does the dishes after",
-          "value": "mid"
-        },
-        {
-          "name": "Family fortune",
-          "desc": "Clean money from grandparents who no longer call",
-          "value": "mid"
-        },
-        {
-          "name": "Your mother-in-law loves you",
-          "desc": "And lives in another country",
-          "value": "mid"
-        },
-        {
-          "name": "Exes far, far away",
-          "desc": "They all moved states and none of them texts",
-          "value": "mid"
-        },
-        {
-          "name": "Actually listens",
-          "desc": "Remembers what you said three months ago",
-          "value": "mid"
-        },
-        {
-          "name": "Zero jealousy",
-          "desc": "Go out with your friends without sharing your location",
-          "value": "mid"
-        },
-        {
-          "name": "Doesn't snore",
-          "desc": "Total silence until breakfast",
-          "value": "low"
-        },
-        {
-          "name": "Shares their food",
-          "desc": "Even the fries, without making a face",
-          "value": "low"
-        },
-        {
-          "name": "Foot rubs",
-          "desc": "Without you asking",
-          "value": "low"
-        },
-        {
-          "name": "Your friends like them",
-          "desc": "Even the annoying one",
-          "value": "low"
-        }
-      ]
+     "name": "Priest who never met you",
+     "desc": "Calls you a saint and nobody dares correct him",
+     "value": "mid"
     },
     {
-      "goal": "Design your afterlife",
-      "icon": "👼",
-      "items": [
-        {
-          "name": "Your 25-year-old body",
-          "desc": "For all eternity",
-          "value": "high"
-        },
-        {
-          "name": "Heavenly open bar",
-          "desc": "No hangovers, you're already dead",
-          "value": "high"
-        },
-        {
-          "name": "Your childhood dog waiting for you",
-          "desc": "As happy as ever",
-          "value": "high"
-        },
-        {
-          "name": "Power to haunt your enemies",
-          "desc": "You show up in their mirrors at 3 a.m.",
-          "value": "high"
-        },
-        {
-          "name": "Eternal concert of legends",
-          "desc": "Freddie, Bowie and Prince jamming together",
-          "value": "mid"
-        },
-        {
-          "name": "Afterlife Wi-Fi",
-          "desc": "You can stalk the living",
-          "value": "mid"
-        },
-        {
-          "name": "Watch everything on Earth",
-          "desc": "With popcorn, like reality TV",
-          "value": "mid"
-        },
-        {
-          "name": "Reincarnation à la carte",
-          "desc": "You pick: a billionaire's cat, for example",
-          "value": "mid"
-        },
-        {
-          "name": "VIP heaven",
-          "desc": "Private cloud, far from your mother-in-law",
-          "value": "mid"
-        },
-        {
-          "name": "Fast pass at the gates",
-          "desc": "Saint Peter doesn't even open your file",
-          "value": "mid"
-        },
-        {
-          "name": "Self-playing harp",
-          "desc": "Heavenly music, no practice",
-          "value": "low"
-        },
-        {
-          "name": "Decent-size wings",
-          "desc": "Not the baby-chick ones from Grandma's painting",
-          "value": "low"
-        },
-        {
-          "name": "Dimmable halo",
-          "desc": "Warm light for reading",
-          "value": "low"
-        },
-        {
-          "name": "Memory-foam cloud",
-          "desc": "You finally rest in peace for real",
-          "value": "low"
-        }
-      ]
+     "name": "Photoshopped slideshow",
+     "desc": "Featuring abs you never had",
+     "value": "mid"
     },
     {
-      "goal": "Plan your escape from the country",
-      "icon": "✈️",
-      "items": [
-        {
-          "name": "Private jet",
-          "desc": "Wheels up in 20 minutes",
-          "value": "high"
-        },
-        {
-          "name": "Top-quality fake passport",
-          "desc": "Finally a good photo of you",
-          "value": "high"
-        },
-        {
-          "name": "Swiss bank account",
-          "desc": "10 million, zero questions",
-          "value": "high"
-        },
-        {
-          "name": "Beach house in a no-extradition country",
-          "desc": "Hammock included",
-          "value": "high"
-        },
-        {
-          "name": "Brand-new face",
-          "desc": "Better than the original",
-          "value": "mid"
-        },
-        {
-          "name": "New identity",
-          "desc": "You're now Maxwell Sterling III and sound like old money",
-          "value": "mid"
-        },
-        {
-          "name": "Trusted smuggler",
-          "desc": "Forty years without losing a client",
-          "value": "mid"
-        },
-        {
-          "name": "Safe hideout",
-          "desc": "A basement that isn't even on Google Maps",
-          "value": "mid"
-        },
-        {
-          "name": "Burner phone",
-          "desc": "Untraceable, even by your mom",
-          "value": "mid"
-        },
-        {
-          "name": "Pilot who asks no questions",
-          "desc": "And makes no layovers",
-          "value": "mid"
-        },
-        {
-          "name": "Tourist disguise",
-          "desc": "Socks with sandals: nobody looks twice",
-          "value": "low"
-        },
-        {
-          "name": "Suitcase with a false bottom",
-          "desc": "Fits the cash and what's left of your dignity",
-          "value": "low"
-        },
-        {
-          "name": "Fluent in the local language",
-          "desc": "Learned overnight, no Duolingo owl",
-          "value": "low"
-        },
-        {
-          "name": "Hat and sunglasses",
-          "desc": "The classic, but it works",
-          "value": "low"
-        }
-      ]
+     "name": "Discreet photographer",
+     "desc": "Snaps everyone who didn't shed a single tear",
+     "value": "mid"
     },
     {
-      "goal": "Plan the perfect casino heist",
-      "icon": "🎰",
-      "items": [
-        {
-          "name": "Hacker who cracks any safe",
-          "desc": "From his phone",
-          "value": "high"
-        },
-        {
-          "name": "Inside man in security",
-          "desc": "Owes your uncle his life",
-          "value": "high"
-        },
-        {
-          "name": "Casino blueprints",
-          "desc": "Every camera marked",
-          "value": "high"
-        },
-        {
-          "name": "Airtight alibi",
-          "desc": "Your grandma swears you were with her, and the judge buys it",
-          "value": "high"
-        },
-        {
-          "name": "Getaway van",
-          "desc": "No logos, fake plates, race-car engine",
-          "value": "mid"
-        },
-        {
-          "name": "Expert partner",
-          "desc": "20 jobs and never caught",
-          "value": "mid"
-        },
-        {
-          "name": "Haul in big bills",
-          "desc": "50 million fits in a backpack",
-          "value": "mid"
-        },
-        {
-          "name": "Distraction at the entrance",
-          "desc": "Your aunt fakes an Oscar-worthy heart attack",
-          "value": "mid"
-        },
-        {
-          "name": "Elvis costume",
-          "desc": "There are 40 Elvises in Vegas, nobody can tell you apart",
-          "value": "mid"
-        },
-        {
-          "name": "Laundromat front",
-          "desc": "Real washing machines for the dirty money",
-          "value": "mid"
-        },
-        {
-          "name": "Latex gloves",
-          "desc": "Zero prints, even with Cheeto fingers",
-          "value": "low"
-        },
-        {
-          "name": "Walkie-talkies",
-          "desc": "Full coverage across the casino floor",
-          "value": "low"
-        },
-        {
-          "name": "Green lights on the getaway route",
-          "desc": "Courtesy of the hacker",
-          "value": "low"
-        },
-        {
-          "name": "Souvenir chips",
-          "desc": "For the crime scrapbook",
-          "value": "low"
-        }
-      ]
+     "name": "Mariachi band at full blast",
+     "desc": "Even the guy who owed you money starts crying",
+     "value": "mid"
     },
     {
-      "goal": "Survive the zombie apocalypse",
-      "icon": "🧟",
-      "items": [
-        {
-          "name": "Bunker with 10 years of food",
-          "desc": "And all of Netflix downloaded",
-          "value": "high"
-        },
-        {
-          "name": "Experimental vaccine",
-          "desc": "Works, and there's enough for you and three friends",
-          "value": "high"
-        },
-        {
-          "name": "Bite immunity",
-          "desc": "They bite you and the zombie gets sick",
-          "value": "high"
-        },
-        {
-          "name": "Brother-in-law in the Marines",
-          "desc": "Finally good for something",
-          "value": "high"
-        },
-        {
-          "name": "Sharpened katana",
-          "desc": "And you know how to use it",
-          "value": "mid"
-        },
-        {
-          "name": "Solar generator",
-          "desc": "Lights and cold beer",
-          "value": "mid"
-        },
-        {
-          "name": "Armored truck",
-          "desc": "Automatic, full tank",
-          "value": "mid"
-        },
-        {
-          "name": "A mall all to yourself",
-          "desc": "Every store open, zero unbearable people",
-          "value": "mid"
-        },
-        {
-          "name": "Survivor group",
-          "desc": "Competent, and neither your ex nor your boss made it",
-          "value": "mid"
-        },
-        {
-          "name": "Hospital-grade first aid kit",
-          "desc": "Antibiotics, bandages and Xanax in bulk",
-          "value": "mid"
-        },
-        {
-          "name": "Running shoes",
-          "desc": "Zombies don't run, you do",
-          "value": "low"
-        },
-        {
-          "name": "Neighborhood map",
-          "desc": "Zombie-free routes highlighted",
-          "value": "low"
-        },
-        {
-          "name": "Guard dog",
-          "desc": "Only barks when the dead are near",
-          "value": "low"
-        },
-        {
-          "name": "Hand-crank radio",
-          "desc": "All the news, no batteries",
-          "value": "low"
-        }
-      ]
+     "name": "Coffin with air holes",
+     "desc": "In case you have to play dead for a while",
+     "value": "mid"
     },
     {
-      "goal": "Win the presidential campaign",
-      "icon": "🗳️",
-      "items": [
-        {
-          "name": "Unlimited funding",
-          "desc": "Where it comes from is nobody's business",
-          "value": "high"
-        },
-        {
-          "name": "Clumsy debate opponent",
-          "desc": "Freezes on live TV",
-          "value": "high"
-        },
-        {
-          "name": "A smile that sells anything",
-          "desc": "You lie and they believe you",
-          "value": "high"
-        },
-        {
-          "name": "Clean record",
-          "desc": "So clean even your exes say nice things",
-          "value": "high"
-        },
-        {
-          "name": "Bought influencers",
-          "desc": "Talk about you in every story",
-          "value": "mid"
-        },
-        {
-          "name": "Celebrity endorsement",
-          "desc": "Someone the whole country actually likes",
-          "value": "mid"
-        },
-        {
-          "name": "Viral dance video",
-          "desc": "You dance like a god and it polls great",
-          "value": "mid"
-        },
-        {
-          "name": "Ruthless campaign manager",
-          "desc": "Won five elections, never saw a courtroom",
-          "value": "mid"
-        },
-        {
-          "name": "Free beer promise",
-          "desc": "Wins votes and nobody ever collects",
-          "value": "mid"
-        },
-        {
-          "name": "Friendly pollster",
-          "desc": "You're always up ten points",
-          "value": "mid"
-        },
-        {
-          "name": "Catchy jingle",
-          "desc": "Sounds like a TikTok hit",
-          "value": "low"
-        },
-        {
-          "name": "Hats with your name",
-          "desc": "To toss into every rally crowd",
-          "value": "low"
-        },
-        {
-          "name": "Adorable campaign dog",
-          "desc": "Three points up with every photo",
-          "value": "low"
-        },
-        {
-          "name": "Suit that looks presidential",
-          "desc": "Even without the tie",
-          "value": "low"
-        }
-      ]
+     "name": "Cousin who starts a fight",
+     "desc": "Picks a brawl with your aunt right when you need to slip out",
+     "value": "mid"
     },
     {
-      "goal": "Plan the perfect revenge on your ex",
-      "icon": "💔",
-      "items": [
-        {
-          "name": "Total glow-up",
-          "desc": "You become unrecognizably hot",
-          "value": "high"
-        },
-        {
-          "name": "Winning the lottery",
-          "desc": "And they find out",
-          "value": "high"
-        },
-        {
-          "name": "New partner hotter than your ex",
-          "desc": "And actually nice",
-          "value": "high"
-        },
-        {
-          "name": "Their best friend on your side",
-          "desc": "Tells you everything",
-          "value": "high"
-        },
-        {
-          "name": "Access to their Spotify",
-          "desc": "You fill their playlists with breakup songs",
-          "value": "mid"
-        },
-        {
-          "name": "Running into them at a friend's wedding",
-          "desc": "You look stunning and bring your new partner",
-          "value": "mid"
-        },
-        {
-          "name": "Their new partner DMs you",
-          "desc": "Wants to date you, and sends screenshots",
-          "value": "mid"
-        },
-        {
-          "name": "Luxury travel pics on Instagram",
-          "desc": "A real trip, first class, on your dime",
-          "value": "mid"
-        },
-        {
-          "name": "Big promotion at work",
-          "desc": "You now make triple what they do",
-          "value": "mid"
-        },
-        {
-          "name": "Your mom forgets them",
-          "desc": "By Christmas she can't even remember their name",
-          "value": "mid"
-        },
-        {
-          "name": "Devastating anonymous letter",
-          "desc": "Perfect grammar, impossible to trace",
-          "value": "low"
-        },
-        {
-          "name": "Revenge haircut",
-          "desc": "Your stylist understood everything without a word",
-          "value": "low"
-        },
-        {
-          "name": "Breakup playlist",
-          "desc": "Four hours of Taylor Swift and Olivia Rodrigo",
-          "value": "low"
-        },
-        {
-          "name": "Blocking them first",
-          "desc": "For once you win",
-          "value": "low"
-        }
-      ]
+     "name": "Reading from your diary",
+     "desc": "You picked the pages, all of them about other people",
+     "value": "mid"
     },
     {
-      "goal": "Win the divorce of the century",
-      "icon": "⚖️",
-      "items": [
-        {
-          "name": "Shark lawyer",
-          "desc": "Never lost a case",
-          "value": "high"
-        },
-        {
-          "name": "Proof of cheating",
-          "desc": "In 4K",
-          "value": "high"
-        },
-        {
-          "name": "Prenup in your favor",
-          "desc": "Signed drunk, but signed",
-          "value": "high"
-        },
-        {
-          "name": "The beach house",
-          "desc": "The one you bought together",
-          "value": "high"
-        },
-        {
-          "name": "Custody of the dog",
-          "desc": "The only thing that matters",
-          "value": "mid"
-        },
-        {
-          "name": "Half their company",
-          "desc": "The half that makes money",
-          "value": "mid"
-        },
-        {
-          "name": "Huge monthly alimony",
-          "desc": "On time, direct deposit, with a holiday bonus",
-          "value": "mid"
-        },
-        {
-          "name": "Star witness",
-          "desc": "Your mother-in-law, who always liked you better",
-          "value": "mid"
-        },
-        {
-          "name": "Keeping the mutual friends",
-          "desc": "The fun ones, with the pool",
-          "value": "mid"
-        },
-        {
-          "name": "Judge who hates your ex",
-          "desc": "Since high school",
-          "value": "mid"
-        },
-        {
-          "name": "Your ex pays court costs",
-          "desc": "And your lawyer's coffee",
-          "value": "low"
-        },
-        {
-          "name": "The 85-inch TV",
-          "desc": "Plus the Netflix account with your profile",
-          "value": "low"
-        },
-        {
-          "name": "The espresso machine",
-          "desc": "Love dies, espresso doesn't",
-          "value": "low"
-        },
-        {
-          "name": "Free therapist",
-          "desc": "Weekly venting session, no copay",
-          "value": "low"
-        }
-      ]
+     "name": "Giant flower wreath",
+     "desc": "Your name in LED lights",
+     "value": "low"
     },
     {
-      "goal": "Win the reality show",
-      "icon": "📺",
-      "items": [
-        {
-          "name": "Main character energy",
-          "desc": "The camera loves you",
-          "value": "high"
-        },
-        {
-          "name": "Friendly edit",
-          "desc": "The producer is your cousin",
-          "value": "high"
-        },
-        {
-          "name": "Secret alliance",
-          "desc": "With the fan favorite",
-          "value": "high"
-        },
-        {
-          "name": "Immunity the first week",
-          "desc": "Plenty of time to scheme",
-          "value": "high"
-        },
-        {
-          "name": "Showmance with the hottest contestant",
-          "desc": "The whole country ships you",
-          "value": "mid"
-        },
-        {
-          "name": "Viral fight",
-          "desc": "You win and America cheers",
-          "value": "mid"
-        },
-        {
-          "name": "Sponsorship deal",
-          "desc": "With a tequila brand",
-          "value": "mid"
-        },
-        {
-          "name": "Crying on camera",
-          "desc": "One perfect tear, no snot, in close-up",
-          "value": "mid"
-        },
-        {
-          "name": "Your ex joins the cast",
-          "desc": "And gets voted off the first night",
-          "value": "mid"
-        },
-        {
-          "name": "Organized fan base",
-          "desc": "A thousand votes a minute",
-          "value": "mid"
-        },
-        {
-          "name": "Confessional with great lighting",
-          "desc": "You look like a commercial",
-          "value": "low"
-        },
-        {
-          "name": "Suitcase of your best outfits",
-          "desc": "A new look every episode",
-          "value": "low"
-        },
-        {
-          "name": "Iconic catchphrase",
-          "desc": "In every meme",
-          "value": "low"
-        },
-        {
-          "name": "Light sleeper",
-          "desc": "You catch every late-night plot",
-          "value": "low"
-        }
-      ]
+     "name": "Guest book",
+     "desc": "You sign it yourself with fake names praising you",
+     "value": "low"
     },
     {
-      "goal": "Start the ultimate rock band",
-      "icon": "🎸",
-      "items": [
-        {
-          "name": "Number one hit",
-          "desc": "Royalties for life",
-          "value": "high"
-        },
-        {
-          "name": "Singer with an angel's voice",
-          "desc": "And a face built for sin",
-          "value": "high"
-        },
-        {
-          "name": "World tour",
-          "desc": "On a private jet",
-          "value": "high"
-        },
-        {
-          "name": "Major label deal",
-          "desc": "And the band keeps 90%",
-          "value": "high"
-        },
-        {
-          "name": "Guitar virtuoso",
-          "desc": "Plays with his teeth",
-          "value": "mid"
-        },
-        {
-          "name": "Legendary drummer",
-          "desc": "Sober, on time, no solo ambitions",
-          "value": "mid"
-        },
-        {
-          "name": "Viral song on TikTok",
-          "desc": "The whole song, not just the 8-second scream",
-          "value": "mid"
-        },
-        {
-          "name": "Endless groupies",
-          "desc": "All with fresh STD tests",
-          "value": "mid"
-        },
-        {
-          "name": "Honest manager",
-          "desc": "An endangered species",
-          "value": "mid"
-        },
-        {
-          "name": "Signature look",
-          "desc": "Leather pants that somehow breathe",
-          "value": "mid"
-        },
-        {
-          "name": "Tour van",
-          "desc": "AC and a fridge",
-          "value": "low"
-        },
-        {
-          "name": "Distortion pedal",
-          "desc": "Sounds like a divorce",
-          "value": "low"
-        },
-        {
-          "name": "Rider fully honored",
-          "desc": "M&M's, brown ones removed",
-          "value": "low"
-        },
-        {
-          "name": "Logo fans tattoo",
-          "desc": "Easy to draw on a forearm",
-          "value": "low"
-        }
-      ]
+     "name": "Funeral playlist",
+     "desc": "Slow jams: nobody knows whether to cry or grind",
+     "value": "low"
     },
     {
-      "goal": "Build your supervillain lair",
-      "icon": "🌋",
-      "items": [
-        {
-          "name": "Hollowed-out volcano",
-          "desc": "Classic, with an elevator",
-          "value": "high"
-        },
-        {
-          "name": "Army of loyal henchmen",
-          "desc": "No union",
-          "value": "high"
-        },
-        {
-          "name": "Laser aimed at the Moon",
-          "desc": "To blackmail the planet",
-          "value": "high"
-        },
-        {
-          "name": "Genius henchman",
-          "desc": "Builds your weapons, never corrects your grammar",
-          "value": "high"
-        },
-        {
-          "name": "Sharks with laser beams",
-          "desc": "Lithium batteries, last for years",
-          "value": "mid"
-        },
-        {
-          "name": "Original master plan",
-          "desc": "Not in any movie, yet",
-          "value": "mid"
-        },
-        {
-          "name": "Self-destruct button",
-          "desc": "Works on the first try, and you have the exit",
-          "value": "mid"
-        },
-        {
-          "name": "Private submarine",
-          "desc": "Arrive and escape unseen",
-          "value": "mid"
-        },
-        {
-          "name": "Global surveillance system",
-          "desc": "You can see your nemesis through his laptop camera",
-          "value": "mid"
-        },
-        {
-          "name": "Trapdoor over the shark tank",
-          "desc": "One button and the annoying guy is gone",
-          "value": "mid"
-        },
-        {
-          "name": "Fluffy white cat",
-          "desc": "To stroke while you make threats",
-          "value": "low"
-        },
-        {
-          "name": "Dramatic swivel chair",
-          "desc": "Spins silently, perfect for entrances",
-          "value": "low"
-        },
-        {
-          "name": "Matching uniforms",
-          "desc": "The henchmen look terrifying",
-          "value": "low"
-        },
-        {
-          "name": "Ambient pipe organ",
-          "desc": "Every threat sounds twice as serious",
-          "value": "low"
-        }
-      ]
+     "name": "Scented candles",
+     "desc": "They cover the smell of formaldehyde and hypocrisy",
+     "value": "low"
     },
     {
-      "goal": "Have the ultimate midlife crisis",
-      "icon": "🏍️",
-      "items": [
-        {
-          "name": "Hair transplant",
-          "desc": "Undetectable",
-          "value": "high"
-        },
-        {
-          "name": "Personal trainer",
-          "desc": "Gets you back to 25",
-          "value": "high"
-        },
-        {
-          "name": "Trip to Ibiza",
-          "desc": "With your college buddies, no spouses, no kids",
-          "value": "high"
-        },
-        {
-          "name": "Convertible",
-          "desc": "To drive past your ex's house",
-          "value": "high"
-        },
-        {
-          "name": "Red Harley",
-          "desc": "Roars beautifully",
-          "value": "mid"
-        },
-        {
-          "name": "35-year-old partner who gets you",
-          "desc": "Catches every 90s reference",
-          "value": "mid"
-        },
-        {
-          "name": "Quitting your job",
-          "desc": "With a plan B that actually pays",
-          "value": "mid"
-        },
-        {
-          "name": "New hobby: DJing",
-          "desc": "And it turns out you're good",
-          "value": "mid"
-        },
-        {
-          "name": "Tasteful tattoo",
-          "desc": "Chosen sober, designed by an actual artist",
-          "value": "mid"
-        },
-        {
-          "name": "Discreet Botox",
-          "desc": "Nobody notices, they just say you look rested",
-          "value": "mid"
-        },
-        {
-          "name": "Leather jacket",
-          "desc": "You look like James Dean in it",
-          "value": "low"
-        },
-        {
-          "name": "Aviator sunglasses",
-          "desc": "Side-eye without getting caught",
-          "value": "low"
-        },
-        {
-          "name": "Home-brewed beer",
-          "desc": "You make it and it's actually good",
-          "value": "low"
-        },
-        {
-          "name": "Limited-edition sneakers",
-          "desc": "For flexing in the grocery line",
-          "value": "low"
-        }
-      ]
+     "name": "Back-row seat",
+     "desc": "Close to the exit and the gossip",
+     "value": "low"
     },
     {
-      "goal": "Write the most vindictive will",
-      "icon": "📜",
-      "items": [
-        {
-          "name": "10-million-dollar fortune",
-          "desc": "Yours to split however you want",
-          "value": "high"
-        },
-        {
-          "name": "Posthumous video",
-          "desc": "You tell everyone what you really think",
-          "value": "high"
-        },
-        {
-          "name": "Ruthless lawyer",
-          "desc": "Reads it all in a dramatic voice",
-          "value": "high"
-        },
-        {
-          "name": "Humiliation clause",
-          "desc": "To collect, your brother has to shave his head",
-          "value": "high"
-        },
-        {
-          "name": "Everything to your dog",
-          "desc": "The humans just take care of him",
-          "value": "mid"
-        },
-        {
-          "name": "Mansion you get to haunt",
-          "desc": "With a master key for your ghost",
-          "value": "mid"
-        },
-        {
-          "name": "Offshore account",
-          "desc": "The password is a riddle only your favorite can solve",
-          "value": "mid"
-        },
-        {
-          "name": "Revealing your favorite",
-          "desc": "With a bar chart",
-          "value": "mid"
-        },
-        {
-          "name": "Ruthless executor",
-          "desc": "Nobody gets a dime without complying",
-          "value": "mid"
-        },
-        {
-          "name": "Art collection",
-          "desc": "Worth millions and goes to a museum, not your kids",
-          "value": "mid"
-        },
-        {
-          "name": "Reading held in a banquet hall",
-          "desc": "Mic and projector",
-          "value": "low"
-        },
-        {
-          "name": "Letter to your ex",
-          "desc": "One line, and it hurts for the rest of their life",
-          "value": "low"
-        },
-        {
-          "name": "Grandma's jewelry",
-          "desc": "For the in-law nobody likes",
-          "value": "low"
-        },
-        {
-          "name": "Gold watch",
-          "desc": "For the cousin who lent you money in 2009",
-          "value": "low"
-        }
-      ]
+     "name": "Prayer cards with your face",
+     "desc": "People keep them in their wallets, as they should",
+     "value": "low"
     },
     {
-      "goal": "Build your all-inclusive vacation",
-      "icon": "🍹",
-      "items": [
-        {
-          "name": "Premium open-bar wristband",
-          "desc": "Not a drop of cheap rum",
-          "value": "high"
-        },
-        {
-          "name": "Oceanfront room",
-          "desc": "Hot tub on the balcony",
-          "value": "high"
-        },
-        {
-          "name": "Lobster buffet",
-          "desc": "All day long",
-          "value": "high"
-        },
-        {
-          "name": "Free upgrade",
-          "desc": "Presidential suite, far from the nightclub",
-          "value": "high"
-        },
-        {
-          "name": "Unlimited spa massages",
-          "desc": "With a happy aromatherapy ending",
-          "value": "mid"
-        },
-        {
-          "name": "Pool party",
-          "desc": "DJ every night",
-          "value": "mid"
-        },
-        {
-          "name": "Private island excursion",
-          "desc": "Calm sea and a swim-up bar",
-          "value": "mid"
-        },
-        {
-          "name": "Reserved lounge chair",
-          "desc": "No 6 a.m. towel wars",
-          "value": "mid"
-        },
-        {
-          "name": "Charming dinner companions",
-          "desc": "They buy your drinks",
-          "value": "mid"
-        },
-        {
-          "name": "Hotel entertainer",
-          "desc": "Leaves you alone on your lounger",
-          "value": "mid"
-        },
-        {
-          "name": "Giant umbrella",
-          "desc": "Not one ray of sun on your face",
-          "value": "low"
-        },
-        {
-          "name": "Towel swans",
-          "desc": "A new animal every day",
-          "value": "low"
-        },
-        {
-          "name": "3 a.m. room service",
-          "desc": "Drunk burgers on demand",
-          "value": "low"
-        },
-        {
-          "name": "Real sunscreen",
-          "desc": "Not a single burn",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Survive Thanksgiving with the family",
-      "icon": "🦃",
-      "items": [
-        {
-          "name": "Bulletproof excuse to leave early",
-          "desc": "\"The hospital called\"",
-          "value": "high"
-        },
-        {
-          "name": "A bottle of wine just for you",
-          "desc": "Hidden in the bathroom",
-          "value": "high"
-        },
-        {
-          "name": "Grandpa asleep before politics come up",
-          "desc": "Never fails",
-          "value": "high"
-        },
-        {
-          "name": "New partner who absorbs all the attention",
-          "desc": "Your family grills them and forgets you exist",
-          "value": "high"
-        },
-        {
-          "name": "Cousin as your accomplice",
-          "desc": "Warns you when the nosy aunt is coming",
-          "value": "mid"
-        },
-        {
-          "name": "Grandma's cooking",
-          "desc": "The only thing worth it",
-          "value": "mid"
-        },
-        {
-          "name": "The good seat for the game",
-          "desc": "Couch, center, remote in hand",
-          "value": "mid"
-        },
-        {
-          "name": "Turkey cooked perfectly",
-          "desc": "Juicy, and nobody set the deep fryer on fire",
-          "value": "mid"
-        },
-        {
-          "name": "Emotional toast",
-          "desc": "Given by Grandma, everyone cries, nobody fights",
-          "value": "mid"
-        },
-        {
-          "name": "Brother-in-law out of town",
-          "desc": "Spending it with the other family this year",
-          "value": "mid"
-        },
-        {
-          "name": "Chair by the exit",
-          "desc": "For the discreet escape",
-          "value": "low"
-        },
-        {
-          "name": "Leftover Tupperware",
-          "desc": "You eat free for a week",
-          "value": "low"
-        },
-        {
-          "name": "Invisible earbuds",
-          "desc": "Music on while your aunt talks",
-          "value": "low"
-        },
-        {
-          "name": "Prepared comeback",
-          "desc": "For \"So, are you seeing anyone?\": one line and the table goes quiet",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Open your own bar",
-      "icon": "🍸",
-      "items": [
-        {
-          "name": "Prime location",
-          "desc": "With a patio",
-          "value": "high"
-        },
-        {
-          "name": "License to close at 6 a.m.",
-          "desc": "For the people who refuse to go home",
-          "value": "high"
-        },
-        {
-          "name": "Charismatic bartender",
-          "desc": "Flirts with customers for you",
-          "value": "high"
-        },
-        {
-          "name": "Celebrity regular",
-          "desc": "Post Malone comes in every Thursday",
-          "value": "high"
-        },
-        {
-          "name": "Karaoke night",
-          "desc": "Tuesdays, packed to the door",
-          "value": "mid"
-        },
-        {
-          "name": "Loyal regular",
-          "desc": "Comes every day and tips well",
-          "value": "mid"
-        },
-        {
-          "name": "Viral signature cocktail",
-          "desc": "All of Instagram wants to try it",
-          "value": "mid"
-        },
-        {
-          "name": "Silent partner with cash",
-          "desc": "Puts in money, never shows up",
-          "value": "mid"
-        },
-        {
-          "name": "Discount liquor supplier",
-          "desc": "Top-shelf whiskey at well prices",
-          "value": "mid"
-        },
-        {
-          "name": "Bouncer at the door",
-          "desc": "Huge, friendly, spots trouble a mile away",
-          "value": "mid"
-        },
-        {
-          "name": "Jukebox with good taste",
-          "desc": "Impossible to play Mr. Brightside again",
-          "value": "low"
-        },
-        {
-          "name": "6 to 8 happy hour",
-          "desc": "People come early and stay",
-          "value": "low"
-        },
-        {
-          "name": "Always-clean bathroom",
-          "desc": "The Yelp reviews mention it",
-          "value": "low"
-        },
-        {
-          "name": "Clever name",
-          "desc": "Everyone takes a photo with the sign",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Design the perfect hangover Sunday",
-      "icon": "🤢",
-      "items": [
-        {
-          "name": "IV drip at home",
-          "desc": "A nurse sets it up on your couch",
-          "value": "high"
-        },
-        {
-          "name": "Pizza that arrives on its own",
-          "desc": "Without leaving bed",
-          "value": "high"
-        },
-        {
-          "name": "Memories of last night",
-          "desc": "And it wasn't that bad",
-          "value": "high"
-        },
-        {
-          "name": "Blackout curtains",
-          "desc": "Total darkness until 4 p.m.",
-          "value": "high"
-        },
-        {
-          "name": "Binge of your favorite show",
-          "desc": "A whole new season",
-          "value": "mid"
-        },
-        {
-          "name": "Someone gorgeous in your bed",
-          "desc": "Leaves on their own and makes you breakfast first",
-          "value": "mid"
-        },
-        {
-          "name": "Grandma's chicken soup",
-          "desc": "No lecture, just soup",
-          "value": "mid"
-        },
-        {
-          "name": "Last night's texts",
-          "desc": "You sent zero, a miracle",
-          "value": "mid"
-        },
-        {
-          "name": "Ice-cold Gatorade",
-          "desc": "On the nightstand, already open",
-          "value": "mid"
-        },
-        {
-          "name": "Phone at 100%",
-          "desc": "And not a single text from your ex",
-          "value": "mid"
-        },
-        {
-          "name": "Advil within reach",
-          "desc": "No searching required",
-          "value": "low"
-        },
-        {
-          "name": "Couch that hugs you",
-          "desc": "Sagged to your exact shape",
-          "value": "low"
-        },
-        {
-          "name": "Weighted blanket",
-          "desc": "Perfect weight, perfect temperature",
-          "value": "low"
-        },
-        {
-          "name": "Sunglasses by the door",
-          "desc": "For answering the delivery guy",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Plan the prison break",
-      "icon": "🔓",
-      "items": [
-        {
-          "name": "Helicopter waiting outside",
-          "desc": "Your cousin flies it, and she's a real pilot",
-          "value": "high"
-        },
-        {
-          "name": "Bribed guard",
-          "desc": "You pay him in cigarettes",
-          "value": "high"
-        },
-        {
-          "name": "Secret tunnel",
-          "desc": "Comes out two blocks away, by a taxi stand",
-          "value": "high"
-        },
-        {
-          "name": "Expert cellmate",
-          "desc": "Already escaped twice",
-          "value": "high"
-        },
-        {
-          "name": "Sewer map",
-          "desc": "Smells, but works",
-          "value": "mid"
-        },
-        {
-          "name": "Guard uniform",
-          "desc": "Your exact size",
-          "value": "mid"
-        },
-        {
-          "name": "Yard fight as a distraction",
-          "desc": "Other guys brawl, you walk",
-          "value": "mid"
-        },
-        {
-          "name": "Conjugal visit",
-          "desc": "Brings the file baked into a cake",
-          "value": "mid"
-        },
-        {
-          "name": "Crooked lawyer",
-          "desc": "Delays the headcount half an hour",
-          "value": "mid"
-        },
-        {
-          "name": "Prison blueprints",
-          "desc": "Every guard's shift marked",
-          "value": "mid"
-        },
-        {
-          "name": "Sharpened spoon",
-          "desc": "You've been digging for 20 years",
-          "value": "low"
-        },
-        {
-          "name": "Dummy in your bed",
-          "desc": "Made with your own hair, looks just like you",
-          "value": "low"
-        },
-        {
-          "name": "Knotted bedsheets",
-          "desc": "Hold your weight and your guilt",
-          "value": "low"
-        },
-        {
-          "name": "Fake beard",
-          "desc": "For the new passport photo",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Become an influencer",
-      "icon": "📱",
-      "items": [
-        {
-          "name": "The algorithm loves you",
-          "desc": "Everything you post blows up",
-          "value": "high"
-        },
-        {
-          "name": "A million followers",
-          "desc": "Real, not bought",
-          "value": "high"
-        },
-        {
-          "name": "Luxury brand collab",
-          "desc": "Free bags in the mail",
-          "value": "high"
-        },
-        {
-          "name": "Viral content",
-          "desc": "For your talent, not for falling at a wedding",
-          "value": "high"
-        },
-        {
-          "name": "Paid trip to Dubai",
-          "desc": "For three stories",
-          "value": "mid"
-        },
-        {
-          "name": "Haters",
-          "desc": "Tons, and every comment pays you",
-          "value": "mid"
-        },
-        {
-          "name": "Influencer partner",
-          "desc": "Actually in love, and you double your followers",
-          "value": "mid"
-        },
-        {
-          "name": "Tequila brand sponsorship",
-          "desc": "Paid to do what you were already doing",
-          "value": "mid"
-        },
-        {
-          "name": "Manager who negotiates",
-          "desc": "Gets you triple what you'd get alone",
-          "value": "mid"
-        },
-        {
-          "name": "Face that doesn't age",
-          "desc": "Ten years later you still look 22",
-          "value": "mid"
-        },
-        {
-          "name": "Professional ring light",
-          "desc": "Takes off 10 years",
-          "value": "low"
-        },
-        {
-          "name": "Aesthetic wall",
-          "desc": "Every photo looks like Pinterest",
-          "value": "low"
-        },
-        {
-          "name": "Phone with the best camera",
-          "desc": "You don't even need filters",
-          "value": "low"
-        },
-        {
-          "name": "Catchy sign-off",
-          "desc": "Your fans say it with you",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Design your dream job",
-      "icon": "💼",
-      "items": [
-        {
-          "name": "CEO salary",
-          "desc": "Without doing any CEO stuff",
-          "value": "high"
-        },
-        {
-          "name": "Remote work from the beach",
-          "desc": "With decent Wi-Fi",
-          "value": "high"
-        },
-        {
-          "name": "Boss who admires you",
-          "desc": "Lets you leave early",
-          "value": "high"
-        },
-        {
-          "name": "Fridays off",
-          "desc": "Mondays too",
-          "value": "high"
-        },
-        {
-          "name": "Premium health insurance",
-          "desc": "Unlimited therapy included",
-          "value": "mid"
-        },
-        {
-          "name": "Million-dollar bonuses",
-          "desc": "In dollars, not crypto",
-          "value": "mid"
-        },
-        {
-          "name": "Office with an open bar",
-          "desc": "And your coworkers can hold their liquor",
-          "value": "mid"
-        },
-        {
-          "name": "Instant promotion",
-          "desc": "Without firing anybody",
-          "value": "mid"
-        },
-        {
-          "name": "Unlimited PTO",
-          "desc": "And nobody emails you while you're gone",
-          "value": "mid"
-        },
-        {
-          "name": "Five-minute meetings",
-          "desc": "And zero mandatory office birthday parties",
-          "value": "mid"
-        },
-        {
-          "name": "Ergonomic chair",
-          "desc": "Your back thanks you",
-          "value": "low"
-        },
-        {
-          "name": "Free specialty coffee",
-          "desc": "Not the 1998 Mr. Coffee",
-          "value": "low"
-        },
-        {
-          "name": "Desk by the window",
-          "desc": "Ocean view, or at least a tree",
-          "value": "low"
-        },
-        {
-          "name": "Reserved parking",
-          "desc": "Right by the door",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Stock your doomsday bunker",
-      "icon": "☢️",
-      "items": [
-        {
-          "name": "30 years of canned food",
-          "desc": "Nutella included",
-          "value": "high"
-        },
-        {
-          "name": "Eternal generator",
-          "desc": "Quiet as a cat",
-          "value": "high"
-        },
-        {
-          "name": "Attractive companion to repopulate",
-          "desc": "With enthusiastic mutual consent",
-          "value": "high"
-        },
-        {
-          "name": "Water purification system",
-          "desc": "Filters even what you don't want to know about",
-          "value": "high"
-        },
-        {
-          "name": "Wine cellar",
-          "desc": "A thousand bottles for the apocalypse",
-          "value": "mid"
-        },
-        {
-          "name": "Hydroponic garden",
-          "desc": "Tomatoes, strawberries and medical weed",
-          "value": "mid"
-        },
-        {
-          "name": "Home gym",
-          "desc": "Survive in shape",
-          "value": "mid"
-        },
-        {
-          "name": "Live-in doctor",
-          "desc": "A surgeon who loves living underground",
-          "value": "mid"
-        },
-        {
-          "name": "Radio that reaches the outside",
-          "desc": "All the news without leaving",
-          "value": "mid"
-        },
-        {
-          "name": "Armory",
-          "desc": "In case the neighbors want your Nutella",
-          "value": "mid"
-        },
-        {
-          "name": "Complete movie library",
-          "desc": "Every franchise",
-          "value": "low"
-        },
-        {
-          "name": "Board games",
-          "desc": "Monopoly without fights, finally",
-          "value": "low"
-        },
-        {
-          "name": "30 years of toilet paper",
-          "desc": "The real currency of the apocalypse",
-          "value": "low"
-        },
-        {
-          "name": "Sunlight lamp",
-          "desc": "Keeps you cheerful underground",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Plan your time travel trip",
-      "icon": "⏳",
-      "items": [
-        {
-          "name": "Buy Bitcoin in 2010",
-          "desc": "Everything you've got",
-          "value": "high"
-        },
-        {
-          "name": "Apple stock in 1980",
-          "desc": "For pennies",
-          "value": "high"
-        },
-        {
-          "name": "Sports scores from the future",
-          "desc": "Every bet, a winner",
-          "value": "high"
-        },
-        {
-          "name": "Luxury time machine",
-          "desc": "Any date, round trip",
-          "value": "high"
-        },
-        {
-          "name": "Warn yourself about your ex",
-          "desc": "Past you actually listens",
-          "value": "mid"
-        },
-        {
-          "name": "Erase your worst memory",
-          "desc": "And keep all the good ones",
-          "value": "mid"
-        },
-        {
-          "name": "See the Beatles live",
-          "desc": "Front row",
-          "value": "mid"
-        },
-        {
-          "name": "Meet your parents young",
-          "desc": "You get all their gossip",
-          "value": "mid"
-        },
-        {
-          "name": "Trip to the dinosaurs",
-          "desc": "Return ticket included",
-          "value": "mid"
-        },
-        {
-          "name": "Universal translator",
-          "desc": "Latin, Aramaic, whatever you need",
-          "value": "mid"
-        },
-        {
-          "name": "Period costume",
-          "desc": "Nobody suspects you're from the future",
-          "value": "low"
-        },
-        {
-          "name": "Solar charger",
-          "desc": "Your phone works in 1850",
-          "value": "low"
-        },
-        {
-          "name": "Antibiotics in your backpack",
-          "desc": "You survive the Middle Ages",
-          "value": "low"
-        },
-        {
-          "name": "Polaroid camera",
-          "desc": "Selfies with Cleopatra",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Plan the perfect honeymoon",
-      "icon": "🌙",
-      "items": [
-        {
-          "name": "Overwater bungalow in the Maldives",
-          "desc": "Glass floor",
-          "value": "high"
-        },
-        {
-          "name": "Totally off the grid",
-          "desc": "Zero emails from your boss",
-          "value": "high"
-        },
-        {
-          "name": "Unlimited champagne",
-          "desc": "The good stuff",
-          "value": "high"
-        },
-        {
-          "name": "Adults-only resort",
-          "desc": "Silence, a pool and zero screaming kids",
-          "value": "high"
-        },
-        {
-          "name": "Couples massage",
-          "desc": "With $400 oils",
-          "value": "mid"
-        },
-        {
-          "name": "Gorgeous tour guide",
-          "desc": "And your partner doesn't even look",
-          "value": "mid"
-        },
-        {
-          "name": "Adventure package",
-          "desc": "Skydiving, and you both land in one piece",
-          "value": "mid"
-        },
-        {
-          "name": "Guaranteed sunshine",
-          "desc": "82 degrees and a breeze",
-          "value": "mid"
-        },
-        {
-          "name": "First-class flight",
-          "desc": "Champagne from takeoff",
-          "value": "mid"
-        },
-        {
-          "name": "Private dinner on the beach",
-          "desc": "Torches and a violinist who knows when to leave",
-          "value": "mid"
-        },
-        {
-          "name": "Bed covered in rose petals",
-          "desc": "Someone else cleans them up",
-          "value": "low"
-        },
-        {
-          "name": "Monogrammed robes",
-          "desc": "With your initials",
-          "value": "low"
-        },
-        {
-          "name": "\"Do Not Disturb\" sign",
-          "desc": "Respected 100%",
-          "value": "low"
-        },
-        {
-          "name": "Couples photographer",
-          "desc": "One shoot and you look like a magazine",
-          "value": "low"
-        }
-      ]
-    },
-    {
-      "goal": "Design your luxury retirement",
-      "icon": "👴",
-      "items": [
-        {
-          "name": "Sharp mind",
-          "desc": "You remember everything except your embarrassing moments",
-          "value": "high"
-        },
-        {
-          "name": "Nursing home with an open bar",
-          "desc": "Bingo and mai tais",
-          "value": "high"
-        },
-        {
-          "name": "Untouched savings",
-          "desc": "You spend it, not your kids",
-          "value": "high"
-        },
-        {
-          "name": "Nurse who spoils you",
-          "desc": "Hooks up your IV with love",
-          "value": "high"
-        },
-        {
-          "name": "Perfect dentures",
-          "desc": "You can eat ribs",
-          "value": "mid"
-        },
-        {
-          "name": "Grandkids who visit",
-          "desc": "Without asking for money",
-          "value": "mid"
-        },
-        {
-          "name": "Lifetime Viagra",
-          "desc": "Fully covered by insurance",
-          "value": "mid"
-        },
-        {
-          "name": "90-year-old boyfriend",
-          "desc": "Loaded, and the inheritance is yours",
-          "value": "mid"
-        },
-        {
-          "name": "Mobility scooter",
-          "desc": "Turbo, 25 mph",
-          "value": "mid"
-        },
-        {
-          "name": "Titanium knees",
-          "desc": "Salsa dancing every Friday",
-          "value": "mid"
-        },
-        {
-          "name": "Automatic pill dispenser",
-          "desc": "Never the wrong pill",
-          "value": "low"
-        },
-        {
-          "name": "Silk robe",
-          "desc": "Receive visitors like a mob boss",
-          "value": "low"
-        },
-        {
-          "name": "Hearing aid with a filter",
-          "desc": "You only hear what interests you",
-          "value": "low"
-        },
-        {
-          "name": "Porch rocking chair",
-          "desc": "For judging the neighbors in comfort",
-          "value": "low"
-        }
-      ]
+     "name": "Silk handkerchiefs",
+     "desc": "For pretending to cry over someone else",
+     "value": "low"
     }
-  ]
+   ]
+  },
+  {
+   "goal": "Start a cult that actually turns a profit",
+   "icon": "🕯️",
+   "items": [
+    {
+     "name": "Leader with a radio voice",
+     "desc": "Could sell you tap water as holy water, and does",
+     "value": "high"
+    },
+    {
+     "name": "Flexible prophecy",
+     "desc": "The end of the world gets postponed whenever cash runs low",
+     "value": "high"
+    },
+    {
+     "name": "Tax-exempt church status",
+     "desc": "The IRS can't touch a single tithe",
+     "value": "high"
+    },
+    {
+     "name": "Hollywood star convert",
+     "desc": "Brings fans, press and an obscene bank account",
+     "value": "high"
+    },
+    {
+     "name": "1,200-acre ranch",
+     "desc": "Middle of nowhere, no signal, electric fence",
+     "value": "high"
+    },
+    {
+     "name": "Lawyer who's defended three cults",
+     "desc": "Not one client ever saw a cell",
+     "value": "high"
+    },
+    {
+     "name": "Matching white robes",
+     "desc": "Everyone looks the same and nobody looks fat",
+     "value": "mid"
+    },
+    {
+     "name": "Holy book written drunk",
+     "desc": "Nobody understands it, which is why it feels deep",
+     "value": "mid"
+    },
+    {
+     "name": "Self-help podcast",
+     "desc": "A recruitment funnel with supplement ads",
+     "value": "mid"
+    },
+    {
+     "name": "Catchy cult anthem",
+     "desc": "Gets stuck in your head forever",
+     "value": "mid"
+    },
+    {
+     "name": "Paid silent retreat",
+     "desc": "You charge them to not talk to them for a week",
+     "value": "mid"
+    },
+    {
+     "name": "Ayahuasca initiation",
+     "desc": "They puke, cry and sign whatever you put in front of them",
+     "value": "mid"
+    },
+    {
+     "name": "Gift shop",
+     "desc": "Candles, crystals and photos of you at gold prices",
+     "value": "mid"
+    },
+    {
+     "name": "Unlicensed ex-therapist",
+     "desc": "Knows exactly which trauma to milk",
+     "value": "mid"
+    },
+    {
+     "name": "Private jet with your face on it",
+     "desc": "For visiting the faithful overseas",
+     "value": "mid"
+    },
+    {
+     "name": "Followers who work for free",
+     "desc": "They call it service, you call it margin",
+     "value": "mid"
+    },
+    {
+     "name": "Secret handshake",
+     "desc": "Three claps and a wink, very exclusive",
+     "value": "low"
+    },
+    {
+     "name": "New names for followers",
+     "desc": "Starlight sounds better than Kevin",
+     "value": "low"
+    },
+    {
+     "name": "Minimalist logo",
+     "desc": "Looks like a clothing brand, not a cult",
+     "value": "low"
+    },
+    {
+     "name": "Official awakening kombucha",
+     "desc": "Tastes like feet, enlightens anyway",
+     "value": "low"
+    },
+    {
+     "name": "TikTok account",
+     "desc": "Videos of people smiling way too hard",
+     "value": "low"
+    },
+    {
+     "name": "Five-star testimonials",
+     "desc": "From people who no longer speak to their families",
+     "value": "low"
+    },
+    {
+     "name": "Sunrise chant",
+     "desc": "Wakes up the whole neighborhood except the followers",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Win a dating show in Hell",
+   "icon": "🔥",
+   "items": [
+    {
+     "name": "Deal with the producer",
+     "desc": "More screen time and more pathetic rivals",
+     "value": "high"
+    },
+    {
+     "name": "Fireproof body",
+     "desc": "Everyone else melts, you stay hot in the good way",
+     "value": "high"
+    },
+    {
+     "name": "Lucifer's ex as your ally",
+     "desc": "Knows every one of his weak spots in bed",
+     "value": "high"
+    },
+    {
+     "name": "Immunity for three episodes",
+     "desc": "Be a monster with zero consequences",
+     "value": "high"
+    },
+    {
+     "name": "Fake tragic backstory",
+     "desc": "The audience down there loves a good trauma",
+     "value": "high"
+    },
+    {
+     "name": "Script spoilers",
+     "desc": "A demon writer tells you everything for someone else's soul",
+     "value": "high"
+    },
+    {
+     "name": "Portable AC unit",
+     "desc": "Worth more than gold down there",
+     "value": "mid"
+    },
+    {
+     "name": "Fireproof bikini",
+     "desc": "Survives lava, stares and tears",
+     "value": "mid"
+    },
+    {
+     "name": "Caligula as your dating coach",
+     "desc": "Nobody knows excess like him",
+     "value": "mid"
+    },
+    {
+     "name": "Alliance with the show's villain",
+     "desc": "He does the dirty work, you keep the pretty face",
+     "value": "mid"
+    },
+    {
+     "name": "Tiny bottle of holy water",
+     "desc": "Secret weapon against the succubus who stole your guy",
+     "value": "mid"
+    },
+    {
+     "name": "Car salesman charm",
+     "desc": "You convince a demon you're marriage material",
+     "value": "mid"
+    },
+    {
+     "name": "Date in the sulfur hot tub",
+     "desc": "Most-watched episode of the season",
+     "value": "mid"
+    },
+    {
+     "name": "Abs carved with a pitchfork",
+     "desc": "Handmade by the Devil himself",
+     "value": "mid"
+    },
+    {
+     "name": "Extra black rose",
+     "desc": "Save whoever you want at elimination",
+     "value": "mid"
+    },
+    {
+     "name": "Confessional beauty filter",
+     "desc": "You look flawless even with horns coming in",
+     "value": "mid"
+    },
+    {
+     "name": "Decorative horns",
+     "desc": "Fit in with the locals",
+     "value": "low"
+    },
+    {
+     "name": "SPF 666 sunscreen",
+     "desc": "Helpful, not a miracle",
+     "value": "low"
+    },
+    {
+     "name": "Brimstone cocktail",
+     "desc": "Tastes awful, looks classy on camera",
+     "value": "low"
+    },
+    {
+     "name": "Trailer catchphrase",
+     "desc": "\"I'm not here to make friends, I'm here to burn\"",
+     "value": "low"
+    },
+    {
+     "name": "Tear-proof makeup",
+     "desc": "For the elimination scene",
+     "value": "low"
+    },
+    {
+     "name": "Tour of the circle of lust",
+     "desc": "Inspiration before the big date",
+     "value": "low"
+    },
+    {
+     "name": "Fan club in Purgatory",
+     "desc": "Voting for you from the waiting room",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Survive a week with your mother-in-law",
+   "icon": "👵",
+   "items": [
+    {
+     "name": "Grandbaby on the way",
+     "desc": "One fake ultrasound and she loves you forever",
+     "value": "high"
+    },
+    {
+     "name": "Her signature recipe",
+     "desc": "You beat her in her own kitchen",
+     "value": "high"
+    },
+    {
+     "name": "Embarrassing photos from her youth",
+     "desc": "Spring break 1982, nobody was supposed to see these",
+     "value": "high"
+    },
+    {
+     "name": "Selective deafness",
+     "desc": "You don't hear a single dig for seven days",
+     "value": "high"
+    },
+    {
+     "name": "Father-in-law on your side",
+     "desc": "Sneaks you drinks and covers your lies",
+     "value": "high"
+    },
+    {
+     "name": "Her church trip midweek",
+     "desc": "Three days of pure peace",
+     "value": "high"
+    },
+    {
+     "name": "Soap opera she's hooked on",
+     "desc": "Two hours a day of her not looking at you",
+     "value": "mid"
+    },
+    {
+     "name": "Sister-in-law who distracts her",
+     "desc": "Has worse life choices than you",
+     "value": "mid"
+    },
+    {
+     "name": "Spotless house",
+     "desc": "Not one speck of dust to criticize",
+     "value": "mid"
+    },
+    {
+     "name": "\"Medicinal\" herbal liqueur",
+     "desc": "She calls it a remedy, you call it a ceasefire",
+     "value": "mid"
+    },
+    {
+     "name": "Pastor as your ally",
+     "desc": "Tells her at church you're a good person",
+     "value": "mid"
+    },
+    {
+     "name": "Doctor's note for bed rest",
+     "desc": "Lock yourself in the room, prescription and all",
+     "value": "mid"
+    },
+    {
+     "name": "Rosary blessed by the Pope",
+     "desc": "Melts even the coldest heart",
+     "value": "mid"
+    },
+    {
+     "name": "Perfect ironing",
+     "desc": "Creases that make her weep with pride",
+     "value": "mid"
+    },
+    {
+     "name": "Access to her friends' group chat",
+     "desc": "You know what she's mad about before anyone",
+     "value": "mid"
+    },
+    {
+     "name": "Dog she adores",
+     "desc": "Follows you everywhere so she assumes you're decent",
+     "value": "mid"
+    },
+    {
+     "name": "Earplugs",
+     "desc": "For the snoring and the comments",
+     "value": "low"
+    },
+    {
+     "name": "Commercial smile",
+     "desc": "Works about 60% of the time",
+     "value": "low"
+    },
+    {
+     "name": "Your baby photo album",
+     "desc": "Emergency cuteness",
+     "value": "low"
+    },
+    {
+     "name": "Flowers every morning",
+     "desc": "Cheap but effective",
+     "value": "low"
+    },
+    {
+     "name": "Her favorite TV preacher's catchphrases",
+     "desc": "Drop one at dinner, instant points",
+     "value": "low"
+    },
+    {
+     "name": "The good kitchen chair",
+     "desc": "She wants it, but you got there first",
+     "value": "low"
+    },
+    {
+     "name": "Wi-Fi with a secret password",
+     "desc": "Your one safe space",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Build your harem of resurrected celebrities",
+   "icon": "👻",
+   "items": [
+    {
+     "name": "Freddie Mercury",
+     "desc": "Sings, seduces and throws the party, all in one night",
+     "value": "high"
+    },
+    {
+     "name": "Marilyn Monroe",
+     "desc": "Presidents fought over her, now she's yours",
+     "value": "high"
+    },
+    {
+     "name": "Casanova",
+     "desc": "A PhD in seduction, no college required",
+     "value": "high"
+    },
+    {
+     "name": "Cleopatra",
+     "desc": "Shows up with two empires on her dating record",
+     "value": "high"
+    },
+    {
+     "name": "Rasputin",
+     "desc": "Impossible to kill and famously tireless",
+     "value": "high"
+    },
+    {
+     "name": "Elvis Presley",
+     "desc": "The pelvis that scandalized a nation",
+     "value": "high"
+    },
+    {
+     "name": "Frida Kahlo",
+     "desc": "Intense, gifted and better brows than you",
+     "value": "mid"
+    },
+    {
+     "name": "Bruce Lee",
+     "desc": "Flexibility on another level",
+     "value": "mid"
+    },
+    {
+     "name": "Prince",
+     "desc": "More style than your entire closet",
+     "value": "mid"
+    },
+    {
+     "name": "Amy Winehouse",
+     "desc": "Incredible voice, never says no to the next round",
+     "value": "mid"
+    },
+    {
+     "name": "Tupac",
+     "desc": "Poet, rebel and, according to the internet, maybe never dead",
+     "value": "mid"
+    },
+    {
+     "name": "Marlon Brando",
+     "desc": "Before the weight, obviously",
+     "value": "mid"
+    },
+    {
+     "name": "Napoleon",
+     "desc": "Short, but always ready to conquer",
+     "value": "mid"
+    },
+    {
+     "name": "James Dean",
+     "desc": "Rebel without a cause or a seatbelt",
+     "value": "mid"
+    },
+    {
+     "name": "Whitney Houston",
+     "desc": "Will always love you, she promised in the song",
+     "value": "mid"
+    },
+    {
+     "name": "Lord Byron",
+     "desc": "Poems by day, scandals by night",
+     "value": "mid"
+    },
+    {
+     "name": "Albert Einstein",
+     "desc": "Explains why five minutes can feel like forever",
+     "value": "low"
+    },
+    {
+     "name": "Mozart",
+     "desc": "Writes you a symphony and laughs at fart jokes",
+     "value": "low"
+    },
+    {
+     "name": "Van Gogh",
+     "desc": "Listens with one ear, the other one's gone",
+     "value": "low"
+    },
+    {
+     "name": "Abraham Lincoln",
+     "desc": "Tall, bearded and a total buzzkill at parties",
+     "value": "low"
+    },
+    {
+     "name": "Gandhi",
+     "desc": "Comes to dinner, doesn't touch the food",
+     "value": "low"
+    },
+    {
+     "name": "Sigmund Freud",
+     "desc": "Analyzes your dreams and your relationship with your mom",
+     "value": "low"
+    },
+    {
+     "name": "Al Capone",
+     "desc": "Picks up the check, don't ask with what",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Run the world's most incompetent cartel and still win",
+   "icon": "💊",
+   "items": [
+    {
+     "name": "Homemade sub that actually floats",
+     "desc": "Your cousin built it from propane tanks, somehow",
+     "value": "high"
+    },
+    {
+     "name": "Police chief on the payroll",
+     "desc": "Warns you about raids via voice memo",
+     "value": "high"
+    },
+    {
+     "name": "Accountant who used to teach chemistry",
+     "desc": "Launders money and tutors on the side",
+     "value": "high"
+    },
+    {
+     "name": "Tunnel that's already dug",
+     "desc": "Another cartel built it and forgot to fill it in",
+     "value": "high"
+    },
+    {
+     "name": "Hit song about you",
+     "desc": "Half the continent sings your name, so does the DEA",
+     "value": "high"
+    },
+    {
+     "name": "Bakery front",
+     "desc": "Washes millions and makes the best donuts in town",
+     "value": "high"
+    },
+    {
+     "name": "Prop plane with a one-eyed pilot",
+     "desc": "Always lands, sometimes in the right country",
+     "value": "mid"
+    },
+    {
+     "name": "Guard hippos",
+     "desc": "Scarier than any hitman",
+     "value": "mid"
+    },
+    {
+     "name": "Hitman who faints at blood",
+     "desc": "But his threatening texts are elite",
+     "value": "mid"
+    },
+    {
+     "name": "Terrifying cartel name",
+     "desc": "\"Lords of the Abyss,\" even though it's five guys and your aunt",
+     "value": "mid"
+    },
+    {
+     "name": "Lawyer who binged all of Narcos",
+     "desc": "Knows what not to do, in theory",
+     "value": "mid"
+    },
+    {
+     "name": "Mansion with a private zoo",
+     "desc": "Mandatory for the kingpin aesthetic",
+     "value": "mid"
+    },
+    {
+     "name": "Influencer who cleans up your image",
+     "desc": "\"He's just a misunderstood entrepreneur\"",
+     "value": "mid"
+    },
+    {
+     "name": "Bought congressman",
+     "desc": "Came cheap because nobody else wanted him",
+     "value": "mid"
+    },
+    {
+     "name": "Shipping through regular mail",
+     "desc": "Nobody checks boxes labeled \"ceramic mugs\"",
+     "value": "mid"
+    },
+    {
+     "name": "Secret code for phone calls",
+     "desc": "Everyone says \"tamales\" and everyone gets it, cops included",
+     "value": "mid"
+    },
+    {
+     "name": "Three-pound gold chain",
+     "desc": "Heavy, but intimidating",
+     "value": "low"
+    },
+    {
+     "name": "Gold-plated pistol",
+     "desc": "You'll never fire it, but it slays on Instagram",
+     "value": "low"
+    },
+    {
+     "name": "Fleet of identical black SUVs",
+     "desc": "Zero discretion, maximum style",
+     "value": "low"
+    },
+    {
+     "name": "Rottweiler named Mr. Cuddles",
+     "desc": "A sweetheart with the family",
+     "value": "low"
+    },
+    {
+     "name": "Wide-brim hat",
+     "desc": "The dress code is not negotiable",
+     "value": "low"
+    },
+    {
+     "name": "Sunday rotisserie chicken",
+     "desc": "Troop morale through the roof",
+     "value": "low"
+    },
+    {
+     "name": "Group chat called \"Family Business\"",
+     "desc": "Full of skull stickers",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Survive the zombie apocalypse inside a Walmart",
+   "icon": "🧟",
+   "items": [
+    {
+     "name": "Keys to the gun counter",
+     "desc": "Shotguns, ammo and an employee discount",
+     "value": "high"
+    },
+    {
+     "name": "Armored forklift",
+     "desc": "Crushes zombies and clearance shelves alike",
+     "value": "high"
+    },
+    {
+     "name": "Generator in the freezer aisle",
+     "desc": "Power, AC and unlimited ice cream",
+     "value": "high"
+    },
+    {
+     "name": "Store manager with a black belt",
+     "desc": "Twenty years of handling customers worse than this",
+     "value": "high"
+    },
+    {
+     "name": "Helipad on the roof",
+     "desc": "Rescue has somewhere to land",
+     "value": "high"
+    },
+    {
+     "name": "Bite immunity",
+     "desc": "They bite you and it just itches a little",
+     "value": "high"
+    },
+    {
+     "name": "Entire beer aisle",
+     "desc": "The end of the world is not something you do sober",
+     "value": "mid"
+    },
+    {
+     "name": "Motorized shopping cart",
+     "desc": "Top speed between the aisles",
+     "value": "mid"
+    },
+    {
+     "name": "Retired security guard on the cameras",
+     "desc": "Ancient, but sees everything",
+     "value": "mid"
+    },
+    {
+     "name": "Pallets of toilet paper",
+     "desc": "Official currency of the new world order",
+     "value": "mid"
+    },
+    {
+     "name": "Store PA system",
+     "desc": "Lure zombies away with flash sale announcements",
+     "value": "mid"
+    },
+    {
+     "name": "Camping section",
+     "desc": "Tents, flashlights and survival knives",
+     "value": "mid"
+    },
+    {
+     "name": "Pharmacy in the back",
+     "desc": "Antibiotics, painkillers and something for the anxiety",
+     "value": "mid"
+    },
+    {
+     "name": "Lady who knows every aisle",
+     "desc": "Gets to any product in 30 seconds",
+     "value": "mid"
+    },
+    {
+     "name": "Autographed baseball bat",
+     "desc": "Signed by a legend, covered in zombie brains",
+     "value": "mid"
+    },
+    {
+     "name": "Roller skates from the toy aisle",
+     "desc": "Escape in style",
+     "value": "mid"
+    },
+    {
+     "name": "Store mascot costume",
+     "desc": "Zombies keep away out of secondhand embarrassment",
+     "value": "low"
+    },
+    {
+     "name": "Employee of the Month badge",
+     "desc": "Useless, but you wear it with pride",
+     "value": "low"
+    },
+    {
+     "name": "Free sausage samples",
+     "desc": "Protein is protein",
+     "value": "low"
+    },
+    {
+     "name": "Karaoke machine from electronics",
+     "desc": "For the long nights",
+     "value": "low"
+    },
+    {
+     "name": "Expired coupons",
+     "desc": "Kindling for the fire",
+     "value": "low"
+    },
+    {
+     "name": "Display massage chair",
+     "desc": "Unwind after a long day of killing",
+     "value": "low"
+    },
+    {
+     "name": "Kenny G on the store speakers",
+     "desc": "Calms the zombies, tortures the living",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Found your own island nation",
+   "icon": "🏝️",
+   "items": [
+    {
+     "name": "UN recognition",
+     "desc": "Officially a country, even with 12 citizens",
+     "value": "high"
+    },
+    {
+     "name": "Tax haven status",
+     "desc": "The world's billionaires park their money with you",
+     "value": "high"
+    },
+    {
+     "name": "Swiss mercenaries",
+     "desc": "Punctual, armed and carrying chocolate",
+     "value": "high"
+    },
+    {
+     "name": "Oil under the sand",
+     "desc": "Suddenly every superpower wants to be your friend",
+     "value": "high"
+    },
+    {
+     "name": "Constitution written just for you",
+     "desc": "Article 1: the president doesn't work Mondays",
+     "value": "high"
+    },
+    {
+     "name": "Dormant volcano with a hot spring spa",
+     "desc": "Luxury tourism with a hint of danger",
+     "value": "high"
+    },
+    {
+     "name": "National anthem that's a club banger",
+     "desc": "Plays in every bar in the Caribbean",
+     "value": "mid"
+    },
+    {
+     "name": "Flag with your face on it",
+     "desc": "Patriotism and ego on one rag",
+     "value": "mid"
+    },
+    {
+     "name": "Currency with your profile",
+     "desc": "Worth more than the dollar, for now",
+     "value": "mid"
+    },
+    {
+     "name": "Celebrity ambassador with a shady past",
+     "desc": "Gets you a meeting with anyone",
+     "value": "mid"
+    },
+    {
+     "name": "One-person Olympic team",
+     "desc": "Wins gold because nobody else entered the sport",
+     "value": "mid"
+    },
+    {
+     "name": "Golden visas for millionaires",
+     "desc": "Bought with a check and a smile",
+     "value": "mid"
+    },
+    {
+     "name": "One-runway airport",
+     "desc": "Tiny, but charges insane landing fees",
+     "value": "mid"
+    },
+    {
+     "name": "National lottery",
+     "desc": "The president always wins, what a coincidence",
+     "value": "mid"
+    },
+    {
+     "name": ".lol internet domain",
+     "desc": "Startups pay millions to use it",
+     "value": "mid"
+    },
+    {
+     "name": "Official nude beach",
+     "desc": "Tourism guaranteed all year round",
+     "value": "mid"
+    },
+    {
+     "name": "Bamboo presidential palace",
+     "desc": "Eco-friendly and comes with a hammock",
+     "value": "low"
+    },
+    {
+     "name": "Military parade with two tanks",
+     "desc": "One won't start, but it's impressive",
+     "value": "low"
+    },
+    {
+     "name": "National holiday on your birthday",
+     "desc": "The whole country parties for you",
+     "value": "low"
+    },
+    {
+     "name": "Collectible postage stamp",
+     "desc": "Collectors pay a fortune, well, three of them",
+     "value": "low"
+    },
+    {
+     "name": "National animal",
+     "desc": "A parrot that swears",
+     "value": "low"
+    },
+    {
+     "name": "National dish",
+     "desc": "Fried fish with rum, very patriotic",
+     "value": "low"
+    },
+    {
+     "name": "Medal of honor",
+     "desc": "You award it to yourself every year",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Build your supervillain lair",
+   "icon": "🌋",
+   "items": [
+    {
+     "name": "Active volcano with central air",
+     "desc": "Classic, imposing, lava views",
+     "value": "high"
+    },
+    {
+     "name": "Laser pointed at the Moon",
+     "desc": "Global blackmail with one button",
+     "value": "high"
+    },
+    {
+     "name": "Army of your clones",
+     "desc": "Obedient, hot and just as bitter as you",
+     "value": "high"
+    },
+    {
+     "name": "Hacker who controls the satellites",
+     "desc": "Shuts off a country's internet if they don't pay",
+     "value": "high"
+    },
+    {
+     "name": "Sharks with lasers on their heads",
+     "desc": "Promised in the 60s, finally delivered",
+     "value": "high"
+    },
+    {
+     "name": "Senator in your pocket",
+     "desc": "Kills any investigation into your volcano",
+     "value": "high"
+    },
+    {
+     "name": "White cat to stroke",
+     "desc": "Essential for threatening speeches",
+     "value": "mid"
+    },
+    {
+     "name": "Swiveling leather chair",
+     "desc": "For turning around slowly when the hero arrives",
+     "value": "mid"
+    },
+    {
+     "name": "Henchmen in matching jumpsuits",
+     "desc": "Loyal, disposable, with dental",
+     "value": "mid"
+    },
+    {
+     "name": "Trapdoor over a crocodile pit",
+     "desc": "For underperforming employees",
+     "value": "mid"
+    },
+    {
+     "name": "Rehearsed monologue",
+     "desc": "Distracts the hero for exactly as long as you need",
+     "value": "mid"
+    },
+    {
+     "name": "Skull-shaped island",
+     "desc": "Aesthetic is everything",
+     "value": "mid"
+    },
+    {
+     "name": "Mad scientist with a PhD",
+     "desc": "Invents anything you want except humility",
+     "value": "mid"
+    },
+    {
+     "name": "Escape slide",
+     "desc": "Straight to the submarine",
+     "value": "mid"
+    },
+    {
+     "name": "Casino on the ground floor",
+     "desc": "Funds evil and launders the money",
+     "value": "mid"
+    },
+    {
+     "name": "Self-destruct button",
+     "desc": "Escape and leave the hero with the countdown",
+     "value": "mid"
+    },
+    {
+     "name": "Lab coat with a cape",
+     "desc": "Dramatic and practical",
+     "value": "low"
+    },
+    {
+     "name": "Evil laugh lessons",
+     "desc": "From a veteran voice actor",
+     "value": "low"
+    },
+    {
+     "name": "World map with red pins",
+     "desc": "Looks very menacing",
+     "value": "low"
+    },
+    {
+     "name": "Bonsai tree",
+     "desc": "Even villains need inner peace",
+     "value": "low"
+    },
+    {
+     "name": "Pipe organ for background music",
+     "desc": "Sets the mood for every threat",
+     "value": "low"
+    },
+    {
+     "name": "Henchmen cafeteria",
+     "desc": "Bad coffee, but free",
+     "value": "low"
+    },
+    {
+     "name": "\"Supreme Leader\" nameplate",
+     "desc": "On your office door",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Plan the perfect revenge on your ex",
+   "icon": "💔",
+   "items": [
+    {
+     "name": "Their new partner adores you",
+     "desc": "Now you're best friends and you hear everything",
+     "value": "high"
+    },
+    {
+     "name": "Winning the lottery right now",
+     "desc": "And they see you on a yacht in every story",
+     "value": "high"
+    },
+    {
+     "name": "Movie-level glow-up",
+     "desc": "Gym, perfect skin and a stylist who hates them too",
+     "value": "high"
+    },
+    {
+     "name": "Date with their celebrity crush",
+     "desc": "Posted casually on a Tuesday",
+     "value": "high"
+    },
+    {
+     "name": "Lawyer who takes everything",
+     "desc": "Even the blender you gave them",
+     "value": "high"
+    },
+    {
+     "name": "Promotion at their dream job",
+     "desc": "Let them find out on LinkedIn",
+     "value": "high"
+    },
+    {
+     "name": "Their mom on your side",
+     "desc": "Still invites you to every birthday",
+     "value": "mid"
+    },
+    {
+     "name": "Access to their Netflix",
+     "desc": "Ruin their algorithm with foot documentaries",
+     "value": "mid"
+    },
+    {
+     "name": "Anonymous meme account",
+     "desc": "Viral subtweets, zero fingerprints",
+     "value": "mid"
+    },
+    {
+     "name": "Weird magazine subscriptions in their name",
+     "desc": "\"Feet Monthly\" arrives at their office",
+     "value": "mid"
+    },
+    {
+     "name": "Shrimp hidden in their curtain rods",
+     "desc": "The smell shows up in three weeks, nobody knows why",
+     "value": "mid"
+    },
+    {
+     "name": "DJ who plays \"your song\"",
+     "desc": "At every party they walk into",
+     "value": "mid"
+    },
+    {
+     "name": "Their pre-braces photos",
+     "desc": "You know when to drop them",
+     "value": "mid"
+    },
+    {
+     "name": "Mutual friends who pick you",
+     "desc": "You win the social divorce in a landslide",
+     "value": "mid"
+    },
+    {
+     "name": "Witchy best friend",
+     "desc": "Reads their tarot and it's only disasters",
+     "value": "mid"
+    },
+    {
+     "name": "Copy of their car keys",
+     "desc": "Move the seat back half an inch every day",
+     "value": "mid"
+    },
+    {
+     "name": "Breakup playlist",
+     "desc": "40 hours of Adele and Taylor Swift",
+     "value": "low"
+    },
+    {
+     "name": "Voodoo doll",
+     "desc": "It's a placebo, but it helps",
+     "value": "low"
+    },
+    {
+     "name": "Bag of their old clothes",
+     "desc": "Donated to someone on their block",
+     "value": "low"
+    },
+    {
+     "name": "Blocked on every platform",
+     "desc": "Elegant and silent",
+     "value": "low"
+    },
+    {
+     "name": "Gallon of ice cream",
+     "desc": "For the weak nights",
+     "value": "low"
+    },
+    {
+     "name": "One therapy session",
+     "desc": "Fixes nothing, gives you ideas",
+     "value": "low"
+    },
+    {
+     "name": "New perfume",
+     "desc": "So they can't even recognize your smell",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Write the most vindictive will",
+   "icon": "📜",
+   "items": [
+    {
+     "name": "Hidden fortune",
+     "desc": "30 million nobody knew you had",
+     "value": "high"
+    },
+    {
+     "name": "Lawyer with a flair for drama",
+     "desc": "Reads every clause with soap opera pauses",
+     "value": "high"
+    },
+    {
+     "name": "Posthumous video on a giant screen",
+     "desc": "Every family secret, in 4K",
+     "value": "high"
+    },
+    {
+     "name": "Inheritance with humiliating conditions",
+     "desc": "Your nephew gets paid only if he sings at his ex's wedding",
+     "value": "high"
+    },
+    {
+     "name": "Everything goes to the cat",
+     "desc": "And the cat has a lawyer",
+     "value": "high"
+    },
+    {
+     "name": "Surprise DNA test",
+     "desc": "Finally everyone learns whose kid is whose",
+     "value": "high"
+    },
+    {
+     "name": "Personal letters for each heir",
+     "desc": "All passive-aggressive, all read aloud",
+     "value": "mid"
+    },
+    {
+     "name": "Beach house for the nosy neighbor",
+     "desc": "So the family watches him vacation there forever",
+     "value": "mid"
+    },
+    {
+     "name": "Your debts go to your brother-in-law",
+     "desc": "He earned it",
+     "value": "mid"
+    },
+    {
+     "name": "Your diary, published",
+     "desc": "With names, dates and photos",
+     "value": "mid"
+    },
+    {
+     "name": "Unbribable executor",
+     "desc": "There's no getting to him",
+     "value": "mid"
+    },
+    {
+     "name": "Mandatory treasure hunt",
+     "desc": "They have to cross the city to collect",
+     "value": "mid"
+    },
+    {
+     "name": "No-fighting clause",
+     "desc": "Anyone who fights loses everything, and they will fight",
+     "value": "mid"
+    },
+    {
+     "name": "Statue of you in the yard",
+     "desc": "So they see you every morning",
+     "value": "mid"
+    },
+    {
+     "name": "Insanely expensive liquor collection",
+     "desc": "For the only one who visited you in the hospital",
+     "value": "mid"
+    },
+    {
+     "name": "Trust fund with an absurd date",
+     "desc": "They collect in 2077",
+     "value": "mid"
+    },
+    {
+     "name": "Embarrassing photos in envelopes",
+     "desc": "A little gift for each relative",
+     "value": "low"
+    },
+    {
+     "name": "Grudge-holding parrot",
+     "desc": "Repeats what you thought of each of them",
+     "value": "low"
+    },
+    {
+     "name": "Funeral blacklist",
+     "desc": "With detailed reasons",
+     "value": "low"
+    },
+    {
+     "name": "Letter to your secret lover",
+     "desc": "To be read aloud by your widow",
+     "value": "low"
+    },
+    {
+     "name": "Grandpa's pocket watch",
+     "desc": "Nobody wants it, everyone will fight over it",
+     "value": "low"
+    },
+    {
+     "name": "Secret family recipe",
+     "desc": "Left to the in-law nobody can stand",
+     "value": "low"
+    },
+    {
+     "name": "Ashes in a disco ball",
+     "desc": "So they dance with you one last time",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Have the ultimate midlife crisis",
+   "icon": "🏍️",
+   "items": [
+    {
+     "name": "Vintage Harley",
+     "desc": "Roars louder than your knees",
+     "value": "high"
+    },
+    {
+     "name": "Inheritance from an uncle you never met",
+     "desc": "Bankrolls the whole disaster",
+     "value": "high"
+    },
+    {
+     "name": "Epic resignation speech",
+     "desc": "Recorded and viral on LinkedIn",
+     "value": "high"
+    },
+    {
+     "name": "Hair transplant in Turkey",
+     "desc": "Rock star mane in two weeks",
+     "value": "high"
+    },
+    {
+     "name": "Reunion tour with your high school band",
+     "desc": "Finally playing a bar with an actual crowd",
+     "value": "high"
+    },
+    {
+     "name": "Your 25-year-old body for one year",
+     "desc": "Enjoy it, the lease doesn't renew",
+     "value": "high"
+    },
+    {
+     "name": "Red convertible",
+     "desc": "So people notice you from the next block",
+     "value": "mid"
+    },
+    {
+     "name": "Tribal arm tattoo",
+     "desc": "You'll regret it, but today it's yours",
+     "value": "mid"
+    },
+    {
+     "name": "Trip to Bali to find yourself",
+     "desc": "You find yourself drunk on a beach, which is something",
+     "value": "mid"
+    },
+    {
+     "name": "Merciless personal trainer",
+     "desc": "Abs in 90 days or your youth back",
+     "value": "mid"
+    },
+    {
+     "name": "Leather jacket",
+     "desc": "Ten years younger and eleven times dumber",
+     "value": "mid"
+    },
+    {
+     "name": "DJ course",
+     "desc": "Your debut is a wedding, still counts",
+     "value": "mid"
+    },
+    {
+     "name": "Diamond stud earring",
+     "desc": "The rebellion your dad never allowed",
+     "value": "mid"
+    },
+    {
+     "name": "Ex who regrets everything",
+     "desc": "Texts you right at your peak",
+     "value": "mid"
+    },
+    {
+     "name": "Electronic festival pass",
+     "desc": "Three days without sleep, just like 2004",
+     "value": "mid"
+    },
+    {
+     "name": "Discount Botox",
+     "desc": "Your forehead never moves again",
+     "value": "mid"
+    },
+    {
+     "name": "Aviator sunglasses",
+     "desc": "Vision and attitude",
+     "value": "low"
+    },
+    {
+     "name": "Celebrity cologne",
+     "desc": "Smells like youth and a mall",
+     "value": "low"
+    },
+    {
+     "name": "TikTok account",
+     "desc": "Dances that mortify your kids",
+     "value": "low"
+    },
+    {
+     "name": "Skate shoes",
+     "desc": "Even though you can't skate",
+     "value": "low"
+    },
+    {
+     "name": "Energy drinks",
+     "desc": "To stay awake until 11 p.m.",
+     "value": "low"
+    },
+    {
+     "name": "Gym membership",
+     "desc": "You'll go twice, like everybody",
+     "value": "low"
+    },
+    {
+     "name": "Home brewing kit",
+     "desc": "Your new personality",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Survive Thanksgiving with the family",
+   "icon": "🦃",
+   "items": [
+    {
+     "name": "Your cousin's pregnancy announcement",
+     "desc": "All eyes on her for the rest of the night",
+     "value": "high"
+    },
+    {
+     "name": "25-year-old bourbon hidden in the bathroom",
+     "desc": "Only you know where it is",
+     "value": "high"
+    },
+    {
+     "name": "Drunk uncle starting a political fight",
+     "desc": "Nobody asks about your life",
+     "value": "high"
+    },
+    {
+     "name": "New job with a huge salary",
+     "desc": "Perfect answer to \"so what are you doing with your life?\"",
+     "value": "high"
+    },
+    {
+     "name": "Hired fake partner",
+     "desc": "Gorgeous, polite, backstory rehearsed",
+     "value": "high"
+    },
+    {
+     "name": "Fake on-call shift at the hospital",
+     "desc": "You leave after pie with your dignity",
+     "value": "high"
+    },
+    {
+     "name": "Seat at the kids' table",
+     "desc": "Fewer questions, more dessert",
+     "value": "mid"
+    },
+    {
+     "name": "Invisible earbuds",
+     "desc": "Podcast on while Grandma shares her opinions",
+     "value": "mid"
+    },
+    {
+     "name": "Family dog",
+     "desc": "Unlimited excuse to go for a walk",
+     "value": "mid"
+    },
+    {
+     "name": "The perfect turkey recipe",
+     "desc": "You win over the judgy aunt",
+     "value": "mid"
+    },
+    {
+     "name": "Another relative's secret",
+     "desc": "Use only if attacked",
+     "value": "mid"
+    },
+    {
+     "name": "Monopoly on the table",
+     "desc": "Destroys families and changes the subject",
+     "value": "mid"
+    },
+    {
+     "name": "Bottomless spiked cider",
+     "desc": "Never runs out, never missing",
+     "value": "mid"
+    },
+    {
+     "name": "The perfect gift for your mother-in-law",
+     "desc": "Peace guaranteed until next year",
+     "value": "mid"
+    },
+    {
+     "name": "Cousin who's in on it",
+     "desc": "Invents an emergency when you give the signal",
+     "value": "mid"
+    },
+    {
+     "name": "Recliner in front of the football game",
+     "desc": "Best seat in the house",
+     "value": "mid"
+    },
+    {
+     "name": "Ugly holiday sweater",
+     "desc": "They mock you, but you're warm",
+     "value": "low"
+    },
+    {
+     "name": "Tupperware for leftovers",
+     "desc": "Food secured through December",
+     "value": "low"
+    },
+    {
+     "name": "Rehearsed grace",
+     "desc": "In case they make you say it",
+     "value": "low"
+    },
+    {
+     "name": "Fake phone call",
+     "desc": "For when you need a breather",
+     "value": "low"
+    },
+    {
+     "name": "Pumpkin pie",
+     "desc": "Stress food",
+     "value": "low"
+    },
+    {
+     "name": "Tissues for Grandma",
+     "desc": "She always cries during the toast",
+     "value": "low"
+    },
+    {
+     "name": "Stretchy pants",
+     "desc": "Total comfort for round two",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Break out of prison",
+   "icon": "🔓",
+   "items": [
+    {
+     "name": "Guard who's in love with you",
+     "desc": "Opens doors for a smile",
+     "value": "high"
+    },
+    {
+     "name": "Almost-finished tunnel",
+     "desc": "The last inmate dug everything but one yard",
+     "value": "high"
+    },
+    {
+     "name": "Original prison blueprints",
+     "desc": "You know every vent and blind spot",
+     "value": "high"
+    },
+    {
+     "name": "Helicopter with a trusted pilot",
+     "desc": "Lands in the yard at lunchtime",
+     "value": "high"
+    },
+    {
+     "name": "Engineer cellmate",
+     "desc": "Makes keys out of soap and spoons",
+     "value": "high"
+    },
+    {
+     "name": "Crooked lawyer",
+     "desc": "Gets you transferred on the exact day of the escape",
+     "value": "high"
+    },
+    {
+     "name": "Sharpened spoon",
+     "desc": "A classic that never fails",
+     "value": "mid"
+    },
+    {
+     "name": "Stolen guard uniform",
+     "desc": "Walk around and nobody asks",
+     "value": "mid"
+    },
+    {
+     "name": "Girlfriend who bakes cakes with files",
+     "desc": "Precision pastry",
+     "value": "mid"
+    },
+    {
+     "name": "Dummy in your bed",
+     "desc": "Made with your own hair, looks just like you asleep",
+     "value": "mid"
+    },
+    {
+     "name": "Cafeteria riot",
+     "desc": "Perfect distraction",
+     "value": "mid"
+    },
+    {
+     "name": "Hidden fake passport",
+     "desc": "New identity ready to go",
+     "value": "mid"
+    },
+    {
+     "name": "Getaway car",
+     "desc": "Engine running, full tank",
+     "value": "mid"
+    },
+    {
+     "name": "Map tattooed on your back",
+     "desc": "So you never forget it",
+     "value": "mid"
+    },
+    {
+     "name": "Friendship with the mob boss",
+     "desc": "Nobody messes with your plans",
+     "value": "mid"
+    },
+    {
+     "name": "Bribed guard dog",
+     "desc": "One hot dog and he's wagging",
+     "value": "mid"
+    },
+    {
+     "name": "Rita Hayworth poster",
+     "desc": "Covers the hole in the wall",
+     "value": "low"
+    },
+    {
+     "name": "Cigarettes to trade",
+     "desc": "Prison currency",
+     "value": "low"
+    },
+    {
+     "name": "Sketchbook",
+     "desc": "Plan without raising suspicion",
+     "value": "low"
+    },
+    {
+     "name": "Knotted bedsheets",
+     "desc": "Old but reliable",
+     "value": "low"
+    },
+    {
+     "name": "Bus schedule",
+     "desc": "Get around town without a car",
+     "value": "low"
+    },
+    {
+     "name": "Wig from the prison play",
+     "desc": "Improvised disguise",
+     "value": "low"
+    },
+    {
+     "name": "Harmonica",
+     "desc": "The guards can't hear the shovel over the music",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Rob a mobster's casino",
+   "icon": "🎰",
+   "items": [
+    {
+     "name": "Genius hacker",
+     "desc": "Controls the cameras from a Tamagotchi",
+     "value": "high"
+    },
+    {
+     "name": "Mentalist who hypnotizes the manager",
+     "desc": "He sings you the vault combination",
+     "value": "high"
+    },
+    {
+     "name": "Owner's identical twin",
+     "desc": "Walks in and asks for the safe like nothing",
+     "value": "high"
+    },
+    {
+     "name": "Brother-in-law who drives the armored truck",
+     "desc": "Leaves the door open for 10%",
+     "value": "high"
+    },
+    {
+     "name": "Portable EMP",
+     "desc": "Kills everything for exactly three minutes",
+     "value": "high"
+    },
+    {
+     "name": "Vault blueprints",
+     "desc": "Drawn by a bitter ex-employee",
+     "value": "high"
+    },
+    {
+     "name": "Circus contortionist",
+     "desc": "Fits through the air vents",
+     "value": "mid"
+    },
+    {
+     "name": "Undercover dancer",
+     "desc": "Distracts the guards with real talent",
+     "value": "mid"
+    },
+    {
+     "name": "Shaky explosives expert",
+     "desc": "When it's time to blow, he doesn't miss",
+     "value": "mid"
+    },
+    {
+     "name": "Laundry van",
+     "desc": "Nobody searches dirty sheets",
+     "value": "mid"
+    },
+    {
+     "name": "Bribed dealer",
+     "desc": "Spins the roulette your way in the meantime",
+     "value": "mid"
+    },
+    {
+     "name": "Twelve Elvis costumes",
+     "desc": "In Vegas, nobody suspects twelve Elvises",
+     "value": "mid"
+    },
+    {
+     "name": "Janitor cart with a false bottom",
+     "desc": "Roll out millions under the rags",
+     "value": "mid"
+    },
+    {
+     "name": "Mobster's mom's birthday party",
+     "desc": "Every guard is at the party",
+     "value": "mid"
+    },
+    {
+     "name": "Getaway driver who used to race NASCAR",
+     "desc": "Drives through the city like there's no traffic",
+     "value": "mid"
+    },
+    {
+     "name": "Instagram alibi",
+     "desc": "According to your posts, you're in Cancun",
+     "value": "mid"
+    },
+    {
+     "name": "Dark sunglasses",
+     "desc": "Essential for the look",
+     "value": "low"
+    },
+    {
+     "name": "Fake chips",
+     "desc": "Something to play while you wait",
+     "value": "low"
+    },
+    {
+     "name": "Toy walkie-talkies",
+     "desc": "But they work",
+     "value": "low"
+    },
+    {
+     "name": "Epic heist soundtrack",
+     "desc": "For the slow-motion walk",
+     "value": "low"
+    },
+    {
+     "name": "Tailored suit",
+     "desc": "Steal with class",
+     "value": "low"
+    },
+    {
+     "name": "Bag with a thousand pockets",
+     "desc": "For the stacks of cash",
+     "value": "low"
+    },
+    {
+     "name": "Champagne already ordered",
+     "desc": "Celebrating in advance",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Bribe your way into Heaven",
+   "icon": "👼",
+   "items": [
+    {
+     "name": "Saint Peter with gambling debts",
+     "desc": "Takes wire transfers, cash and casino chips",
+     "value": "high"
+    },
+    {
+     "name": "Hacker angel",
+     "desc": "Wipes your sin history, incognito tabs included",
+     "value": "high"
+    },
+    {
+     "name": "Recommendation letter from Mother Teresa",
+     "desc": "Signed and sealed",
+     "value": "high"
+    },
+    {
+     "name": "VIP back entrance",
+     "desc": "The line is for mortals",
+     "value": "high"
+    },
+    {
+     "name": "Undefeated celestial lawyer",
+     "desc": "Won Judas's case on appeal",
+     "value": "high"
+    },
+    {
+     "name": "Your saintly grandma as a witness",
+     "desc": "Swears you were an angel and nobody argues",
+     "value": "high"
+    },
+    {
+     "name": "Anonymous donation to the church",
+     "desc": "But not too anonymous",
+     "value": "mid"
+    },
+    {
+     "name": "Video of you helping an old lady",
+     "desc": "Edited with emotional music",
+     "value": "mid"
+    },
+    {
+     "name": "Fabricated miracle",
+     "desc": "Toast with your face on it that cries olive oil",
+     "value": "mid"
+    },
+    {
+     "name": "Hired angelic choir",
+     "desc": "Sings your achievements as you arrive",
+     "value": "mid"
+    },
+    {
+     "name": "Last-second confession",
+     "desc": "Literally the last one",
+     "value": "mid"
+    },
+    {
+     "name": "Televangelist on your side",
+     "desc": "Defends you on every broadcast",
+     "value": "mid"
+    },
+    {
+     "name": "Golden harp",
+     "desc": "You arrive already playing, very on brand",
+     "value": "mid"
+    },
+    {
+     "name": "Retroactive tithe",
+     "desc": "Thirty years paid at once, with interest",
+     "value": "mid"
+    },
+    {
+     "name": "Cousin who's a priest",
+     "desc": "Knows people up there",
+     "value": "mid"
+    },
+    {
+     "name": "Virgin Mary chest tattoo",
+     "desc": "Proof of faith on display",
+     "value": "mid"
+    },
+    {
+     "name": "Prop wings",
+     "desc": "Fit in from day one",
+     "value": "low"
+    },
+    {
+     "name": "LED halo",
+     "desc": "Energy-efficient and glowing",
+     "value": "low"
+    },
+    {
+     "name": "Holy water spray",
+     "desc": "Disinfects minor sins",
+     "value": "low"
+    },
+    {
+     "name": "Grandma's rosary",
+     "desc": "Sentimental value",
+     "value": "low"
+    },
+    {
+     "name": "Highlighted Bible",
+     "desc": "Looks like you read it",
+     "value": "low"
+    },
+    {
+     "name": "White sandals",
+     "desc": "Heavenly dress code",
+     "value": "low"
+    },
+    {
+     "name": "Selfie with the Pope",
+     "desc": "Connections are connections",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Win the presidency of a country you've never heard of",
+   "icon": "🗳️",
+   "items": [
+    {
+     "name": "Leaked scandal on your rival",
+     "desc": "Photos of him on a yacht with a drug lord, debate day",
+     "value": "high"
+    },
+    {
+     "name": "Bot army",
+     "desc": "National trending topic 24/7",
+     "value": "high"
+    },
+    {
+     "name": "Viral campaign dance",
+     "desc": "Win the youth vote without a single idea",
+     "value": "high"
+    },
+    {
+     "name": "Chart-topping rapper at your rallies",
+     "desc": "Every event is a free concert",
+     "value": "high"
+    },
+    {
+     "name": "Foreign superpower funding you",
+     "desc": "With strings nobody reads",
+     "value": "high"
+    },
+    {
+     "name": "Your brother-in-law counting the votes",
+     "desc": "Nothing to see here",
+     "value": "high"
+    },
+    {
+     "name": "Impossible promises",
+     "desc": "Subway to the Moon and free beer Fridays",
+     "value": "mid"
+    },
+    {
+     "name": "Image consultant",
+     "desc": "Shaves your mustache and gains you five points",
+     "value": "mid"
+    },
+    {
+     "name": "Baby to kiss at every event",
+     "desc": "Rented, but very photogenic",
+     "value": "mid"
+    },
+    {
+     "name": "Catchy slogan",
+     "desc": "\"Now it's my turn\"",
+     "value": "mid"
+    },
+    {
+     "name": "Earpiece during the debate",
+     "desc": "You answer things you don't understand",
+     "value": "mid"
+    },
+    {
+     "name": "Friendly pollster",
+     "desc": "You're always in the lead",
+     "value": "mid"
+    },
+    {
+     "name": "Grandma crying in your ad",
+     "desc": "Half the nation cries with her",
+     "value": "mid"
+    },
+    {
+     "name": "Powerful union",
+     "desc": "Votes as a bloc if you promise them vacation",
+     "value": "mid"
+    },
+    {
+     "name": "Heroic fake biography",
+     "desc": "Says you saved a dog from a fire",
+     "value": "mid"
+    },
+    {
+     "name": "Rival shows up hungover to the debate",
+     "desc": "Talks about his ex on live TV",
+     "value": "mid"
+    },
+    {
+     "name": "Hat with your slogan",
+     "desc": "Covers the bald spot",
+     "value": "low"
+    },
+    {
+     "name": "Campaign jingle",
+     "desc": "You hate it, but it sticks",
+     "value": "low"
+    },
+    {
+     "name": "Photo in a traditional hat",
+     "desc": "To connect with the provinces",
+     "value": "low"
+    },
+    {
+     "name": "Speech written by ChatGPT",
+     "desc": "Correct, boring, good enough",
+     "value": "low"
+    },
+    {
+     "name": "Car caravan with balloons",
+     "desc": "Noise and presence",
+     "value": "low"
+    },
+    {
+     "name": "Lunch at the market",
+     "desc": "You eat with the people, at least once",
+     "value": "low"
+    },
+    {
+     "name": "Toothpaste-commercial smile",
+     "desc": "Practiced in the mirror",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Get abducted and become the aliens' supreme leader",
+   "icon": "👽",
+   "items": [
+    {
+     "name": "Mind-control ray",
+     "desc": "The grays obey you like puppies",
+     "value": "high"
+    },
+    {
+     "name": "Mothership",
+     "desc": "Your own flying empire",
+     "value": "high"
+    },
+    {
+     "name": "Alien prophecy",
+     "desc": "\"The chosen one shall come bearing Doritos,\" and you did",
+     "value": "high"
+    },
+    {
+     "name": "Universal translator",
+     "desc": "You speak their language and get their jokes",
+     "value": "high"
+    },
+    {
+     "name": "Probe immunity",
+     "desc": "Nobody's examining you from behind",
+     "value": "high"
+    },
+    {
+     "name": "Elvis, who lives on the ship",
+     "desc": "Introduces you to the bosses",
+     "value": "high"
+    },
+    {
+     "name": "Bottomless bag of Doritos",
+     "desc": "To them, pure gold",
+     "value": "mid"
+    },
+    {
+     "name": "Skintight silver suit",
+     "desc": "You blend right in",
+     "value": "mid"
+    },
+    {
+     "name": "Alien pet",
+     "desc": "Small, green and slimy, but loyal",
+     "value": "mid"
+    },
+    {
+     "name": "Video of your dance moves",
+     "desc": "They see you as a deity",
+     "value": "mid"
+    },
+    {
+     "name": "80s playlist",
+     "desc": "Music that drives them wild",
+     "value": "mid"
+    },
+    {
+     "name": "Manual for ruling galaxies",
+     "desc": "Written by the last human leader",
+     "value": "mid"
+    },
+    {
+     "name": "Pocket laser gun",
+     "desc": "Deterrent and fun",
+     "value": "mid"
+    },
+    {
+     "name": "Alliance with the lizard people",
+     "desc": "They already run Earth, according to your uncle",
+     "value": "mid"
+    },
+    {
+     "name": "Labeled control panel",
+     "desc": "Someone wrote the buttons in English",
+     "value": "mid"
+    },
+    {
+     "name": "Hangar full of abducted cows",
+     "desc": "BBQ for the whole crew",
+     "value": "mid"
+    },
+    {
+     "name": "Tinfoil hat",
+     "desc": "Doesn't work, looks cool",
+     "value": "low"
+    },
+    {
+     "name": "Oxygen pills",
+     "desc": "So you don't pass out mid-speech",
+     "value": "low"
+    },
+    {
+     "name": "E.T. plush toy",
+     "desc": "Makes them cry with nostalgia",
+     "value": "low"
+    },
+    {
+     "name": "Diplomatic hug",
+     "desc": "Works on three out of seven species",
+     "value": "low"
+    },
+    {
+     "name": "Book of human jokes",
+     "desc": "A couple of them land",
+     "value": "low"
+    },
+    {
+     "name": "Photo at Area 51",
+     "desc": "For the résumé",
+     "value": "low"
+    },
+    {
+     "name": "Earth beer",
+     "desc": "One sip and they're wasted",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Survive a dinosaur park while hungover",
+   "icon": "🦖",
+   "items": [
+    {
+     "name": "Jeep with a full tank",
+     "desc": "Keys in the ignition, by some miracle",
+     "value": "high"
+    },
+    {
+     "name": "T. Rex scent spray",
+     "desc": "Raptors flee thinking you're the boss",
+     "value": "high"
+    },
+    {
+     "name": "Domesticated velociraptor",
+     "desc": "Loyal, fast and resentful of everyone else",
+     "value": "high"
+    },
+    {
+     "name": "Bunker with a couch and electrolytes",
+     "desc": "Water, shade and sports drinks",
+     "value": "high"
+    },
+    {
+     "name": "Raptor whisperer",
+     "desc": "Holds out his hand and they obey",
+     "value": "high"
+    },
+    {
+     "name": "Miracle hangover cure",
+     "desc": "Good as new in ten seconds",
+     "value": "high"
+    },
+    {
+     "name": "Emergency flare",
+     "desc": "Distracts the T. Rex for a full minute",
+     "value": "mid"
+    },
+    {
+     "name": "Pitch-black sunglasses",
+     "desc": "Against the sun and last night's shame",
+     "value": "mid"
+    },
+    {
+     "name": "800 mg ibuprofen",
+     "desc": "For the headache and the fear",
+     "value": "mid"
+    },
+    {
+     "name": "Tranquilizer dart gun",
+     "desc": "For a dinosaur or for you",
+     "value": "mid"
+    },
+    {
+     "name": "Park map",
+     "desc": "Exit circled in Sharpie",
+     "value": "mid"
+    },
+    {
+     "name": "Radio to the control room",
+     "desc": "Someone guides you through the halls",
+     "value": "mid"
+    },
+    {
+     "name": "Five-gallon water jug",
+     "desc": "Survival hydration",
+     "value": "mid"
+    },
+    {
+     "name": "River raft",
+     "desc": "A calm escape among Jurassic crocodiles",
+     "value": "mid"
+    },
+    {
+     "name": "Goat leg",
+     "desc": "Throw it and run",
+     "value": "mid"
+    },
+    {
+     "name": "Eagle eyes",
+     "desc": "You spot the raptors before they spot you",
+     "value": "mid"
+    },
+    {
+     "name": "Safari hat",
+     "desc": "Protects you from the sun and the pterodactyls",
+     "value": "low"
+    },
+    {
+     "name": "Banana bread",
+     "desc": "Emergency breakfast",
+     "value": "low"
+    },
+    {
+     "name": "Memories of last night",
+     "desc": "Useless, but funny",
+     "value": "low"
+    },
+    {
+     "name": "Flashlight with dying batteries",
+     "desc": "Some light beats no light",
+     "value": "low"
+    },
+    {
+     "name": "Protein bar",
+     "desc": "Energy for running",
+     "value": "low"
+    },
+    {
+     "name": "Dinosaur egg",
+     "desc": "Sell it on eBay",
+     "value": "low"
+    },
+    {
+     "name": "Selfie with a brachiosaurus",
+     "desc": "Cutest thing you'll see all day",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Be the biggest party vampire in eternity",
+   "icon": "🧛",
+   "items": [
+    {
+     "name": "Sun immunity",
+     "desc": "Beach party at high noon",
+     "value": "high"
+    },
+    {
+     "name": "Transylvanian castle with a nightclub",
+     "desc": "600 years of parties under one roof",
+     "value": "high"
+    },
+    {
+     "name": "Blood bank with an open bar",
+     "desc": "O negative, shaken not stirred",
+     "value": "high"
+    },
+    {
+     "name": "Hypnotic stare",
+     "desc": "Nobody resists you",
+     "value": "high"
+    },
+    {
+     "name": "Dracula as your best friend",
+     "desc": "Introduces you to the night's elite",
+     "value": "high"
+    },
+    {
+     "name": "A reflection in the mirror",
+     "desc": "You finally show up in photos and stories",
+     "value": "high"
+    },
+    {
+     "name": "Coffin with a memory foam mattress",
+     "desc": "Sleep like an undead baby",
+     "value": "mid"
+    },
+    {
+     "name": "Velvet cape",
+     "desc": "Dramatic and elegant",
+     "value": "mid"
+    },
+    {
+     "name": "Whitened fangs",
+     "desc": "A perfect smile for eternity",
+     "value": "mid"
+    },
+    {
+     "name": "Garlic tolerance",
+     "desc": "Eat pizza without fear",
+     "value": "mid"
+    },
+    {
+     "name": "VIP club pass since 1700",
+     "desc": "Nobody cards you",
+     "value": "mid"
+    },
+    {
+     "name": "Hunchbacked butler",
+     "desc": "Three hundred years of pouring drinks",
+     "value": "mid"
+    },
+    {
+     "name": "Goth rock band",
+     "desc": "Live music every night",
+     "value": "mid"
+    },
+    {
+     "name": "Security bats",
+     "desc": "They warn you when a hunter's coming",
+     "value": "mid"
+    },
+    {
+     "name": "Las Vegas penthouse",
+     "desc": "The city where nobody sleeps",
+     "value": "mid"
+    },
+    {
+     "name": "Lestat's ex",
+     "desc": "Knows every secret of the night",
+     "value": "mid"
+    },
+    {
+     "name": "Silk robe",
+     "desc": "For receiving guests",
+     "value": "low"
+    },
+    {
+     "name": "Crystal goblet",
+     "desc": "For formal blood",
+     "value": "low"
+    },
+    {
+     "name": "Rose perfume",
+     "desc": "Covers the grave smell",
+     "value": "low"
+    },
+    {
+     "name": "Black eyeliner",
+     "desc": "Dramatic eyes forever",
+     "value": "low"
+    },
+    {
+     "name": "Pet bat",
+     "desc": "Hangs from the chandelier",
+     "value": "low"
+    },
+    {
+     "name": "Black candles",
+     "desc": "Goth lighting",
+     "value": "low"
+    },
+    {
+     "name": "500-year-old diary",
+     "desc": "Gossip since the Middle Ages",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Get a seat on the Titanic's last lifeboat",
+   "icon": "🚢",
+   "items": [
+    {
+     "name": "Dress and wig",
+     "desc": "Women and children first, you decide who you are today",
+     "value": "high"
+    },
+    {
+     "name": "First-class ticket",
+     "desc": "The lifeboats are for the rich",
+     "value": "high"
+    },
+    {
+     "name": "Captain who owes you money",
+     "desc": "Puts you on first",
+     "value": "high"
+    },
+    {
+     "name": "Floating door for one",
+     "desc": "And it's not for Jack",
+     "value": "high"
+    },
+    {
+     "name": "Swim like Michael Phelps",
+     "desc": "The freezing water doesn't scare you",
+     "value": "high"
+    },
+    {
+     "name": "Flare and whistle",
+     "desc": "The rescue ship finds you first",
+     "value": "high"
+    },
+    {
+     "name": "Life jacket in your size",
+     "desc": "Comfortable and fully inflated",
+     "value": "mid"
+    },
+    {
+     "name": "Fur coat",
+     "desc": "For the North Atlantic chill",
+     "value": "mid"
+    },
+    {
+     "name": "Diamond necklace",
+     "desc": "The Heart of the Ocean buys any seat",
+     "value": "mid"
+    },
+    {
+     "name": "Bottle of whiskey",
+     "desc": "Keeps you warm mid-tragedy",
+     "value": "mid"
+    },
+    {
+     "name": "Ship map",
+     "desc": "You know the shortest way to the deck",
+     "value": "mid"
+    },
+    {
+     "name": "Borrowed baby",
+     "desc": "Top priority for the lifeboats",
+     "value": "mid"
+    },
+    {
+     "name": "Sailor friend",
+     "desc": "Knows where the hidden lifeboat is",
+     "value": "mid"
+    },
+    {
+     "name": "Fake name on the first-class list",
+     "desc": "You sneak in with confidence",
+     "value": "mid"
+    },
+    {
+     "name": "Rower's arms",
+     "desc": "First to reach the rescue",
+     "value": "mid"
+    },
+    {
+     "name": "Band that keeps playing",
+     "desc": "At least you sink with music",
+     "value": "mid"
+    },
+    {
+     "name": "Fancy hat",
+     "desc": "You look divine in a tragedy",
+     "value": "low"
+    },
+    {
+     "name": "Leather gloves",
+     "desc": "Keep out the cold",
+     "value": "low"
+    },
+    {
+     "name": "Personal diary",
+     "desc": "Write your shipwreck memoir",
+     "value": "low"
+    },
+    {
+     "name": "Thermos of hot tea",
+     "desc": "For the wait in the boat",
+     "value": "low"
+    },
+    {
+     "name": "Toy whistle",
+     "desc": "Noise so they find you",
+     "value": "low"
+    },
+    {
+     "name": "Kate Winslet poster",
+     "desc": "Pure inspiration",
+     "value": "low"
+    },
+    {
+     "name": "Floating cutting board",
+     "desc": "Better than nothing",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Hide a body before your in-laws show up",
+   "icon": "🧹",
+   "items": [
+    {
+     "name": "Hungry pigs in the backyard",
+     "desc": "They don't ask questions, they just eat",
+     "value": "high"
+    },
+    {
+     "name": "Friend who's a medical examiner",
+     "desc": "Knows exactly what not to do",
+     "value": "high"
+    },
+    {
+     "name": "Giant chest freezer",
+     "desc": "Fits a whole one with room left for ice cream",
+     "value": "high"
+    },
+    {
+     "name": "Wet concrete in the yard",
+     "desc": "The new patio was scheduled for today anyway",
+     "value": "high"
+    },
+    {
+     "name": "Deaf, nearsighted neighbor",
+     "desc": "The most useless witness alive",
+     "value": "high"
+    },
+    {
+     "name": "Concert alibi",
+     "desc": "Your ticket got scanned and your cousin wore your clothes",
+     "value": "high"
+    },
+    {
+     "name": "Huge Persian rug",
+     "desc": "Wraps and decorates",
+     "value": "mid"
+    },
+    {
+     "name": "Gallon of industrial bleach",
+     "desc": "Erases evidence and wine stains",
+     "value": "mid"
+    },
+    {
+     "name": "Fourteen seasons of CSI",
+     "desc": "You know everything to avoid",
+     "value": "mid"
+    },
+    {
+     "name": "Boat and cinder blocks",
+     "desc": "The lake is ten minutes away",
+     "value": "mid"
+    },
+    {
+     "name": "Chicken in the oven",
+     "desc": "Covers any other smell",
+     "value": "mid"
+    },
+    {
+     "name": "Giant rolling suitcase",
+     "desc": "Looks like a trip, not a crime",
+     "value": "mid"
+    },
+    {
+     "name": "Speaker at full volume",
+     "desc": "Covers suspicious noises",
+     "value": "mid"
+    },
+    {
+     "name": "Professional garden shovel",
+     "desc": "Cuts through roots and suspicion",
+     "value": "mid"
+    },
+    {
+     "name": "Cousin who never asks questions",
+     "desc": "Shows up with gloves, leaves without a word",
+     "value": "mid"
+    },
+    {
+     "name": "Tropical storm",
+     "desc": "Washes away footprints and keeps the nosy indoors",
+     "value": "mid"
+    },
+    {
+     "name": "Lavender candles",
+     "desc": "For the smell and the guilt",
+     "value": "low"
+    },
+    {
+     "name": "Latex gloves",
+     "desc": "Kitchen and crime essentials",
+     "value": "low"
+    },
+    {
+     "name": "Contractor trash bags",
+     "desc": "They hold anything",
+     "value": "low"
+    },
+    {
+     "name": "Butcher's apron",
+     "desc": "Explains any stain",
+     "value": "low"
+    },
+    {
+     "name": "Snacks for the in-laws",
+     "desc": "Keeps them away from the garage",
+     "value": "low"
+    },
+    {
+     "name": "Hungry dog",
+     "desc": "Helps with the small details",
+     "value": "low"
+    },
+    {
+     "name": "Innocent face",
+     "desc": "Practiced in the mirror",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Wake up in Vegas with a tiger and make it to your wedding",
+   "icon": "🐯",
+   "items": [
+    {
+     "name": "Full video of last night",
+     "desc": "Someone filmed everything and backed it up to the cloud",
+     "value": "high"
+    },
+    {
+     "name": "Friend who didn't drink",
+     "desc": "Remembers every detail and has the keys",
+     "value": "high"
+    },
+    {
+     "name": "Mike Tyson in a good mood",
+     "desc": "Gets his tiger back and gives you a ride",
+     "value": "high"
+    },
+    {
+     "name": "Sheikh you met at the bar",
+     "desc": "Owes you one and his jet leaves when you say so",
+     "value": "high"
+    },
+    {
+     "name": "Fiancée who knows nothing",
+     "desc": "And never will",
+     "value": "high"
+    },
+    {
+     "name": "Miracle hangover cure",
+     "desc": "Photo-ready in five minutes",
+     "value": "high"
+    },
+    {
+     "name": "Elvis chapel certificate",
+     "desc": "Now you know who you married last night",
+     "value": "mid"
+    },
+    {
+     "name": "Hot streak at roulette",
+     "desc": "You won 80 grand before blacking out",
+     "value": "mid"
+    },
+    {
+     "name": "Tux in the trunk",
+     "desc": "Wrinkled, but yours",
+     "value": "mid"
+    },
+    {
+     "name": "Gossipy limo driver",
+     "desc": "Tells you where you were and with whom",
+     "value": "mid"
+    },
+    {
+     "name": "Front desk clerk with camera access",
+     "desc": "Hands over the footage for a tip",
+     "value": "mid"
+    },
+    {
+     "name": "Map of the Strip in your handwriting",
+     "desc": "Written at 4 a.m. in lipstick",
+     "value": "mid"
+    },
+    {
+     "name": "Cop who likes you",
+     "desc": "Doesn't ask, lets you go",
+     "value": "mid"
+    },
+    {
+     "name": "24-hour dentist",
+     "desc": "Glues back the tooth you lost",
+     "value": "mid"
+    },
+    {
+     "name": "Stripper who looked after you all night",
+     "desc": "Has your wallet and your dignity, both intact",
+     "value": "mid"
+    },
+    {
+     "name": "Evil twin to blame",
+     "desc": "Very convenient",
+     "value": "mid"
+    },
+    {
+     "name": "Huge sunglasses",
+     "desc": "For the shame and the desert glare",
+     "value": "low"
+    },
+    {
+     "name": "Ibuprofen in your pocket",
+     "desc": "Bless it",
+     "value": "low"
+    },
+    {
+     "name": "Blue Gatorade",
+     "desc": "Emergency hydration",
+     "value": "low"
+    },
+    {
+     "name": "Tattoo that turned out to be henna",
+     "desc": "Gone in two weeks",
+     "value": "low"
+    },
+    {
+     "name": "Hotel robe",
+     "desc": "Some dignity",
+     "value": "low"
+    },
+    {
+     "name": "Breakfast buffet",
+     "desc": "Recover one egg at a time",
+     "value": "low"
+    },
+    {
+     "name": "Cowboy hat",
+     "desc": "Nobody recognizes you in the photos",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Be the guest of honor at a Roman orgy",
+   "icon": "🏛️",
+   "items": [
+    {
+     "name": "Personal invite from Caligula",
+     "desc": "Skip the line, best couch in the house",
+     "value": "high"
+    },
+    {
+     "name": "Gladiator stamina",
+     "desc": "Three days of partying, no little blue pills",
+     "value": "high"
+    },
+    {
+     "name": "Private vomitorium",
+     "desc": "Eat, empty, repeat",
+     "value": "high"
+    },
+    {
+     "name": "The empress as your friend",
+     "desc": "Seats you next to her and introduces you to everyone",
+     "value": "high"
+    },
+    {
+     "name": "Wine of Bacchus",
+     "desc": "No hangover, no guilt",
+     "value": "high"
+    },
+    {
+     "name": "See-through silk toga",
+     "desc": "Subtle, but not really",
+     "value": "high"
+    },
+    {
+     "name": "Slave fanning you",
+     "desc": "Cool all night",
+     "value": "mid"
+    },
+    {
+     "name": "Grapes peeled one by one",
+     "desc": "The luxury of luxuries",
+     "value": "mid"
+    },
+    {
+     "name": "Egyptian masseur",
+     "desc": "Golden hands and oils of dubious origin",
+     "value": "mid"
+    },
+    {
+     "name": "Donkey milk bath",
+     "desc": "Cleopatra swore by it",
+     "value": "mid"
+    },
+    {
+     "name": "Silk lounging couch",
+     "desc": "Eat lying down like the elite",
+     "value": "mid"
+    },
+    {
+     "name": "Senator who owes you favors",
+     "desc": "Gets you anything you want afterward",
+     "value": "mid"
+    },
+    {
+     "name": "Laurel crown",
+     "desc": "Instant status",
+     "value": "mid"
+    },
+    {
+     "name": "Babylonian dancers",
+     "desc": "Best in the empire",
+     "value": "mid"
+    },
+    {
+     "name": "Oracle's aphrodisiac",
+     "desc": "Tastes like fish, works like Viagra",
+     "value": "mid"
+    },
+    {
+     "name": "Private thermal bath",
+     "desc": "A 2,000-year-old hot tub",
+     "value": "mid"
+    },
+    {
+     "name": "Leather sandals",
+     "desc": "Comfy on marble",
+     "value": "low"
+    },
+    {
+     "name": "Sponge on a stick",
+     "desc": "You know what they used it for",
+     "value": "low"
+    },
+    {
+     "name": "Roast peacock",
+     "desc": "Prettier than it is tasty",
+     "value": "low"
+    },
+    {
+     "name": "Fermented fish sauce",
+     "desc": "They loved it, you might not",
+     "value": "low"
+    },
+    {
+     "name": "Marble bust of yourself",
+     "desc": "Modest décor",
+     "value": "low"
+    },
+    {
+     "name": "Perfumed oil lamp",
+     "desc": "Intimate lighting",
+     "value": "low"
+    },
+    {
+     "name": "Gold goblet with your name",
+     "desc": "So nobody steals it",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Conquer the Middle Ages with what's in your pockets",
+   "icon": "⏳",
+   "items": [
+    {
+     "name": "Lighter",
+     "desc": "You're a sorcerer now",
+     "value": "high"
+    },
+    {
+     "name": "Box of antibiotics",
+     "desc": "Cure the plague and get sainted",
+     "value": "high"
+    },
+    {
+     "name": "High school chemistry textbook",
+     "desc": "Gunpowder within a week",
+     "value": "high"
+    },
+    {
+     "name": "Phone with a solar charger",
+     "desc": "Music, photos and a flashlight that paralyzes armies",
+     "value": "high"
+    },
+    {
+     "name": "Downloaded Wikipedia",
+     "desc": "You know who wins every battle and when every king falls",
+     "value": "high"
+    },
+    {
+     "name": "Hand sanitizer",
+     "desc": "Everyone's dying and you just wash your hands",
+     "value": "high"
+    },
+    {
+     "name": "Toothpaste",
+     "desc": "The only decent breath in the kingdom",
+     "value": "mid"
+    },
+    {
+     "name": "Swiss Army knife",
+     "desc": "A magical 15-function artifact",
+     "value": "mid"
+    },
+    {
+     "name": "Compass",
+     "desc": "Discover continents before anyone else",
+     "value": "mid"
+    },
+    {
+     "name": "Sunglasses",
+     "desc": "They think you're a prophet",
+     "value": "mid"
+    },
+    {
+     "name": "Cologne",
+     "desc": "Nobles fall for you by smell alone",
+     "value": "mid"
+    },
+    {
+     "name": "Modern world map",
+     "desc": "You know lands they don't even suspect exist",
+     "value": "mid"
+    },
+    {
+     "name": "Wristwatch",
+     "desc": "Always on time for the coup",
+     "value": "mid"
+    },
+    {
+     "name": "Condoms",
+     "desc": "Avoid surprise heirs and syphilis",
+     "value": "mid"
+    },
+    {
+     "name": "Cold can of beer",
+     "desc": "Liquid witchcraft",
+     "value": "mid"
+    },
+    {
+     "name": "Toilet paper",
+     "desc": "A luxury beyond the dreams of kings",
+     "value": "mid"
+    },
+    {
+     "name": "Gum",
+     "desc": "Something weird to chew",
+     "value": "low"
+    },
+    {
+     "name": "Ballpoint pen",
+     "desc": "Write without a quill",
+     "value": "low"
+    },
+    {
+     "name": "Baseball cap",
+     "desc": "Fashion from the future",
+     "value": "low"
+    },
+    {
+     "name": "House keys",
+     "desc": "Useless, but shiny",
+     "value": "low"
+    },
+    {
+     "name": "Band-Aids",
+     "desc": "Small wounds, big miracles",
+     "value": "low"
+    },
+    {
+     "name": "Credit card",
+     "desc": "Plastic from another world",
+     "value": "low"
+    },
+    {
+     "name": "Clean socks",
+     "desc": "The king is jealous",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Win custody of the dog in the divorce",
+   "icon": "🐶",
+   "items": [
+    {
+     "name": "The dog prefers you",
+     "desc": "Runs to you in the middle of the hearing",
+     "value": "high"
+    },
+    {
+     "name": "Dog-obsessed judge",
+     "desc": "Who hates your ex for personal reasons",
+     "value": "high"
+    },
+    {
+     "name": "Photos of your ex feeding it cat food",
+     "desc": "Undeniable proof of neglect",
+     "value": "high"
+    },
+    {
+     "name": "Viral video of you with the dog",
+     "desc": "Three million people on your side",
+     "value": "high"
+    },
+    {
+     "name": "House with a huge yard",
+     "desc": "The dog votes for you with its tail",
+     "value": "high"
+    },
+    {
+     "name": "Ex with a newly discovered allergy",
+     "desc": "Such a shame, truly",
+     "value": "high"
+    },
+    {
+     "name": "Pet custody lawyer",
+     "desc": "Won custody of a drug lord's parrot",
+     "value": "mid"
+    },
+    {
+     "name": "Vet as a witness",
+     "desc": "Testifies that you paid for everything",
+     "value": "mid"
+    },
+    {
+     "name": "Every vaccine receipt",
+     "desc": "You kept them, your ex doesn't know where they are",
+     "value": "mid"
+    },
+    {
+     "name": "The dog's favorite toy",
+     "desc": "You have it and you're not giving it back",
+     "value": "mid"
+    },
+    {
+     "name": "Dog trainer",
+     "desc": "Taught it to growl at your ex",
+     "value": "mid"
+    },
+    {
+     "name": "Pet psychologist",
+     "desc": "Says your ex gives it anxiety",
+     "value": "mid"
+    },
+    {
+     "name": "Nosy neighbor as a witness",
+     "desc": "Saw everything, and invents the rest",
+     "value": "mid"
+    },
+    {
+     "name": "Dog's passport in your name",
+     "desc": "You filed it before everything blew up",
+     "value": "mid"
+    },
+    {
+     "name": "Ex's new partner hates dogs",
+     "desc": "Your best argument",
+     "value": "mid"
+    },
+    {
+     "name": "Professional dog walker",
+     "desc": "Proof you care about its well-being",
+     "value": "mid"
+    },
+    {
+     "name": "Photos from its first birthday",
+     "desc": "Party hat and cake",
+     "value": "low"
+    },
+    {
+     "name": "Treats in your pocket",
+     "desc": "Loyalty on a budget",
+     "value": "low"
+    },
+    {
+     "name": "Orthopedic dog bed",
+     "desc": "Luxury comfort",
+     "value": "low"
+    },
+    {
+     "name": "Sweater you knitted",
+     "desc": "Love in every stitch",
+     "value": "low"
+    },
+    {
+     "name": "Card signed with its paw",
+     "desc": "Emotional damage",
+     "value": "low"
+    },
+    {
+     "name": "Automatic feeder",
+     "desc": "The technology of love",
+     "value": "low"
+    },
+    {
+     "name": "The dog's Instagram",
+     "desc": "300 followers and your ex isn't one",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Get fired with the biggest severance ever",
+   "icon": "🏢",
+   "items": [
+    {
+     "name": "Ironclad contract",
+     "desc": "Signed by a manager who no longer exists",
+     "value": "high"
+    },
+    {
+     "name": "Recording of your boss saying awful things",
+     "desc": "You know what to do with it",
+     "value": "high"
+    },
+    {
+     "name": "Shark employment lawyer",
+     "desc": "Hasn't lost a case in 20 years",
+     "value": "high"
+    },
+    {
+     "name": "25 years of seniority",
+     "desc": "Every year adds a month's pay",
+     "value": "high"
+    },
+    {
+     "name": "Workplace accident with witnesses",
+     "desc": "You slipped on the boss's coffee",
+     "value": "high"
+    },
+    {
+     "name": "Email HR should never have sent",
+     "desc": "Admits everything in writing",
+     "value": "high"
+    },
+    {
+     "name": "Doctor's note for stress",
+     "desc": "From a very understanding psychiatrist",
+     "value": "mid"
+    },
+    {
+     "name": "System passwords",
+     "desc": "Only you know them, and you forget easily",
+     "value": "mid"
+    },
+    {
+     "name": "Coworkers who'll testify",
+     "desc": "They hate the same boss",
+     "value": "mid"
+    },
+    {
+     "name": "Overtime log",
+     "desc": "Ten years unpaid, with photos",
+     "value": "mid"
+    },
+    {
+     "name": "2019 bonus they never paid",
+     "desc": "With interest",
+     "value": "mid"
+    },
+    {
+     "name": "Tough union",
+     "desc": "Shuts the company down for you",
+     "value": "mid"
+    },
+    {
+     "name": "Journalist friend",
+     "desc": "The threat of the news scares them",
+     "value": "mid"
+    },
+    {
+     "name": "The owner's secret affair",
+     "desc": "Only you know, for now",
+     "value": "mid"
+    },
+    {
+     "name": "Remote work from the beach",
+     "desc": "Paid while you wait to be fired",
+     "value": "mid"
+    },
+    {
+     "name": "Big client who follows you anywhere",
+     "desc": "They pay you not to take him",
+     "value": "mid"
+    },
+    {
+     "name": "Company mug",
+     "desc": "Souvenir of a lost decade",
+     "value": "low"
+    },
+    {
+     "name": "Desk plant",
+     "desc": "You leave with dignity",
+     "value": "low"
+    },
+    {
+     "name": "Ergonomic chair",
+     "desc": "They let you keep it if you leave now",
+     "value": "low"
+    },
+    {
+     "name": "Red stapler",
+     "desc": "Always yours",
+     "value": "low"
+    },
+    {
+     "name": "Farewell wine",
+     "desc": "Cheap, but you drink it",
+     "value": "low"
+    },
+    {
+     "name": "Farewell cake",
+     "desc": "Says \"Good Luck\" with a typo",
+     "value": "low"
+    },
+    {
+     "name": "ID badge with your photo",
+     "desc": "To burn at home",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Survive a blind date with a serial killer",
+   "icon": "🔪",
+   "items": [
+    {
+     "name": "Friend who calls every 15 minutes",
+     "desc": "If you don't pick up, she calls the cops",
+     "value": "high"
+    },
+    {
+     "name": "Undercover detective at the next table",
+     "desc": "They were already tailing him",
+     "value": "high"
+    },
+    {
+     "name": "Karate black belt",
+     "desc": "You fight like it's a movie",
+     "value": "high"
+    },
+    {
+     "name": "Restaurant full of cameras",
+     "desc": "Nobody tries anything here",
+     "value": "high"
+    },
+    {
+     "name": "Cousin who's a cop, five minutes away",
+     "desc": "Arrives before dessert",
+     "value": "high"
+    },
+    {
+     "name": "His ex at the table across the room",
+     "desc": "Signals you and texts you everything",
+     "value": "high"
+    },
+    {
+     "name": "Pepper spray",
+     "desc": "Essential",
+     "value": "mid"
+    },
+    {
+     "name": "Live location sharing",
+     "desc": "Your friends are tracking you",
+     "value": "mid"
+    },
+    {
+     "name": "Uber waiting outside",
+     "desc": "Instant escape",
+     "value": "mid"
+    },
+    {
+     "name": "Big bathroom window",
+     "desc": "Emergency exit",
+     "value": "mid"
+    },
+    {
+     "name": "Stiletto heels",
+     "desc": "Elegant and lethal",
+     "value": "mid"
+    },
+    {
+     "name": "Deliberately boring conversation",
+     "desc": "You bore him so badly he lets you go",
+     "value": "mid"
+    },
+    {
+     "name": "Pre-date Google search",
+     "desc": "You know they call him \"The Butcher of Boise\"",
+     "value": "mid"
+    },
+    {
+     "name": "Waiter who's in on it",
+     "desc": "Brings the check at lightning speed",
+     "value": "mid"
+    },
+    {
+     "name": "Fake contagious disease",
+     "desc": "Even he won't risk it",
+     "value": "mid"
+    },
+    {
+     "name": "Jealous ex watching you",
+     "desc": "Finally good for something",
+     "value": "mid"
+    },
+    {
+     "name": "Gum",
+     "desc": "Hides the nerves",
+     "value": "low"
+    },
+    {
+     "name": "Nervous smile",
+     "desc": "Works sometimes",
+     "value": "low"
+    },
+    {
+     "name": "Oversized coat",
+     "desc": "You feel protected",
+     "value": "low"
+    },
+    {
+     "name": "Sunglasses",
+     "desc": "In case you run into him later",
+     "value": "low"
+    },
+    {
+     "name": "Glass of wine",
+     "desc": "Liquid courage",
+     "value": "low"
+    },
+    {
+     "name": "Mention of your uncle the DA",
+     "desc": "Makes him think twice",
+     "value": "low"
+    },
+    {
+     "name": "Fake knife allergy",
+     "desc": "Doesn't hurt to try",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Found a Mars colony with your worst friends",
+   "icon": "🚀",
+   "items": [
+    {
+     "name": "Oxygen factory",
+     "desc": "Whoever controls the air controls democracy",
+     "value": "high"
+    },
+    {
+     "name": "Greenhouse garden",
+     "desc": "Potatoes, tomatoes and some medicinal weed",
+     "value": "high"
+    },
+    {
+     "name": "Elon Musk owes you one",
+     "desc": "Sends you spare rockets",
+     "value": "high"
+    },
+    {
+     "name": "Frozen water under your plot",
+     "desc": "Now you're the king of the glass of water",
+     "value": "high"
+    },
+    {
+     "name": "One-seat return rocket",
+     "desc": "Plan B for when your friends get unbearable",
+     "value": "high"
+    },
+    {
+     "name": "Robot that does all the work",
+     "desc": "You just give orders and complain",
+     "value": "high"
+    },
+    {
+     "name": "Air-conditioned spacesuit",
+     "desc": "Comfy even in a dust storm",
+     "value": "mid"
+    },
+    {
+     "name": "Industrial 3D printer",
+     "desc": "Print anything you want, throne included",
+     "value": "mid"
+    },
+    {
+     "name": "Martian moonshine still",
+     "desc": "The first bar on the red planet",
+     "value": "mid"
+    },
+    {
+     "name": "Internet link to Earth",
+     "desc": "Thirty-minute delay, perfect for ignoring texts",
+     "value": "mid"
+    },
+    {
+     "name": "Movie library",
+     "desc": "For nights that last 24 hours and 39 minutes",
+     "value": "mid"
+    },
+    {
+     "name": "Dome with a pool",
+     "desc": "Low-gravity swimming",
+     "value": "mid"
+    },
+    {
+     "name": "Martian constitution written by you",
+     "desc": "Article 1: you're in charge",
+     "value": "mid"
+    },
+    {
+     "name": "Astronaut doctor",
+     "desc": "Fixes bones and depression",
+     "value": "mid"
+    },
+    {
+     "name": "Low-gravity beer",
+     "desc": "Infinite foam",
+     "value": "mid"
+    },
+    {
+     "name": "Sports rover",
+     "desc": "Crater drag races",
+     "value": "mid"
+    },
+    {
+     "name": "Colony flag",
+     "desc": "With your face on it",
+     "value": "low"
+    },
+    {
+     "name": "Bag of Doritos",
+     "desc": "The last luxury from Earth",
+     "value": "low"
+    },
+    {
+     "name": "Martian selfie camera",
+     "desc": "Pure envy back home",
+     "value": "low"
+    },
+    {
+     "name": "Houseplant",
+     "desc": "You talk to it when nobody else listens",
+     "value": "low"
+    },
+    {
+     "name": "Golf ball",
+     "desc": "For the distance record",
+     "value": "low"
+    },
+    {
+     "name": "Colonist's diary",
+     "desc": "Memoirs for the museum",
+     "value": "low"
+    },
+    {
+     "name": "Thermal pajamas",
+     "desc": "Nights hit minus 110",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Win a Grammy without being able to sing",
+   "icon": "🎤",
+   "items": [
+    {
+     "name": "God-tier Auto-Tune",
+     "desc": "You sound like an angel even when you scream like a goat",
+     "value": "high"
+    },
+    {
+     "name": "Producer who made Bad Bunny",
+     "desc": "Everything he touches becomes a hit",
+     "value": "high"
+    },
+    {
+     "name": "Feature with Taylor Swift",
+     "desc": "Her fans adopt you, no questions asked",
+     "value": "high"
+    },
+    {
+     "name": "Scandal right before the show",
+     "desc": "Everyone's talking about you, and that sells",
+     "value": "high"
+    },
+    {
+     "name": "Bought Academy voter",
+     "desc": "Or five, just in case",
+     "value": "high"
+    },
+    {
+     "name": "Viral music video",
+     "desc": "A billion views in one week",
+     "value": "high"
+    },
+    {
+     "name": "Beyoncé's choreographer",
+     "desc": "You dance so much nobody notices you're not singing",
+     "value": "mid"
+    },
+    {
+     "name": "Flawless lip sync",
+     "desc": "Rehearsed a thousand times",
+     "value": "mid"
+    },
+    {
+     "name": "Outrageous red carpet look",
+     "desc": "A raw meat dress, someone already did it",
+     "value": "mid"
+    },
+    {
+     "name": "Hot backup dancers",
+     "desc": "Nobody looks at the singer",
+     "value": "mid"
+    },
+    {
+     "name": "Breakup anthem",
+     "desc": "Everybody has an ex",
+     "value": "mid"
+    },
+    {
+     "name": "Anonymous songwriter",
+     "desc": "Writes your lyrics, never asks for credit",
+     "value": "mid"
+    },
+    {
+     "name": "Ruthless manager",
+     "desc": "Books you every festival",
+     "value": "mid"
+    },
+    {
+     "name": "Public beef with a rapper",
+     "desc": "Free publicity for months",
+     "value": "mid"
+    },
+    {
+     "name": "Toxic, loyal fanbase",
+     "desc": "Defends you from any criticism online",
+     "value": "mid"
+    },
+    {
+     "name": "Tearful acceptance speech",
+     "desc": "You cry on live TV",
+     "value": "mid"
+    },
+    {
+     "name": "Giant sunglasses",
+     "desc": "So nobody sees your eyes",
+     "value": "low"
+    },
+    {
+     "name": "Face tattoo",
+     "desc": "To look like an artist",
+     "value": "low"
+    },
+    {
+     "name": "Perfume with your name",
+     "desc": "Luxury merch",
+     "value": "low"
+    },
+    {
+     "name": "Neon wig",
+     "desc": "Visual identity",
+     "value": "low"
+    },
+    {
+     "name": "Rhinestone microphone",
+     "desc": "Shines even if you don't use it",
+     "value": "low"
+    },
+    {
+     "name": "Eccentric pet",
+     "desc": "A monkey in Versace",
+     "value": "low"
+    },
+    {
+     "name": "Dressing room with sorted M&Ms",
+     "desc": "Diva rider requirement",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Scam billionaires with an ayahuasca retreat",
+   "icon": "🧙",
+   "items": [
+    {
+     "name": "Real shaman on your payroll",
+     "desc": "Long beard, deep stare, 40% commission",
+     "value": "high"
+    },
+    {
+     "name": "Silicon Valley client list",
+     "desc": "They arrive with guilt and a black card",
+     "value": "high"
+    },
+    {
+     "name": "Top-quality ayahuasca",
+     "desc": "Visions so intense they thank you",
+     "value": "high"
+    },
+    {
+     "name": "Jungle lodge with a helipad",
+     "desc": "Exclusive, overpriced, Instagram-ready",
+     "value": "high"
+    },
+    {
+     "name": "Celebrity who posts about it",
+     "desc": "Half of Hollywood wants a spot",
+     "value": "high"
+    },
+    {
+     "name": "Waiver lawyer",
+     "desc": "Nobody can sue you for meeting God",
+     "value": "high"
+    },
+    {
+     "name": "Tibetan singing bowl",
+     "desc": "Sounds mystical, bills at 300 dollars",
+     "value": "mid"
+    },
+    {
+     "name": "Locals in on the act",
+     "desc": "They sing, dance and charge per photo",
+     "value": "mid"
+    },
+    {
+     "name": "Healing crystal shop",
+     "desc": "River rocks at diamond prices",
+     "value": "mid"
+    },
+    {
+     "name": "Spirituality podcast",
+     "desc": "Funnel for new clients",
+     "value": "mid"
+    },
+    {
+     "name": "Made-up mantras",
+     "desc": "Sound ancient, you wrote them yesterday",
+     "value": "mid"
+    },
+    {
+     "name": "Past-life regression",
+     "desc": "Everyone was royalty in a past life",
+     "value": "mid"
+    },
+    {
+     "name": "Group crying session",
+     "desc": "Clients pay to feel something",
+     "value": "mid"
+    },
+    {
+     "name": "Overpriced green juices",
+     "desc": "Detox their wallets",
+     "value": "mid"
+    },
+    {
+     "name": "Shaman certificate",
+     "desc": "Printed on recycled paper",
+     "value": "mid"
+    },
+    {
+     "name": "Purge ceremony",
+     "desc": "They puke and tip you for the experience",
+     "value": "mid"
+    },
+    {
+     "name": "Handwoven hammock",
+     "desc": "For meditating",
+     "value": "low"
+    },
+    {
+     "name": "Fake quetzal feather",
+     "desc": "Authority accessory",
+     "value": "low"
+    },
+    {
+     "name": "Palo santo incense",
+     "desc": "The official smell of the con",
+     "value": "low"
+    },
+    {
+     "name": "Paulo Coelho quotes",
+     "desc": "Cheap wisdom on every wall",
+     "value": "low"
+    },
+    {
+     "name": "Mandala tattoo",
+     "desc": "You look more authentic",
+     "value": "low"
+    },
+    {
+     "name": "Instagram sunsets",
+     "desc": "Free and they sell",
+     "value": "low"
+    },
+    {
+     "name": "Seed necklace",
+     "desc": "Made in China",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Design your next reincarnation",
+   "icon": "♻️",
+   "items": [
+    {
+     "name": "Born into a billionaire family",
+     "desc": "No siblings to split it with",
+     "value": "high"
+    },
+    {
+     "name": "Supermodel genes",
+     "desc": "You look good even in your passport photo",
+     "value": "high"
+    },
+    {
+     "name": "Memories of your past life",
+     "desc": "You know where you buried the money",
+     "value": "high"
+    },
+    {
+     "name": "Natural talent for everything",
+     "desc": "Music, sports and conversation",
+     "value": "high"
+    },
+    {
+     "name": "Country with great healthcare",
+     "desc": "You live to 110, pain-free",
+     "value": "high"
+    },
+    {
+     "name": "Hummingbird metabolism",
+     "desc": "Eat anything, never gain a pound",
+     "value": "high"
+    },
+    {
+     "name": "Hangover immunity",
+     "desc": "Parties without consequences",
+     "value": "mid"
+    },
+    {
+     "name": "Irresistible charm",
+     "desc": "People forgive you for everything",
+     "value": "mid"
+    },
+    {
+     "name": "Functional family",
+     "desc": "No trauma to pay off in therapy",
+     "value": "mid"
+    },
+    {
+     "name": "Emotional intelligence",
+     "desc": "You always know what to say",
+     "value": "mid"
+    },
+    {
+     "name": "Lottery luck",
+     "desc": "Once a decade",
+     "value": "mid"
+    },
+    {
+     "name": "Loyal best friend from the crib",
+     "desc": "Never betrays you",
+     "value": "mid"
+    },
+    {
+     "name": "Legendary in bed",
+     "desc": "Rumors all over the neighborhood",
+     "value": "mid"
+    },
+    {
+     "name": "Effortless languages",
+     "desc": "Seven of them by age 10",
+     "value": "mid"
+    },
+    {
+     "name": "Four hours of sleep is enough",
+     "desc": "More life per day",
+     "value": "mid"
+    },
+    {
+     "name": "Hair that never falls out",
+     "desc": "Not even at 90",
+     "value": "mid"
+    },
+    {
+     "name": "Dimples",
+     "desc": "A touch of cuteness",
+     "value": "low"
+    },
+    {
+     "name": "Nice voice",
+     "desc": "You sing in the shower without shame",
+     "value": "low"
+    },
+    {
+     "name": "Striking eye color",
+     "desc": "Always gets attention",
+     "value": "low"
+    },
+    {
+     "name": "Nice feet",
+     "desc": "For the beach photos",
+     "value": "low"
+    },
+    {
+     "name": "Great handwriting",
+     "desc": "Elegant signatures",
+     "value": "low"
+    },
+    {
+     "name": "Your favorite zodiac sign",
+     "desc": "If you care about that",
+     "value": "low"
+    },
+    {
+     "name": "Birthday during summer break",
+     "desc": "Party guaranteed",
+     "value": "low"
+    }
+   ]
+  },
+  {
+   "goal": "Throw the most legendary bachelor or bachelorette party",
+   "icon": "🎉",
+   "items": [
+    {
+     "name": "Chartered yacht in the Caribbean",
+     "desc": "Three days at sea, no signal, no witnesses",
+     "value": "high"
+    },
+    {
+     "name": "Real open bar",
+     "desc": "Top-shelf whiskey, not jungle juice",
+     "value": "high"
+    },
+    {
+     "name": "Friend who doesn't drink and drives",
+     "desc": "Gets everyone home in one piece",
+     "value": "high"
+    },
+    {
+     "name": "Stripper who's also a comedian",
+     "desc": "Show and laughs all night",
+     "value": "high"
+    },
+    {
+     "name": "Vegas mansion",
+     "desc": "Pool, DJ and distant neighbors",
+     "value": "high"
+    },
+    {
+     "name": "NDA signed by everyone",
+     "desc": "What happens there stays there",
+     "value": "high"
+    },
+    {
+     "name": "Ridiculous costume for the guest of honor",
+     "desc": "Giant chicken, refusal not allowed",
+     "value": "mid"
+    },
+    {
+     "name": "DJ who only plays 2000s bangers",
+     "desc": "Classics to scream along to",
+     "value": "mid"
+    },
+    {
+     "name": "Spicy truth-or-dare deck",
+     "desc": "Breaks the ice and some friendships",
+     "value": "mid"
+    },
+    {
+     "name": "Discreet photographer",
+     "desc": "Only photos that can be shown",
+     "value": "mid"
+    },
+    {
+     "name": "Limo ride",
+     "desc": "Bar and neon lights included",
+     "value": "mid"
+    },
+    {
+     "name": "Adult party card game",
+     "desc": "The crudest conversations of the year",
+     "value": "mid"
+    },
+    {
+     "name": "Absurd steakhouse dinner",
+     "desc": "Fuel for the night",
+     "value": "mid"
+    },
+    {
+     "name": "Surprise video from every ex",
+     "desc": "They rate the groom, the bride will never see it",
+     "value": "mid"
+    },
+    {
+     "name": "Private karaoke room",
+     "desc": "Off-key ballads at 3 a.m.",
+     "value": "mid"
+    },
+    {
+     "name": "Hangover massages",
+     "desc": "Complimentary, the next morning",
+     "value": "mid"
+    },
+    {
+     "name": "Matching T-shirts",
+     "desc": "With embarrassing slogans",
+     "value": "low"
+    },
+    {
+     "name": "Cowboy hats",
+     "desc": "For the look",
+     "value": "low"
+    },
+    {
+     "name": "Plastic whistle",
+     "desc": "To make noise in the street",
+     "value": "low"
+    },
+    {
+     "name": "Crown for the guest of honor",
+     "desc": "Royalty for one night",
+     "value": "low"
+    },
+    {
+     "name": "Obscene balloons",
+     "desc": "You know which ones",
+     "value": "low"
+    },
+    {
+     "name": "5 a.m. pizza",
+     "desc": "Survival food",
+     "value": "low"
+    },
+    {
+     "name": "Complimentary ibuprofen",
+     "desc": "In the welcome bag",
+     "value": "low"
+    }
+   ]
+  }
+ ]
 }

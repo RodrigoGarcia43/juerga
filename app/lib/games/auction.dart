@@ -97,11 +97,40 @@ class _AuctionGameState extends State<AuctionGame> {
   void _start() {
     budgets.clear();
     won.clear();
-    items = (scenario['items'] as List).map((e) => Map<String, dynamic>.from(e)).toList()..shuffle(rng);
+    items = _pickItems((scenario['items'] as List).map((e) => Map<String, dynamic>.from(e)).toList());
     itemIdx = 0;
     _prepareItem();
     Sfx.play('go');
     setState(() => phase = _P.item);
+  }
+
+  /// Cuántos elementos salen: 10 con 2 jugadores, 20 con 20, lineal entre medias.
+  int get _itemCount {
+    final n = sessionPlayers(context).length;
+    return (10 + ((n - 2) * 10 / 18).round()).clamp(10, 20);
+  }
+
+  /// Subconjunto al azar que respeta la proporción de valores (high/mid/low).
+  List<Map<String, dynamic>> _pickItems(List<Map<String, dynamic>> all) {
+    final want = _itemCount.clamp(1, all.length);
+    final byTier = <String, List<Map<String, dynamic>>>{};
+    for (final it in all) {
+      byTier.putIfAbsent((it['value'] ?? 'mid').toString(), () => []).add(it);
+    }
+    final picked = <Map<String, dynamic>>[];
+    for (final tier in byTier.values) {
+      tier.shuffle(rng);
+      final take = (tier.length * want / all.length).round();
+      picked.addAll(tier.take(take));
+    }
+    final rest = all.where((e) => !picked.contains(e)).toList()..shuffle(rng);
+    while (picked.length < want && rest.isNotEmpty) {
+      picked.add(rest.removeLast());
+    }
+    while (picked.length > want) {
+      picked.removeAt(rng.nextInt(picked.length));
+    }
+    return picked..shuffle(rng);
   }
 
   void _prepareItem() {

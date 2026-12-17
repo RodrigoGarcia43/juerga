@@ -17,6 +17,7 @@ const Strings _s = {
     'winner': 'Gana la ronda',
     'otherBlack': 'Otra carta negra',
     'played': 'Jugadas',
+    'needMore': 'Elige packs con más cartas',
     'judging': 'Quién decide',
     'judging_judge': 'Juez rotativo',
     'judging_vote': 'Votamos todos',
@@ -41,6 +42,7 @@ const Strings _s = {
     'winner': 'Round winner',
     'otherBlack': 'Another black card',
     'played': 'Played',
+    'needMore': 'Pick packs with more cards',
     'judging': 'Who decides',
     'judging_judge': 'Rotating judge',
     'judging_vote': 'Everyone votes',
@@ -67,8 +69,11 @@ class FillBlankGame extends StatefulWidget {
 class _FillBlankGameState extends State<FillBlankGame> {
   static const id = 'fill_blank';
   final raw = <String, num>{};
+  /// Todas las cartas de todos los packs, aplanadas; [packs] guarda dónde empieza cada pack.
   List<String>? black;
   List<String>? white;
+  final packs = <({String id, String name, int bStart, int bLen, int wStart, int wLen})>[];
+  Set<String> selectedPacks = {};
   int handSize = 7;
   String judging = 'judge'; // judge | vote
   String deal = 'keep'; // keep | fresh
@@ -91,13 +96,33 @@ class _FillBlankGameState extends State<FillBlankGame> {
     super.initState();
     final cfg = context.read<AppState>().configFor(id);
     handSize = (cfg['hand'] as int?) ?? 7;
+    this.cfg = cfg;
     judging = (cfg['judging'] as String?) ?? 'judge';
     deal = (cfg['deal'] as String?) ?? 'keep';
     Content.load('fill_blank').then((d) {
       if (!mounted) return;
+      final b = <String>[], w = <String>[];
+      for (final pk in (d['packs'] as List)) {
+        final bl = (pk['black'] as List).map((e) => e.toString()).toList();
+        final wl = (pk['white'] as List).map((e) => e.toString()).toList();
+        packs.add((
+          id: pk['id'].toString(),
+          name: pk['name'].toString(),
+          bStart: b.length,
+          bLen: bl.length,
+          wStart: w.length,
+          wLen: wl.length,
+        ));
+        b.addAll(bl);
+        w.addAll(wl);
+      }
+      final saved = (cfg['packs'] as List?)?.cast<String>().toSet();
+      final ids = packs.map((x) => x.id).toSet();
       setState(() {
-        black = (d['black'] as List).map((e) => e.toString()).toList();
-        white = (d['white'] as List).map((e) => e.toString()).toList();
+        black = b;
+        white = w;
+        selectedPacks = saved == null ? ids : saved.intersection(ids);
+        if (selectedPacks.isEmpty) selectedPacks = ids;
       });
     });
   }
@@ -113,14 +138,29 @@ class _FillBlankGameState extends State<FillBlankGame> {
         h.removeLast();
       }
       while (h.length < handSize) {
-        h.add(_state.draw('$id:w', white!.length));
+        h.add(_drawWhite());
       }
     }
   }
 
-  void _newBlack() => blackIdx = _state.draw('$id:b', black!.length);
+  Iterable<({String id, String name, int bStart, int bLen, int wStart, int wLen})> get _sel =>
+      packs.where((x) => selectedPacks.contains(x.id));
 
-  void _saveCfg() => _state.saveConfig(id, {'hand': handSize, 'judging': judging, 'deal': deal});
+  int _drawWhite() {
+    final (pid, i) = _state.drawFromCategories('$id:w', {for (final x in _sel) x.id: x.wLen});
+    return packs.firstWhere((x) => x.id == pid).wStart + i;
+  }
+
+  void _newBlack() {
+    final (pid, i) = _state.drawFromCategories('$id:b', {for (final x in _sel) x.id: x.bLen});
+    blackIdx = packs.firstWhere((x) => x.id == pid).bStart + i;
+  }
+
+  bool get _packsOk => _sel.any((x) => x.bLen > 0) && _sel.fold(0, (a, x) => a + x.wLen) >= 30;
+
+  Map<String, dynamic> cfg = {};
+  void _saveCfg() => _state.saveConfig(
+      id, {'hand': handSize, 'judging': judging, 'deal': deal, 'packs': selectedPacks.toList()});
 
   void _startRound() {
     final players = sessionPlayers(context);
@@ -209,6 +249,17 @@ class _FillBlankGameState extends State<FillBlankGame> {
       );
 
   Widget _config() => ListView(padding: const EdgeInsets.all(20), children: [
+        CategoryPicker(
+          categories: [
+            for (final x in packs) (id: x.id, name: '${x.name} (${x.bLen}/${x.wLen})', icon: x.id == 'juerga' ? '🍻' : '🃏')
+          ],
+          selected: selectedPacks,
+          onChanged: (v) {
+            setState(() => selectedPacks = v);
+            _saveCfg();
+          },
+        ),
+        const SizedBox(height: 8),
         ChoiceRow<int>(
           label: trg(_s, 'handSize'),
           options: const [5, 7, 10],
@@ -240,7 +291,9 @@ class _FillBlankGameState extends State<FillBlankGame> {
           },
         ),
         const SizedBox(height: 24),
-        FilledButton(onPressed: _startRound, child: Text(trg(_s, 'start'))),
+        FilledButton(
+            onPressed: _packsOk ? _startRound : null,
+            child: Text(_packsOk ? trg(_s, 'start') : trg(_s, 'needMore'))),
       ]);
 
   Widget _show() => Padding(

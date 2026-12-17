@@ -6,6 +6,7 @@ import '../core/l10n.dart';
 import '../core/models.dart';
 import '../core/sfx.dart';
 import '../core/theme.dart';
+import '../core/version.dart';
 import '../games/registry.dart';
 import 'players_editor.dart';
 import 'widgets.dart';
@@ -547,6 +548,8 @@ class SettingsScreen extends StatelessWidget {
           Text(tr('about'), style: display(18, color: C.muted)),
           const SizedBox(height: 6),
           Text(tr('aboutText'), style: const TextStyle(color: C.muted, fontSize: 13)),
+          const SizedBox(height: 6),
+          Text('Juerga v$kAppVersion', style: const TextStyle(color: C.muted, fontSize: 13)),
         ]),
       ),
     );
