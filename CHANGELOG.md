@@ -4,6 +4,16 @@ Los cambios de cada versión de Juerga. El formato sigue [Keep a Changelog](http
 
 ## [Sin publicar]
 
+## [1.1.1] - 2026-12-17
+
+### Añadido
+
+- Tres juegos nuevos: Confesiones (todos escriben su secreto y el grupo adivina de quién es cada uno), Mentiroso con dados (apuestas sobre los dados de todos, con "¡Dudo!" y "¡Calzo!") y La botella (la app gira la botella, elige a dos y les pone un reto o una pregunta).
+
+### Cambiado
+
+- Las maletas: todas las misiones tienen 4 rondas. Para cambiar de maleta ahora se elige la segunda (antes salía al azar), y al decidir se destapan las que quedaban.
+
 ## [1.1.0] - 2026-12-17
 
 Cambios tras la primera fiesta de prueba.
@@ -37,5 +47,6 @@ Primera versión, la del piloto.
 - Contenido en español y en inglés. Rellena el hueco incluye cartas de Cards Against Humanity adaptadas.
 - Las palabras y cartas no se repiten dentro de una sesión hasta que se agota el mazo.
 
+[1.1.1]: https://github.com/RodrigoGarcia43/juerga/releases/tag/v1.1.1
 [1.1.0]: https://github.com/RodrigoGarcia43/juerga/releases/tag/v1.1.0
 [1.0.0]: https://github.com/RodrigoGarcia43/juerga/releases/tag/v1.0.0

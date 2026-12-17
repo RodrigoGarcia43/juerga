@@ -490,6 +490,55 @@
               "desc": "Nadie se recupera de Cancún"
             }
           ]
+        },
+        {
+          "name": "Salida triunfal",
+          "options": [
+            {
+              "name": "Te vas en el carro de los novios",
+              "desc": "Con el letrero de recién casados y todo"
+            },
+            {
+              "name": "Te llevas al padrino",
+              "desc": "Y no vuelve nunca"
+            },
+            {
+              "name": "Te robas el pastel entero",
+              "desc": "Cinco pisos, cero testigos"
+            },
+            {
+              "name": "Un helicóptero alquilado",
+              "desc": "Endeudado, pero inolvidable"
+            },
+            {
+              "name": "En ambulancia",
+              "desc": "Perdiste la pelea, ganaste la historia"
+            },
+            {
+              "name": "Escoltado por seguridad",
+              "desc": "Sales esposado y aplaudido"
+            },
+            {
+              "name": "Por la puerta de la cocina",
+              "desc": "Nadie lo nota, ni tú"
+            },
+            {
+              "name": "Con el ramo en la mano",
+              "desc": "Te toca casarte el año que viene"
+            },
+            {
+              "name": "Haciendo moonwalk",
+              "desc": "Sin mirar atrás, como un rey"
+            },
+            {
+              "name": "Llorando en el estacionamiento",
+              "desc": "El clásico de siempre"
+            },
+            {
+              "name": "Del brazo de la mamá de tu ex",
+              "desc": "Venganza nivel dios"
+            }
+          ]
         }
       ]
     },
@@ -1149,6 +1198,55 @@
               "desc": "Te vas temprano y para siempre"
             }
           ]
+        },
+        {
+          "name": "Aliado en la mesa",
+          "options": [
+            {
+              "name": "Tu cuñado el borracho",
+              "desc": "Desvía toda la atención hacia él"
+            },
+            {
+              "name": "La abuela sorda",
+              "desc": "Puedes decir lo que quieras"
+            },
+            {
+              "name": "El perro de la familia",
+              "desc": "Se come debajo de la mesa lo que tú no puedes"
+            },
+            {
+              "name": "Tu pareja",
+              "desc": "Te abandona en el primer silencio incómodo"
+            },
+            {
+              "name": "El tío que vota distinto que todos",
+              "desc": "Pelea segura y tú quedas de santo"
+            },
+            {
+              "name": "La señora que limpia la casa",
+              "desc": "Sabe todos los secretos de la familia"
+            },
+            {
+              "name": "La prima influencer",
+              "desc": "Graba toda la cena para sus stories"
+            },
+            {
+              "name": "El cura de la familia",
+              "desc": "Bendice la mesa y te juzga en silencio"
+            },
+            {
+              "name": "El ex de tu pareja, también invitado",
+              "desc": "Nadie te explicó por qué"
+            },
+            {
+              "name": "Una botella de vino abierta",
+              "desc": "El único aliado que nunca falla"
+            },
+            {
+              "name": "Tu suegro dormido en el sillón",
+              "desc": "Neutralizado desde el postre"
+            }
+          ]
         }
       ]
     },
@@ -1646,6 +1744,55 @@
               "desc": "Te hace famoso, pero en un video de 10 segundos"
             }
           ]
+        },
+        {
+          "name": "Comida",
+          "options": [
+            {
+              "name": "Un coco",
+              "desc": "Y la humillación de no saber abrirlo"
+            },
+            {
+              "name": "Una caja de latas de atún",
+              "desc": "Y ningún abrelatas"
+            },
+            {
+              "name": "Cangrejos",
+              "desc": "Te los comes o te comen ellos"
+            },
+            {
+              "name": "Una bolsa infinita de Doritos",
+              "desc": "Sabor nacho, deshidratación garantizada"
+            },
+            {
+              "name": "Tu compañero de isla",
+              "desc": "Al tercer día ya se ve apetitoso"
+            },
+            {
+              "name": "Una red de pesca",
+              "desc": "Saber usarla ya es otra historia"
+            },
+            {
+              "name": "Una caja de Ensure",
+              "desc": "Comida de viejo, pero te mantiene vivo"
+            },
+            {
+              "name": "Huevos de tortuga",
+              "desc": "Ilegales y deliciosos"
+            },
+            {
+              "name": "Un libro de recetas",
+              "desc": "Ni un solo ingrediente a la vista"
+            },
+            {
+              "name": "Una vaca que llegó flotando",
+              "desc": "Leche, carne y apoyo emocional"
+            },
+            {
+              "name": "Raíces misteriosas",
+              "desc": "O te alimentan o ves a Dios"
+            }
+          ]
         }
       ]
     },
@@ -1957,6 +2104,55 @@
               "desc": "Lo usan en la intro de la temporada"
             }
           ]
+        },
+        {
+          "name": "Personaje que vendes",
+          "options": [
+            {
+              "name": "El villano",
+              "desc": "Te odian, pero no pueden dejar de verte"
+            },
+            {
+              "name": "La víctima llorona",
+              "desc": "Lágrimas en cada confesionario"
+            },
+            {
+              "name": "El que no sabe ni dónde está",
+              "desc": "Pasa desapercibido hasta la final"
+            },
+            {
+              "name": "El cachondo de la casa",
+              "desc": "Sube el rating cada vez que apagan la luz"
+            },
+            {
+              "name": "El que cocina para todos",
+              "desc": "Nadie vota al que le da de comer"
+            },
+            {
+              "name": "El fanático del gym",
+              "desc": "Sin camisa desde el primer día"
+            },
+            {
+              "name": "La mamá de la casa",
+              "desc": "Consejos, chismes y manipulación con cariño"
+            },
+            {
+              "name": "El que se pelea con todos",
+              "desc": "Expulsado en la segunda semana"
+            },
+            {
+              "name": "El que ya estuvo en otro reality",
+              "desc": "Experiencia y cero dignidad"
+            },
+            {
+              "name": "El religioso",
+              "desc": "Reza en el confesionario, peca bajo las sábanas"
+            },
+            {
+              "name": "El que se enamora en la primera semana",
+              "desc": "La historia que el productor necesitaba"
+            }
+          ]
         }
       ]
     },
@@ -2092,6 +2288,55 @@
             {
               "name": "Una ventana al cielo",
               "desc": "Para ver a los aburridos"
+            }
+          ]
+        },
+        {
+          "name": "Soborno para el diablo",
+          "options": [
+            {
+              "name": "Tu alma",
+              "desc": "Ya la tiene, no seas ridículo"
+            },
+            {
+              "name": "Una botella de tequila",
+              "desc": "El diablo también tiene sus días"
+            },
+            {
+              "name": "El chisme de quién llega mañana",
+              "desc": "La información es poder, incluso aquí abajo"
+            },
+            {
+              "name": "Tu historial de búsqueda",
+              "desc": "Hasta él se sonroja"
+            },
+            {
+              "name": "Un ventilador",
+              "desc": "Lo más valioso de todo el lugar"
+            },
+            {
+              "name": "Un cubito de hielo",
+              "desc": "Vale más que el oro aquí abajo"
+            },
+            {
+              "name": "Clases de salsa",
+              "desc": "Lleva milenios queriendo aprender"
+            },
+            {
+              "name": "Tu suegra",
+              "desc": "Se la quedan con gusto"
+            },
+            {
+              "name": "La contraseña de tu Netflix",
+              "desc": "Eternidad con series, trato hecho"
+            },
+            {
+              "name": "Un rosario",
+              "desc": "Te sacan a patadas de su oficina"
+            },
+            {
+              "name": "El número de tu ex",
+              "desc": "Al diablo le encantan los problemas"
             }
           ]
         }
@@ -2399,6 +2644,55 @@
             {
               "name": "Tu abuela",
               "desc": "Golpe con chancla, no con almohada"
+            }
+          ]
+        },
+        {
+          "name": "Armadura",
+          "options": [
+            {
+              "name": "Un casco de moto",
+              "desc": "Inmune a todo, sudas como cerdo"
+            },
+            {
+              "name": "Un colchón inflable amarrado al cuerpo",
+              "desc": "Tanque humano"
+            },
+            {
+              "name": "Una olla en la cabeza",
+              "desc": "Clásico de abuela"
+            },
+            {
+              "name": "Una caja de cartón",
+              "desc": "Te protege exactamente de un golpe"
+            },
+            {
+              "name": "Tu mejor amigo como escudo",
+              "desc": "La amistad pasa, la victoria queda"
+            },
+            {
+              "name": "Una armadura medieval",
+              "desc": "Ganas, pero no puedes levantar los brazos"
+            },
+            {
+              "name": "Plástico de burbujas",
+              "desc": "Protección con efectos de sonido"
+            },
+            {
+              "name": "Pijama de franela",
+              "desc": "Comodidad absoluta, defensa nula"
+            },
+            {
+              "name": "Un traje de sumo inflable",
+              "desc": "Rebotas y ruedas como bola"
+            },
+            {
+              "name": "Nada, solo calzones",
+              "desc": "Intimidación psicológica"
+            },
+            {
+              "name": "La almohada del rival",
+              "desc": "Lo desarmas y te proteges a la vez"
             }
           ]
         }
@@ -3598,6 +3892,55 @@
               "desc": "Falla mucho"
             }
           ]
+        },
+        {
+          "name": "Fuente de chismes",
+          "options": [
+            {
+              "name": "La vecina de enfrente",
+              "desc": "Mejor que cualquier red social"
+            },
+            {
+              "name": "Tu abuela",
+              "desc": "Sabe quién se murió y quién se divorció"
+            },
+            {
+              "name": "El peluquero",
+              "desc": "Información fresca cada martes"
+            },
+            {
+              "name": "El periódico",
+              "desc": "Noticias de ayer, como en 1995"
+            },
+            {
+              "name": "La radio AM",
+              "desc": "Puro predicador y comerciales de colchones"
+            },
+            {
+              "name": "El grupo de oración",
+              "desc": "El lugar donde más se chismea del mundo"
+            },
+            {
+              "name": "El portero del edificio",
+              "desc": "Sabe a qué hora llega cada quien y con quién"
+            },
+            {
+              "name": "Tu tía con teléfono fijo",
+              "desc": "Te llama cada dos horas con novedades"
+            },
+            {
+              "name": "Un taxista",
+              "desc": "Opina de todo, no sabe de nada"
+            },
+            {
+              "name": "Escuchar detrás de la pared",
+              "desc": "Gratis y adictivo"
+            },
+            {
+              "name": "La puerta del baño de un bar",
+              "desc": "Confesiones anónimas de calidad"
+            }
+          ]
         }
       ]
     },
@@ -3729,6 +4072,55 @@
             {
               "name": "Ninguno",
               "desc": "Eres honesto, y pierdes"
+            }
+          ]
+        },
+        {
+          "name": "Portero",
+          "options": [
+            {
+              "name": "Un pulpo",
+              "desc": "Ocho brazos, cero dudas"
+            },
+            {
+              "name": "Tu tío el gordo",
+              "desc": "Tapa toda la portería"
+            },
+            {
+              "name": "El Dibu Martínez",
+              "desc": "Baila, provoca y ataja penales"
+            },
+            {
+              "name": "Un portero de discoteca",
+              "desc": "No deja pasar a nadie que no esté en la lista"
+            },
+            {
+              "name": "Un muñeco inflable",
+              "desc": "Cero reflejos, mucha presencia"
+            },
+            {
+              "name": "Tu ex",
+              "desc": "Nunca dejó entrar a nadie, ni a ti"
+            },
+            {
+              "name": "Un labrador",
+              "desc": "Persigue todas las pelotas, no devuelve ninguna"
+            },
+            {
+              "name": "Un árbol",
+              "desc": "Inmóvil, pero estorba"
+            },
+            {
+              "name": "Un basquetbolista de dos metros",
+              "desc": "Usa las manos como si nada"
+            },
+            {
+              "name": "El borracho del barrio",
+              "desc": "Ataja con la cara"
+            },
+            {
+              "name": "Un psíquico",
+              "desc": "Sabe a qué lado van a patear"
             }
           ]
         }
@@ -3864,6 +4256,55 @@
               "desc": "Confusión total"
             }
           ]
+        },
+        {
+          "name": "Testigo estrella",
+          "options": [
+            {
+              "name": "El veterinario",
+              "desc": "Sabe quién pagaba las vacunas"
+            },
+            {
+              "name": "El paseador de perros",
+              "desc": "Lo ha visto todo en los paseos"
+            },
+            {
+              "name": "Tu vecino chismoso",
+              "desc": "Tiene videos de tu ex gritándole al perro"
+            },
+            {
+              "name": "El perro mismo",
+              "desc": "Lo pones en medio de la sala y que elija"
+            },
+            {
+              "name": "Tu mamá",
+              "desc": "Cero imparcial, muy convincente"
+            },
+            {
+              "name": "El amante de tu ex",
+              "desc": "Confirma que el perro le ladraba"
+            },
+            {
+              "name": "Tu terapeuta",
+              "desc": "No puede hablar, pero habla igual"
+            },
+            {
+              "name": "La gata de la casa",
+              "desc": "Muy hostil en el estrado"
+            },
+            {
+              "name": "Un influencer de mascotas",
+              "desc": "Tiene más seguidores que el juez"
+            },
+            {
+              "name": "El de la tienda de mascotas",
+              "desc": "Te vio comprar todos los juguetes"
+            },
+            {
+              "name": "El cartero",
+              "desc": "Mordido tres veces, odia a los dos"
+            }
+          ]
         }
       ]
     },
@@ -3997,6 +4438,55 @@
               "desc": "Problema resuelto"
             }
           ]
+        },
+        {
+          "name": "Dónde lo difundes",
+          "options": [
+            {
+              "name": "El grupo de WhatsApp de la familia",
+              "desc": "Llega a todas las tías en segundos"
+            },
+            {
+              "name": "Un TikTok anónimo",
+              "desc": "Un millón de vistas antes del desayuno"
+            },
+            {
+              "name": "Una pancarta en el estadio",
+              "desc": "Sale en la tele nacional"
+            },
+            {
+              "name": "LinkedIn",
+              "desc": "Directo a su jefe y a su próximo jefe"
+            },
+            {
+              "name": "Una carta escrita a mano",
+              "desc": "Muy elegante, nadie la lee"
+            },
+            {
+              "name": "La misa del domingo",
+              "desc": "En los avisos parroquiales"
+            },
+            {
+              "name": "En su cumpleaños",
+              "desc": "Brindis con PowerPoint incluido"
+            },
+            {
+              "name": "Un foro de Reddit",
+              "desc": "Detectives gratis que trabajan por placer"
+            },
+            {
+              "name": "Una avioneta con letrero",
+              "desc": "Caro, épico y prohibido en varios países"
+            },
+            {
+              "name": "El periódico local",
+              "desc": "En sociales, al lado de las bodas"
+            },
+            {
+              "name": "Tu diario personal",
+              "desc": "Te desahogas y no pasa nada más"
+            }
+          ]
         }
       ]
     },
@@ -4128,6 +4618,55 @@
             {
               "name": "Quedarte en la cubierta a ver",
               "desc": "Fin poético"
+            }
+          ]
+        },
+        {
+          "name": "Con quién compartes la puerta",
+          "options": [
+            {
+              "name": "Jack",
+              "desc": "Nunca se sube, toda la puerta para ti"
+            },
+            {
+              "name": "Rose",
+              "desc": "Te deja congelándote y después te recuerda con cariño"
+            },
+            {
+              "name": "El capitán",
+              "desc": "Se hunde con el barco, no compite"
+            },
+            {
+              "name": "Un millonario que se comió todo el bufé",
+              "desc": "Hunde la puerta en dos minutos"
+            },
+            {
+              "name": "La orquesta del barco",
+              "desc": "Música en vivo para tu agonía"
+            },
+            {
+              "name": "Un bebé foca",
+              "desc": "Calienta y no ocupa espacio"
+            },
+            {
+              "name": "Tu suegra",
+              "desc": "Te tira al agua apenas puede"
+            },
+            {
+              "name": "El iceberg",
+              "desc": "Grande, estable y helado"
+            },
+            {
+              "name": "Un nadador olímpico",
+              "desc": "Empuja la puerta hasta Nueva York"
+            },
+            {
+              "name": "Nadie",
+              "desc": "Puerta para ti solo, soledad absoluta"
+            },
+            {
+              "name": "Un perro de Terranova",
+              "desc": "Rescatista por naturaleza"
             }
           ]
         }
@@ -4265,6 +4804,55 @@
             {
               "name": "Confesar lo que piensas del jefe",
               "desc": "Valiente y desempleado"
+            }
+          ]
+        },
+        {
+          "name": "Excusa del lunes",
+          "options": [
+            {
+              "name": "No me acuerdo de nada",
+              "desc": "Y es verdad, desgraciadamente"
+            },
+            {
+              "name": "Era mi gemelo malvado",
+              "desc": "Nadie te cree, pero te respetan"
+            },
+            {
+              "name": "Me echaron algo en el trago",
+              "desc": "Una investigación interna que no quieres"
+            },
+            {
+              "name": "Era un experimento social",
+              "desc": "De Recursos Humanos, no tuyo"
+            },
+            {
+              "name": "La culpa es del ponche",
+              "desc": "Todos tomaron del mismo, todos callan"
+            },
+            {
+              "name": "Renunciar antes de que te boten",
+              "desc": "Victoria técnica"
+            },
+            {
+              "name": "Yo también tengo un video tuyo",
+              "desc": "Paz mutua por chantaje"
+            },
+            {
+              "name": "Fue una apuesta",
+              "desc": "Y la ganaste, que conste"
+            },
+            {
+              "name": "Pedir perdón en el chat general",
+              "desc": "Lo empeoras con 300 testigos"
+            },
+            {
+              "name": "Hacerte el muerto toda la semana",
+              "desc": "Home office sin avisar"
+            },
+            {
+              "name": "Que el jefe hizo cosas peores",
+              "desc": "Y tienes las fotos"
             }
           ]
         }
@@ -4574,6 +5162,55 @@
               "desc": "Todos olvidan la pelea"
             }
           ]
+        },
+        {
+          "name": "Frase antes del primer golpe",
+          "options": [
+            {
+              "name": "¿Sabes quién es mi papá?",
+              "desc": "Nadie sabe y a nadie le importa"
+            },
+            {
+              "name": "Te advierto que sé karate",
+              "desc": "Viste un video en YouTube una vez"
+            },
+            {
+              "name": "Yo invito la siguiente ronda",
+              "desc": "Se acaba la pelea antes de empezar"
+            },
+            {
+              "name": "Tu novia ya me contó todo",
+              "desc": "Lo desconcentras por completo"
+            },
+            {
+              "name": "Vamos afuera",
+              "desc": "Y te vas corriendo"
+            },
+            {
+              "name": "Aquí no, que está mi mamá",
+              "desc": "Nadie pelea delante de una mamá"
+            },
+            {
+              "name": "Rápido, que mi Uber ya llega",
+              "desc": "Presión de tiempo para todos"
+            },
+            {
+              "name": "Nada, solo te ríes",
+              "desc": "Energía de psicópata, todos se alejan"
+            },
+            {
+              "name": "Recitar la Biblia en voz alta",
+              "desc": "Te ven poseído y retroceden"
+            },
+            {
+              "name": "Perdón, estoy borracho",
+              "desc": "Funciona una vez en la vida"
+            },
+            {
+              "name": "Soy policía",
+              "desc": "Usurpación de funciones, pero ganas"
+            }
+          ]
         }
       ]
     },
@@ -4873,6 +5510,55 @@
               "desc": "Grabando hasta la muerte"
             }
           ]
+        },
+        {
+          "name": "Escondite",
+          "options": [
+            {
+              "name": "El baño portátil",
+              "desc": "Ya sabes cómo le fue al abogado"
+            },
+            {
+              "name": "La cocina del centro de visitantes",
+              "desc": "Los velociraptores abren puertas"
+            },
+            {
+              "name": "Debajo de un T-Rex dormido",
+              "desc": "Nadie te busca ahí"
+            },
+            {
+              "name": "Dentro de una caca de triceratops",
+              "desc": "Asqueroso, invisible, efectivo"
+            },
+            {
+              "name": "La sala de control",
+              "desc": "Hay computadoras, pero el sistema es de 1993"
+            },
+            {
+              "name": "Una cueva",
+              "desc": "Ya hay alguien adentro"
+            },
+            {
+              "name": "La tienda de regalos",
+              "desc": "Te escondes entre peluches de dinosaurio"
+            },
+            {
+              "name": "Un jeep colgado de un árbol",
+              "desc": "Precario pero muy cinematográfico"
+            },
+            {
+              "name": "Quedarte quieto en medio del campo",
+              "desc": "El T-Rex no ve lo que no se mueve, supuestamente"
+            },
+            {
+              "name": "La jaula de los raptores",
+              "desc": "Nadie va a entrar a buscarte, nadie"
+            },
+            {
+              "name": "El helicóptero de rescate",
+              "desc": "Sin piloto, pero muy cómodo"
+            }
+          ]
         }
       ]
     },
@@ -5002,6 +5688,55 @@
               "desc": "Nadie te cree"
             }
           ]
+        },
+        {
+          "name": "Compañero de fórmula",
+          "options": [
+            {
+              "name": "Shakira",
+              "desc": "Gana el voto latino y el internacional"
+            },
+            {
+              "name": "Tu abuelo de 98 años",
+              "desc": "Experiencia, cero memoria"
+            },
+            {
+              "name": "Un perro callejero",
+              "desc": "Nadie lo critica, todos lo aman"
+            },
+            {
+              "name": "El Chapo",
+              "desc": "Logística impecable, presupuesto ilimitado"
+            },
+            {
+              "name": "Un pastor evangélico",
+              "desc": "Votos de iglesia asegurados"
+            },
+            {
+              "name": "Tu ex",
+              "desc": "Conoce todos tus escándalos y te los cobra"
+            },
+            {
+              "name": "El que perdió la elección pasada",
+              "desc": "Rencor bien organizado"
+            },
+            {
+              "name": "Bad Bunny",
+              "desc": "Gira mundial y campaña al mismo tiempo"
+            },
+            {
+              "name": "Un gurú de criptomonedas",
+              "desc": "Promete hacer rico a todo el país"
+            },
+            {
+              "name": "El actor que hizo de presidente en una serie",
+              "desc": "Experiencia, más o menos"
+            },
+            {
+              "name": "Una inteligencia artificial",
+              "desc": "Discursos perfectos, cero empatía"
+            }
+          ]
         }
       ]
     },
@@ -5129,6 +5864,55 @@
             {
               "name": "No tiene secretos",
               "desc": "Aburrido y sincero"
+            }
+          ]
+        },
+        {
+          "name": "Cómo lo devuelves a la tumba",
+          "options": [
+            {
+              "name": "Le pones su telenovela favorita",
+              "desc": "Se duerme y ya no despierta"
+            },
+            {
+              "name": "Lo dejas en la misa del domingo",
+              "desc": "Se siente en casa"
+            },
+            {
+              "name": "Un ataúd con wifi",
+              "desc": "Para que te deje en visto desde el más allá"
+            },
+            {
+              "name": "Le dices que la fiesta sigue allá abajo",
+              "desc": "Se va encantado"
+            },
+            {
+              "name": "Un brindis de despedida",
+              "desc": "Se toma el último trago y se acuesta solito"
+            },
+            {
+              "name": "Lo mandas en Uber",
+              "desc": "Cinco estrellas para el conductor más traumado"
+            },
+            {
+              "name": "Le pagas para que se vaya",
+              "desc": "Igual que en vida"
+            },
+            {
+              "name": "No lo devuelves",
+              "desc": "Ahora vive en tu sofá para siempre"
+            },
+            {
+              "name": "Lo cremas sin preguntarle",
+              "desc": "Esta vez sí, por si acaso"
+            },
+            {
+              "name": "Le enseñas la cuenta de la fiesta",
+              "desc": "Se muere otra vez del susto"
+            },
+            {
+              "name": "Le cantas Las Mañanitas",
+              "desc": "Lo que lo mató la primera vez"
             }
           ]
         }
@@ -5264,6 +6048,55 @@
               "desc": "Milagro absoluto"
             }
           ]
+        },
+        {
+          "name": "Comida salvadora",
+          "options": [
+            {
+              "name": "Un caldo de pollo",
+              "desc": "Lo que te curaría tu abuela"
+            },
+            {
+              "name": "Pizza fría de anoche",
+              "desc": "Sabe a malas decisiones"
+            },
+            {
+              "name": "Tacos al pastor",
+              "desc": "Resurrección grasosa"
+            },
+            {
+              "name": "Un encebollado",
+              "desc": "Te devuelve el alma al cuerpo"
+            },
+            {
+              "name": "Una ensalada",
+              "desc": "Para sentirte todavía peor"
+            },
+            {
+              "name": "Un McDonald's entero",
+              "desc": "Calorías de redención"
+            },
+            {
+              "name": "Menudo con limón",
+              "desc": "Medicina tradicional"
+            },
+            {
+              "name": "Sopa instantánea",
+              "desc": "Lo único que puedes preparar sin morir"
+            },
+            {
+              "name": "Un batido verde detox",
+              "desc": "Tu cuerpo lo rechaza al primer sorbo"
+            },
+            {
+              "name": "La cerveza que sobró",
+              "desc": "Curar con lo mismo que te enfermó"
+            },
+            {
+              "name": "Nada, solo tirarte en el piso",
+              "desc": "El ayuno del arrepentimiento"
+            }
+          ]
         }
       ]
     },
@@ -5391,6 +6224,55 @@
             {
               "name": "Hacer NFTs",
               "desc": "Ganas dinero y odio"
+            }
+          ]
+        },
+        {
+          "name": "Vehículo de huida",
+          "options": [
+            {
+              "name": "Una Vespa",
+              "desc": "Muy parisino, muy lento"
+            },
+            {
+              "name": "Un bote por el Sena",
+              "desc": "Romántico y pésimo para huir"
+            },
+            {
+              "name": "Una bicicleta",
+              "desc": "Llegas sudado y arrestado"
+            },
+            {
+              "name": "Un camión de mudanza",
+              "desc": "Te ves sospechosamente profesional"
+            },
+            {
+              "name": "Un helicóptero en el techo del Louvre",
+              "desc": "Épico y carísimo"
+            },
+            {
+              "name": "El metro de París",
+              "desc": "Nadie te encuentra entre tanta gente"
+            },
+            {
+              "name": "Una ambulancia",
+              "desc": "Nadie la detiene"
+            },
+            {
+              "name": "Un globo aerostático",
+              "desc": "Velocidad crucero: dos kilómetros por hora"
+            },
+            {
+              "name": "Patines",
+              "desc": "Gracioso hasta que llegan las escaleras"
+            },
+            {
+              "name": "Un tren a Italia",
+              "desc": "La devuelves a su país de origen"
+            },
+            {
+              "name": "Un Uber compartido",
+              "desc": "Con dos turistas preguntando qué llevas ahí"
             }
           ]
         }
@@ -5522,6 +6404,55 @@
               "desc": "Papa tranquilo"
             }
           ]
+        },
+        {
+          "name": "Nombre papal",
+          "options": [
+            {
+              "name": "Juan Pablo III",
+              "desc": "Clásico, seguro y aburrido"
+            },
+            {
+              "name": "Pedro II",
+              "desc": "Atrevido, casi blasfemo"
+            },
+            {
+              "name": "Pío XIII",
+              "desc": "Te ves joven y guapo como Jude Law"
+            },
+            {
+              "name": "Francisco II",
+              "desc": "Continuidad y popularidad garantizada"
+            },
+            {
+              "name": "Gregorio el Gozador",
+              "desc": "Un Vaticano fiestero"
+            },
+            {
+              "name": "Inocencio XIV",
+              "desc": "Mucha ironía para alguien con tu pasado"
+            },
+            {
+              "name": "Juan Gabriel I",
+              "desc": "Misa con mariachis"
+            },
+            {
+              "name": "Lucifer I",
+              "desc": "No te lo aceptan, por algo será"
+            },
+            {
+              "name": "Tu propio nombre",
+              "desc": "Papa Kevin, papa Brayan"
+            },
+            {
+              "name": "Urbano IX",
+              "desc": "Suena a reguetonero, perfecto"
+            },
+            {
+              "name": "Papa Chévere",
+              "desc": "Cero solemnidad, máxima cercanía"
+            }
+          ]
         }
       ]
     },
@@ -5649,6 +6580,55 @@
             {
               "name": "Alguien con olor a queso",
               "desc": "Asfixia lenta"
+            }
+          ]
+        },
+        {
+          "name": "Equipaje de mano",
+          "options": [
+            {
+              "name": "Almohada de cuello",
+              "desc": "Tu única amiga en 14 horas"
+            },
+            {
+              "name": "Pastillas para dormir",
+              "desc": "Despiertas en otro continente y sin cartera"
+            },
+            {
+              "name": "Un vino del duty free",
+              "desc": "Prohibido tomarlo a bordo, pero bueno"
+            },
+            {
+              "name": "Tapones para los oídos",
+              "desc": "El bebé llorón deja de existir"
+            },
+            {
+              "name": "Una bolsa de chicharrones",
+              "desc": "Odio colectivo de todo el pasillo"
+            },
+            {
+              "name": "Pañales para adultos",
+              "desc": "El baño deja de ser tu problema"
+            },
+            {
+              "name": "Medias de compresión",
+              "desc": "Previenen trombosis y el poco atractivo que te quedaba"
+            },
+            {
+              "name": "Un huevo duro",
+              "desc": "Perfume para toda la clase turista"
+            },
+            {
+              "name": "Un libro de 900 páginas",
+              "desc": "Te duermes en la página tres"
+            },
+            {
+              "name": "Un cargador portátil",
+              "desc": "Lo único que funciona en ese avión"
+            },
+            {
+              "name": "Un antifaz y cero vergüenza",
+              "desc": "Te acuestas en el pasillo"
             }
           ]
         }
@@ -5780,6 +6760,55 @@
               "desc": "Sería útil"
             }
           ]
+        },
+        {
+          "name": "Cómplice",
+          "options": [
+            {
+              "name": "Tu abuela en silla de ruedas",
+              "desc": "Esconde 40 kilos debajo de la manta"
+            },
+            {
+              "name": "Un empleado resentido",
+              "desc": "Sabe dónde no hay cámaras"
+            },
+            {
+              "name": "Tu primo el que ya tiene antecedentes",
+              "desc": "Mucha experiencia, cero suerte"
+            },
+            {
+              "name": "Un influencer",
+              "desc": "Lo transmite en vivo y los arrestan en vivo"
+            },
+            {
+              "name": "La señora de las muestras gratis",
+              "desc": "Distrae a todos con salchichitas"
+            },
+            {
+              "name": "Un perro de terapia",
+              "desc": "Nadie revisa a un perro con chaleco"
+            },
+            {
+              "name": "Tu suegro",
+              "desc": "Lleva 20 años robándose las muestras"
+            },
+            {
+              "name": "Un payaso de fiestas",
+              "desc": "Nadie sospecha, todos le temen"
+            },
+            {
+              "name": "Un mimo",
+              "desc": "No te puede delatar, no habla"
+            },
+            {
+              "name": "La señora que revisa los tickets en la salida",
+              "desc": "El eslabón más importante"
+            },
+            {
+              "name": "Un carrito con una rueda chueca",
+              "desc": "Hace ruido en todos los pasillos"
+            }
+          ]
         }
       ]
     },
@@ -5907,6 +6936,55 @@
             {
               "name": "Todo",
               "desc": "Victoria total"
+            }
+          ]
+        },
+        {
+          "name": "Testigo sorpresa",
+          "options": [
+            {
+              "name": "El amante",
+              "desc": "Llega con flores y documentos"
+            },
+            {
+              "name": "Tu suegra",
+              "desc": "Siempre estuvo de tu lado, sorprendentemente"
+            },
+            {
+              "name": "Un detective privado",
+              "desc": "Fotos, videos y una libreta llena"
+            },
+            {
+              "name": "El perro",
+              "desc": "No dice nada, pero tiembla cuando lo mira"
+            },
+            {
+              "name": "El mesero del restaurante de siempre",
+              "desc": "Vio todas las peleas en vivo"
+            },
+            {
+              "name": "Alexa",
+              "desc": "Grabó todo, absolutamente todo"
+            },
+            {
+              "name": "El jardinero",
+              "desc": "Sabe más de lo que debería"
+            },
+            {
+              "name": "Su terapeuta de pareja",
+              "desc": "Se quiebra ante el juez"
+            },
+            {
+              "name": "El cura que los casó",
+              "desc": "Pide disculpas formales"
+            },
+            {
+              "name": "El contador",
+              "desc": "Sabe dónde está la plata escondida"
+            },
+            {
+              "name": "Tu mamá",
+              "desc": "Cero imparcial, muy convincente"
             }
           ]
         }
@@ -6038,6 +7116,55 @@
               "desc": "Se muere antes de Año Nuevo"
             }
           ]
+        },
+        {
+          "name": "Refugio dentro de la casa",
+          "options": [
+            {
+              "name": "El baño",
+              "desc": "40 minutos ahí y ya creen que estás enfermo"
+            },
+            {
+              "name": "La azotea",
+              "desc": "Fumando y mirando la nada"
+            },
+            {
+              "name": "El carro en el garaje",
+              "desc": "Con la radio y una botella"
+            },
+            {
+              "name": "El cuarto de los abrigos",
+              "desc": "Siempre hay alguien llorando ahí también"
+            },
+            {
+              "name": "La cocina",
+              "desc": "Te ponen a lavar platos, pero no hablas con nadie"
+            },
+            {
+              "name": "Debajo del árbol",
+              "desc": "Camuflaje de regalo fallido"
+            },
+            {
+              "name": "El cuarto de la abuela",
+              "desc": "Telenovela a todo volumen, paz absoluta"
+            },
+            {
+              "name": "La mesa de los niños",
+              "desc": "Nadie te pregunta por tu vida amorosa"
+            },
+            {
+              "name": "El patio con los perros",
+              "desc": "Ellos no te juzgan"
+            },
+            {
+              "name": "La tienda de la esquina",
+              "desc": "Fuiste por hielo y nunca volviste"
+            },
+            {
+              "name": "Tu celular",
+              "desc": "Presente en cuerpo, muerto por dentro"
+            }
+          ]
         }
       ]
     },
@@ -6165,6 +7292,55 @@
             {
               "name": "Un dosímetro roto",
               "desc": "Marca 3.6 roentgen, no muy grave"
+            }
+          ]
+        },
+        {
+          "name": "Guía turístico",
+          "options": [
+            {
+              "name": "Un científico soviético",
+              "desc": "Sabe todo, miente en todo"
+            },
+            {
+              "name": "Un perro callejero de la zona",
+              "desc": "Tiene dos cabezas y conoce el camino"
+            },
+            {
+              "name": "Un youtuber de exploración urbana",
+              "desc": "Busca el clic, no tu vida"
+            },
+            {
+              "name": "Un bombero de 1986",
+              "desc": "Sobrevivió, mejor no preguntes cómo"
+            },
+            {
+              "name": "Un contador Geiger que habla",
+              "desc": "Solo repite \"sal de ahí\""
+            },
+            {
+              "name": "Un abuelo que nunca se fue",
+              "desc": "Cultiva papas radiactivas y está feliz"
+            },
+            {
+              "name": "El elenco de la serie de HBO",
+              "desc": "Saben actuar, no sobrevivir"
+            },
+            {
+              "name": "Un influencer con mascarilla de tela",
+              "desc": "Lo importante es la foto"
+            },
+            {
+              "name": "Un oso mutante",
+              "desc": "Si te acompaña, nadie más se acerca"
+            },
+            {
+              "name": "Un vendedor de souvenirs",
+              "desc": "Te vende piedras que brillan"
+            },
+            {
+              "name": "Tu tío que dice que la radiación es un invento",
+              "desc": "Va sin protección y se ríe"
             }
           ]
         }
@@ -6296,6 +7472,55 @@
               "desc": "Muy precipitado"
             }
           ]
+        },
+        {
+          "name": "Atuendo",
+          "options": [
+            {
+              "name": "Traje negro ajustado",
+              "desc": "Luto elegante con intenciones"
+            },
+            {
+              "name": "Escote discreto",
+              "desc": "Luto, pero con esperanza"
+            },
+            {
+              "name": "Gafas de sol",
+              "desc": "Misterio y ojeras ocultas"
+            },
+            {
+              "name": "La camiseta de tu equipo de fútbol",
+              "desc": "Pésima elección, cero respeto"
+            },
+            {
+              "name": "Vestido rojo",
+              "desc": "Te confunden con la amante del difunto"
+            },
+            {
+              "name": "La ropa del difunto",
+              "desc": "Incómodo para absolutamente todos"
+            },
+            {
+              "name": "Velo negro",
+              "desc": "Viuda misteriosa, aunque no seas viuda"
+            },
+            {
+              "name": "Pants de gimnasio",
+              "desc": "Llegaste del gym y hueles a gym"
+            },
+            {
+              "name": "Traje blanco",
+              "desc": "Te confunden con el cura"
+            },
+            {
+              "name": "Corbata de calaveras",
+              "desc": "Humor negro, literal"
+            },
+            {
+              "name": "Una camiseta que dice \"Disponible\"",
+              "desc": "Directo al grano"
+            }
+          ]
         }
       ]
     },
@@ -6423,6 +7648,55 @@
             {
               "name": "Nada",
               "desc": "Aburrido"
+            }
+          ]
+        },
+        {
+          "name": "Colaboración",
+          "options": [
+            {
+              "name": "MrBeast",
+              "desc": "Te regala un carro y te cortan del video"
+            },
+            {
+              "name": "Tu abuela",
+              "desc": "El público la ama más que a ti"
+            },
+            {
+              "name": "Un perro que habla",
+              "desc": "Viral garantizado"
+            },
+            {
+              "name": "Un político en campaña",
+              "desc": "Te usa y después te bloquea"
+            },
+            {
+              "name": "Un influencer cancelado",
+              "desc": "Se hunden juntos"
+            },
+            {
+              "name": "Un streamer de Twitch",
+              "desc": "Doce horas en vivo sin comer"
+            },
+            {
+              "name": "Tu ex",
+              "desc": "El drama vende como nada"
+            },
+            {
+              "name": "Una cuenta de memes",
+              "desc": "Te vuelves meme, no famoso"
+            },
+            {
+              "name": "Un gurú de criptomonedas",
+              "desc": "Te deja en la ruina en vivo"
+            },
+            {
+              "name": "Una monja tiktoker",
+              "desc": "Fe, baile y algoritmo"
+            },
+            {
+              "name": "Un reality con cámaras en tu casa",
+              "desc": "Fama total, privacidad cero"
             }
           ]
         }

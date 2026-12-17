@@ -4,7 +4,9 @@ import '../core/app_state.dart';
 import 'auction.dart';
 import 'blind_ranking.dart';
 import 'bomb.dart';
+import 'bottle.dart';
 import 'charades.dart';
+import 'confessions.dart';
 import 'drawing.dart';
 import 'fill_blank.dart';
 import 'fishbowl.dart';
@@ -12,6 +14,7 @@ import 'five_seconds.dart';
 import 'impostor_classic.dart';
 import 'impostor_written.dart';
 import 'kings_cup.dart';
+import 'liars_dice.dart';
 import 'mime.dart';
 import 'paranoia.dart';
 import 'prompt_games.dart';
@@ -321,12 +324,46 @@ final List<GameDef> kGames = [
     names: {'es': 'Las maletas', 'en': 'The Suitcases'},
     descs: {'es': 'Abre, quédatela o cámbiala', 'en': 'Open it, keep it or swap it'},
     rulesText: {
-      'es': 'Sale una misión ("Defenderte de Thanos") con varias rondas (arma, compañero, superpoder…). En cada ronda hay 6 maletas cerradas: abres una y decides si te la quedas o la cambias por otra al azar, y con esa te quedas.\n\n'
+      'es': 'Sale una misión ("Defenderte de Thanos") con 4 rondas (arma, compañero, superpoder…). En cada ronda hay 6 maletas cerradas: abres una y decides si te la quedas o la cambias. Para cambiar eliges tú otra maleta, y esa es la definitiva. Después se destapan las demás para ver qué te perdiste.\n\n'
           'Al final presentas tu combinación y el resto decide si se acepta (+1) o no (castigo).',
-      'en': 'A mission appears ("Defend yourself from Thanos") with several rounds (weapon, sidekick, superpower…). Each round has 6 closed suitcases: open one and decide to keep it or swap it for a random other, which you must keep.\n\n'
+      'en': 'A mission appears ("Defend yourself from Thanos") with 4 rounds (weapon, sidekick, superpower…). Each round has 6 closed suitcases: open one and decide to keep it or swap. To swap you pick another suitcase yourself, and that one is final. Then the rest are opened so you see what you missed.\n\n'
           'At the end you pitch your combo and the others decide if it is accepted (+1) or not (penalty).',
     },
     builder: () => const SuitcasesGame(),
+  ),
+  GameDef(
+    id: 'confessions',
+    emoji: '🤫',
+    group: GameGroup.passPhone,
+    minPlayers: 3,
+    names: {'es': 'Confesiones', 'en': 'Confessions'},
+    descs: {'es': 'Escribe tu secreto, adivina de quién es cada uno', 'en': 'Write your secret, guess whose is whose'},
+    rulesText: {
+      'es': 'Sale una pregunta ("Lo más vergonzoso que hiciste borracho"). Pasando el móvil, cada uno escribe su respuesta en secreto.\n\n'
+          'Después la app muestra las respuestas de una en una, sin nombre, y el grupo decide de quién es. Si aciertan, el autor tiene castigo. Si se equivocan, el autor suma 1 por haberlos engañado.',
+      'en': 'A question appears ("The most embarrassing thing you did drunk"). Passing the phone, everyone secretly writes an answer.\n\n'
+          'Then the app shows the answers one by one, without names, and the group decides whose it is. If they get it right, the author takes a penalty. If they get it wrong, the author scores 1 for fooling them.',
+    },
+    builder: () => const ConfessionsGame(),
+  ),
+  GameDef(
+    id: 'liars_dice',
+    emoji: '🎲',
+    group: GameGroup.passPhone,
+    minPlayers: 2,
+    names: {'es': 'Mentiroso (dados)', 'en': 'Liar\'s Dice'},
+    descs: {'es': 'Apuesta sobre dados que no ves, o di "¡dudo!"', 'en': 'Bid on dice you can\'t see, or call "liar!"'},
+    rulesText: {
+      'es': 'Cada jugador tiene 5 dados que solo ve él (botón "Ver mis dados", pasando el móvil).\n\n'
+          'Por turnos se apuesta cuántos dados de un valor hay EN TOTAL en la mesa ("cinco cuatros"). Cada apuesta tiene que subir: más dados, o los mismos con un valor más alto. Los unos son comodines y cuentan como cualquier valor (se puede desactivar).\n\n'
+          'En vez de subir puedes decir "¡Dudo!": se destapan todos los dados. Si había al menos esa cantidad, pierde quien dudó; si no, pierde quien apostó. El que pierde pierde un dado (y bebe). También puedes decir "¡Calzo!" si crees que hay exactamente esa cantidad: si aciertas, recuperas un dado; si fallas, pierdes uno.\n\n'
+          'Quien se queda sin dados queda fuera. Gana el último que tenga dados.',
+      'en': 'Each player has 5 dice only they can see ("See my dice" button, passing the phone).\n\n'
+          'In turn, players bid how many dice of a value there are IN TOTAL on the table ("five fours"). Each bid must go up: more dice, or the same amount of a higher value. Ones are wild and count as any value (can be turned off).\n\n'
+          'Instead of raising you can call "Liar!": all dice are revealed. If there were at least that many, the caller loses; otherwise the bidder loses. The loser loses a die (and drinks). You can also call "Exact!" if you think there are exactly that many: if right you get a die back, if wrong you lose one.\n\n'
+          'Out of dice, out of the game. The last player with dice wins.',
+    },
+    builder: () => const LiarsDiceGame(),
   ),
   // ------------------------------------------------------------- de beber
   GameDef(
@@ -438,5 +475,21 @@ final List<GameDef> kGames = [
           'The named person can drink (or lose a point) to flip a coin: heads, the question is revealed to all. Tails, they never know.',
     },
     builder: () => const ParanoiaGame(),
+  ),
+  GameDef(
+    id: 'bottle',
+    emoji: '🍾',
+    group: GameGroup.drinking,
+    minPlayers: 2,
+    drinking: true,
+    names: {'es': 'La botella', 'en': 'Spin the Bottle'},
+    descs: {'es': 'Gira, elige a dos y que se las arreglen', 'en': 'Spin, pick two, let them deal with it'},
+    rulesText: {
+      'es': 'La app gira la botella dos veces: la primera elige a quien hace (A) y la segunda a quien le toca (B). Luego sale un reto o una pregunta entre los dos.\n\n'
+          'Si se cumple, no pasa nada. Si alguien se niega, castigo doble para quien se niegue.',
+      'en': 'The app spins the bottle twice: the first spin picks who does it (A) and the second who it\'s done to (B). Then a dare or a question between them appears.\n\n'
+          'Do it and nothing happens. Whoever refuses takes a double penalty.',
+    },
+    builder: () => const BottleGame(),
   ),
 ];
