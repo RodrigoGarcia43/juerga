@@ -19,8 +19,8 @@ El APK de cada versión está en [Releases](https://github.com/RodrigoGarcia43/j
 | Grupo | Juegos |
 |---|---|
 | Sin juez | Charadas, Mímica, Papelito, Tabú, 5 segundos, Reflejos, Bomba de tiempo, ¿Quién soy? |
-| Pasando el móvil | Impostor escrito, Impostor, Subasta, Rellena el hueco, Duelo de ingenio, Teléfono dibujado, Ranking a ciegas, Las maletas |
-| Para beber | Copa del rey, La pirámide (con autobús), ¿Quién es más probable?, Yo nunca, Verdad o reto, ¿Qué prefieres?, Paranoia |
+| Pasando el móvil | Impostor escrito, Impostor, Subasta, Rellena el hueco, Duelo de ingenio, Teléfono dibujado, Ranking a ciegas, Las maletas, Confesiones, Mentiroso (dados) |
+| Para beber | Copa del rey, La pirámide (con autobús), ¿Quién es más probable?, Yo nunca, Verdad o reto, ¿Qué prefieres?, Paranoia, La botella |
 
 Las reglas de cada juego están dentro de la app, en el botón de ayuda.
 

@@ -4,7 +4,7 @@ Las versiones se publican como releases de GitHub con el APK adjunto. El APK se 
 
 ## Pasos
 
-1. Elige el número: MAYOR.MENOR.PARCHE. Juegos o modos nuevos suben la versión menor (1.1.0 a 1.2.0). Solo arreglos suben el parche (1.1.0 a 1.1.1).
+1. Elige el número: MAYOR.MENOR.PARCHE. Lo decide el mantenedor. Como guía, una tanda grande de cambios sube la versión menor (1.1.0 a 1.2.0) y los ajustes o añadidos pequeños suben el parche (1.1.0 a 1.1.1).
 2. Cambia el número en dos sitios:
    - `app/pubspec.yaml`: `version: 1.2.0+3`. El número tras el `+` sube en 1 con cada release, porque Android lo usa para saber que es una actualización.
    - `app/lib/core/version.dart`: `kAppVersion = '1.2.0'`.

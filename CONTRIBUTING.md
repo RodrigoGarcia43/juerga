@@ -30,4 +30,4 @@ La app está en Flutter. La organización del código está en [docs/ARCHITECTUR
 
 ## Versiones
 
-Las versiones siguen el formato MAYOR.MENOR.PARCHE. Una versión menor (1.1, 1.2) trae juegos o modos nuevos, un parche (1.1.1) solo arreglos. Cómo se publica una versión está en [docs/RELEASING.md](docs/RELEASING.md).
+Las versiones siguen el formato MAYOR.MENOR.PARCHE y el número lo decide el mantenedor. Como guía, la versión menor (1.1, 1.2) sube con una tanda grande de cambios y el parche (1.1.1) con ajustes y añadidos pequeños entre fiestas. Cómo se publica una versión está en [docs/RELEASING.md](docs/RELEASING.md).

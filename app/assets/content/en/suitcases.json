@@ -2742,6 +2742,55 @@
               "desc": "Patience"
             }
           ]
+        },
+        {
+          "name": "Survival skill",
+          "options": [
+            {
+              "name": "Fishing",
+              "desc": "Actually useful, shockingly rare"
+            },
+            {
+              "name": "Making fire",
+              "desc": "Warm, and visible from space"
+            },
+            {
+              "name": "Crossfit",
+              "desc": "You'll tell everyone, even the polar bear"
+            },
+            {
+              "name": "A medical degree",
+              "desc": "Full Jack Shephard energy"
+            },
+            {
+              "name": "Smooth talking",
+              "desc": "Others hunt while you supervise"
+            },
+            {
+              "name": "Cooking",
+              "desc": "Polar bear stew, anyone?"
+            },
+            {
+              "name": "Reading ancient Egyptian",
+              "desc": "Weirdly useful on this island"
+            },
+            {
+              "name": "Walking it off",
+              "desc": "Locke did it, literally"
+            },
+            {
+              "name": "Playing guitar",
+              "desc": "Nobody asked, but here we are"
+            },
+            {
+              "name": "Numerology",
+              "desc": "4 8 15 16 23 42, still no clue"
+            },
+            {
+              "name": "Swimming across the ocean",
+              "desc": "Optimistic and deadly"
+            }
+          ]
         }
       ]
     },
@@ -2881,6 +2930,55 @@
             {
               "name": "At a silent retreat",
               "desc": "Nobody can confirm or deny"
+            }
+          ]
+        },
+        {
+          "name": "Cleanup product",
+          "options": [
+            {
+              "name": "Bleach",
+              "desc": "Erases stains, DNA and your future"
+            },
+            {
+              "name": "Industrial lye",
+              "desc": "Professionals only"
+            },
+            {
+              "name": "Febreze",
+              "desc": "Only masks the problem, like therapy"
+            },
+            {
+              "name": "A Roomba",
+              "desc": "Slow, diligent, judges no one"
+            },
+            {
+              "name": "Paper towels",
+              "desc": "Grossly insufficient"
+            },
+            {
+              "name": "A pressure washer",
+              "desc": "Loud and deeply satisfying"
+            },
+            {
+              "name": "Hydrogen peroxide",
+              "desc": "Bubbly forensic chaos"
+            },
+            {
+              "name": "Holy water",
+              "desc": "Cleans the soul, not the carpet"
+            },
+            {
+              "name": "Baby wipes",
+              "desc": "For your hands and nothing else"
+            },
+            {
+              "name": "Luminol",
+              "desc": "That's what the cops use, genius"
+            },
+            {
+              "name": "A brand new carpet",
+              "desc": "Expensive, suspicious, effective"
             }
           ]
         }
@@ -3024,6 +3122,55 @@
               "desc": "Extreme sports required"
             }
           ]
+        },
+        {
+          "name": "Collab partner",
+          "options": [
+            {
+              "name": "MrBeast",
+              "desc": "Gives you a car, cuts you from the thumbnail"
+            },
+            {
+              "name": "Your grandma",
+              "desc": "Your followers like her more"
+            },
+            {
+              "name": "A canceled YouTuber",
+              "desc": "You go down together"
+            },
+            {
+              "name": "A talking dog",
+              "desc": "Instant virality"
+            },
+            {
+              "name": "A Kardashian",
+              "desc": "Fame by proximity"
+            },
+            {
+              "name": "A crypto bro",
+              "desc": "Your followers go broke live"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Drama sells"
+            },
+            {
+              "name": "A flat earther",
+              "desc": "Engagement through pure rage"
+            },
+            {
+              "name": "An OnlyFans star",
+              "desc": "Sponsors flee, followers triple"
+            },
+            {
+              "name": "A meme account",
+              "desc": "You become the meme, not the star"
+            },
+            {
+              "name": "A nun with a TikTok",
+              "desc": "Faith, choreography, algorithm"
+            }
+          ]
         }
       ]
     },
@@ -3163,6 +3310,55 @@
             {
               "name": "Forgive him",
               "desc": "Weak"
+            }
+          ]
+        },
+        {
+          "name": "Cover story",
+          "options": [
+            {
+              "name": "I was at a yoga retreat",
+              "desc": "Unprovable and very zen"
+            },
+            {
+              "name": "HR told me to",
+              "desc": "Puts HR on the defensive"
+            },
+            {
+              "name": "It was the intern",
+              "desc": "Classic, devastating"
+            },
+            {
+              "name": "My evil twin did it",
+              "desc": "Nobody believes it, everybody respects it"
+            },
+            {
+              "name": "I've been in a coma",
+              "desc": "Explains the sick days too"
+            },
+            {
+              "name": "I'm a whistleblower",
+              "desc": "Instant legal protection"
+            },
+            {
+              "name": "I have amnesia",
+              "desc": "Works until the security footage"
+            },
+            {
+              "name": "It's performance art",
+              "desc": "Apply for a grant"
+            },
+            {
+              "name": "Mercury was in retrograde",
+              "desc": "Only works on the marketing team"
+            },
+            {
+              "name": "I quit three weeks ago",
+              "desc": "Nobody noticed"
+            },
+            {
+              "name": "I have dirt on you too",
+              "desc": "Mutually assured destruction"
             }
           ]
         }
@@ -4050,6 +4246,55 @@
               "desc": "Eternal"
             }
           ]
+        },
+        {
+          "name": "Rebound",
+          "options": [
+            {
+              "name": "Your hot personal trainer",
+              "desc": "Abs, encouragement and invoices"
+            },
+            {
+              "name": "Their best friend",
+              "desc": "Petty and very effective"
+            },
+            {
+              "name": "A bartender",
+              "desc": "Free drinks, zero emotional support"
+            },
+            {
+              "name": "Your ex's ex",
+              "desc": "Trauma bonding"
+            },
+            {
+              "name": "A Tinder stranger",
+              "desc": "Forgotten by brunch"
+            },
+            {
+              "name": "A divorced dad",
+              "desc": "Stable, sad, owns a grill"
+            },
+            {
+              "name": "Someone exactly like your ex",
+              "desc": "Learn nothing, repeat everything"
+            },
+            {
+              "name": "Your ex again",
+              "desc": "Back to day one"
+            },
+            {
+              "name": "A celebrity lookalike",
+              "desc": "Cheap fame by association"
+            },
+            {
+              "name": "A body pillow",
+              "desc": "No risk, all comfort"
+            },
+            {
+              "name": "Yourself",
+              "desc": "Self love and a lot of tissues"
+            }
+          ]
         }
       ]
     },
@@ -4191,6 +4436,55 @@
               "desc": "Blackmail material"
             }
           ]
+        },
+        {
+          "name": "Contraband in your bag",
+          "options": [
+            {
+              "name": "A flask of vodka",
+              "desc": "Trust falls get way more fun"
+            },
+            {
+              "name": "Noise canceling headphones",
+              "desc": "You hear zero synergy"
+            },
+            {
+              "name": "Earplugs",
+              "desc": "Sleep through the icebreakers"
+            },
+            {
+              "name": "A fake doctor's note",
+              "desc": "Excused from every activity"
+            },
+            {
+              "name": "Edibles",
+              "desc": "Paintball becomes a spiritual journey"
+            },
+            {
+              "name": "Your resume",
+              "desc": "For the recruiter at the next table"
+            },
+            {
+              "name": "A Nintendo Switch",
+              "desc": "Hide in the bathroom, level up"
+            },
+            {
+              "name": "Bug spray",
+              "desc": "The only adult decision you made"
+            },
+            {
+              "name": "A burner phone",
+              "desc": "Roast your boss in real time"
+            },
+            {
+              "name": "A tiny Bluetooth speaker",
+              "desc": "Unsolicited reggaeton by the campfire"
+            },
+            {
+              "name": "Your boss's diary",
+              "desc": "Leverage for the rest of the year"
+            }
+          ]
         }
       ]
     },
@@ -4330,6 +4624,55 @@
             {
               "name": "You both get evicted",
               "desc": "Mutual destruction"
+            }
+          ]
+        },
+        {
+          "name": "Dirt on them",
+          "options": [
+            {
+              "name": "Their Ashley Madison account",
+              "desc": "Ends the marriage and the noise"
+            },
+            {
+              "name": "Unpaid HOA fees",
+              "desc": "Bureaucracy is your weapon"
+            },
+            {
+              "name": "Their secret OnlyFans",
+              "desc": "Explains the noise, honestly"
+            },
+            {
+              "name": "Doorbell cam footage",
+              "desc": "Of them peeing on your roses"
+            },
+            {
+              "name": "Their real age",
+              "desc": "Instant tears"
+            },
+            {
+              "name": "They're in witness protection",
+              "desc": "One call and they move, forever"
+            },
+            {
+              "name": "A warrant in another state",
+              "desc": "One tip away from silence"
+            },
+            {
+              "name": "They're behind on rent",
+              "desc": "Landlord on speed dial"
+            },
+            {
+              "name": "Their search history",
+              "desc": "Leaked to the building group chat"
+            },
+            {
+              "name": "They hate dogs",
+              "desc": "Nuclear in any neighborhood"
+            },
+            {
+              "name": "They microwave fish at work",
+              "desc": "Social death"
             }
           ]
         }
@@ -4659,6 +5002,55 @@
               "desc": "Legend status"
             }
           ]
+        },
+        {
+          "name": "Signature scandal",
+          "options": [
+            {
+              "name": "Leaked nudes",
+              "desc": "Instant fame, Thanksgiving ruined"
+            },
+            {
+              "name": "Slapping someone at the Oscars",
+              "desc": "Career pause, meme immortality"
+            },
+            {
+              "name": "Dating a costar 30 years older",
+              "desc": "Tabloid gold for a decade"
+            },
+            {
+              "name": "Joining a cult",
+              "desc": "Very on brand for Hollywood"
+            },
+            {
+              "name": "Old tweets resurfacing",
+              "desc": "Canceled by people born after you wrote them"
+            },
+            {
+              "name": "A sex tape",
+              "desc": "The Paris Hilton route still works"
+            },
+            {
+              "name": "Shoplifting at Saks",
+              "desc": "The Winona classic"
+            },
+            {
+              "name": "A feud with a pop star",
+              "desc": "Three diss tracks about you"
+            },
+            {
+              "name": "Jumping on Oprah's couch",
+              "desc": "Unhinged, unforgettable"
+            },
+            {
+              "name": "A DUI on a golf cart",
+              "desc": "Arrested at five miles per hour"
+            },
+            {
+              "name": "No scandal at all",
+              "desc": "Boring, forgotten in two years"
+            }
+          ]
         }
       ]
     },
@@ -4798,6 +5190,55 @@
             {
               "name": "Pray",
               "desc": "God hates Black Friday"
+            }
+          ]
+        },
+        {
+          "name": "Shopping buddy",
+          "options": [
+            {
+              "name": "Your mom",
+              "desc": "Elbows sharpened since 1987"
+            },
+            {
+              "name": "A linebacker",
+              "desc": "Opens doors and holes in crowds"
+            },
+            {
+              "name": "A mall cop",
+              "desc": "All authority, zero power"
+            },
+            {
+              "name": "Your drunk uncle",
+              "desc": "Fights for TVs nobody wants"
+            },
+            {
+              "name": "A grandma with a cane",
+              "desc": "It's a weapon in disguise"
+            },
+            {
+              "name": "A toddler on a leash",
+              "desc": "Sympathy and a tripping hazard"
+            },
+            {
+              "name": "An extreme couponer",
+              "desc": "Strategy without mercy"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Grabs the last TV out of spite"
+            },
+            {
+              "name": "A golden retriever",
+              "desc": "Spreads joy, nothing else"
+            },
+            {
+              "name": "An off duty paramedic",
+              "desc": "For afterwards"
+            },
+            {
+              "name": "A pickpocket",
+              "desc": "Profits on the way out"
             }
           ]
         }
@@ -5127,6 +5568,55 @@
               "desc": "Classic"
             }
           ]
+        },
+        {
+          "name": "Tax strategy",
+          "options": [
+            {
+              "name": "An offshore account in the Caymans",
+              "desc": "The classic rich person move"
+            },
+            {
+              "name": "Pay all your taxes",
+              "desc": "Honest and broke"
+            },
+            {
+              "name": "Declare yourself a church",
+              "desc": "Tax exempt and worshiped"
+            },
+            {
+              "name": "Fake your own death",
+              "desc": "No life, no taxes"
+            },
+            {
+              "name": "Hire Saul Goodman",
+              "desc": "It's all good, man"
+            },
+            {
+              "name": "Move to Monaco",
+              "desc": "Taxes optional, sunglasses mandatory"
+            },
+            {
+              "name": "A crypto wallet you lost the password to",
+              "desc": "Perfectly hidden, even from you"
+            },
+            {
+              "name": "Under the mattress",
+              "desc": "Hope there's no fire"
+            },
+            {
+              "name": "Donate it all to your own foundation",
+              "desc": "Philanthropy, technically"
+            },
+            {
+              "name": "Marry your accountant",
+              "desc": "Spousal privilege, spousal problems"
+            },
+            {
+              "name": "Ignore the IRS",
+              "desc": "Works until it really doesn't"
+            }
+          ]
         }
       ]
     },
@@ -5266,6 +5756,55 @@
             {
               "name": "Write a goodbye letter",
               "desc": "Emotional"
+            }
+          ]
+        },
+        {
+          "name": "Who shares your door",
+          "options": [
+            {
+              "name": "Jack",
+              "desc": "Never climbs on, the door is all yours"
+            },
+            {
+              "name": "Rose",
+              "desc": "Lets you freeze, remembers you fondly"
+            },
+            {
+              "name": "The captain",
+              "desc": "Goes down with the ship, no competition"
+            },
+            {
+              "name": "A guy who ate the whole buffet",
+              "desc": "Door sinks in two minutes"
+            },
+            {
+              "name": "The string quartet",
+              "desc": "Live soundtrack to your demise"
+            },
+            {
+              "name": "A baby seal",
+              "desc": "Warm and takes no room"
+            },
+            {
+              "name": "Your mother in law",
+              "desc": "Kicks you off first chance she gets"
+            },
+            {
+              "name": "Michael Phelps",
+              "desc": "Pushes the door all the way to New York"
+            },
+            {
+              "name": "Céline Dion",
+              "desc": "Your heart will go on, louder than you want"
+            },
+            {
+              "name": "A Newfoundland dog",
+              "desc": "Literally bred for rescue"
+            },
+            {
+              "name": "Nobody",
+              "desc": "All yours, extremely lonely"
             }
           ]
         }
@@ -5409,6 +5948,55 @@
               "desc": "Vicious"
             }
           ]
+        },
+        {
+          "name": "Opening line",
+          "options": [
+            {
+              "name": "Hold my beer",
+              "desc": "Famous last words"
+            },
+            {
+              "name": "I just got out of prison",
+              "desc": "Nobody checks, everybody backs off"
+            },
+            {
+              "name": "Who do you think you are?",
+              "desc": "Boring, buys you three seconds"
+            },
+            {
+              "name": "I'm a lawyer",
+              "desc": "Instantly lose all sympathy"
+            },
+            {
+              "name": "Bro, I love you",
+              "desc": "Disarms or confuses"
+            },
+            {
+              "name": "Your mom says hi",
+              "desc": "Escalates immediately"
+            },
+            {
+              "name": "Next round's on me",
+              "desc": "Fight canceled, wallet destroyed"
+            },
+            {
+              "name": "Let's take this outside",
+              "desc": "Then lock the door behind him"
+            },
+            {
+              "name": "I'm filming this",
+              "desc": "Everyone suddenly gets shy"
+            },
+            {
+              "name": "Nothing, just smile",
+              "desc": "Psycho energy, the crowd parts"
+            },
+            {
+              "name": "I've got nothing to lose",
+              "desc": "Said by a man in Crocs, very believable"
+            }
+          ]
         }
       ]
     },
@@ -5548,6 +6136,55 @@
             {
               "name": "Outside smoking",
               "desc": "Natural"
+            }
+          ]
+        },
+        {
+          "name": "Wingman",
+          "options": [
+            {
+              "name": "The widow",
+              "desc": "Knows everyone, owes nobody"
+            },
+            {
+              "name": "The priest",
+              "desc": "Puts in a good word with the Lord"
+            },
+            {
+              "name": "The open bar at the wake",
+              "desc": "Liquid courage, zero judgment"
+            },
+            {
+              "name": "The deceased",
+              "desc": "Great listener"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Points at people across the room"
+            },
+            {
+              "name": "The funeral director",
+              "desc": "Knows who inherited what"
+            },
+            {
+              "name": "A crying stranger",
+              "desc": "Shared tears, instant bond"
+            },
+            {
+              "name": "Whoever picked \"Tears in Heaven\"",
+              "desc": "Sets the mood, somehow"
+            },
+            {
+              "name": "The guy giving the eulogy",
+              "desc": "Makes you look sane by comparison"
+            },
+            {
+              "name": "Your drunk cousin",
+              "desc": "Starts a scene so you can play the hero"
+            },
+            {
+              "name": "A therapy dog",
+              "desc": "Everybody comes to you"
             }
           ]
         }
@@ -5691,6 +6328,55 @@
               "desc": "Defeat"
             }
           ]
+        },
+        {
+          "name": "Plus one",
+          "options": [
+            {
+              "name": "Your lawyer",
+              "desc": "Billing hourly, worth every cent"
+            },
+            {
+              "name": "A toddler mid tantrum",
+              "desc": "Nobody can sell anything over that"
+            },
+            {
+              "name": "Your mom",
+              "desc": "Asks 400 questions until they surrender"
+            },
+            {
+              "name": "A guy who already bought three",
+              "desc": "Broke, warning you with his eyes"
+            },
+            {
+              "name": "Your ex",
+              "desc": "Starts a fight in front of the salesman"
+            },
+            {
+              "name": "A narcoleptic friend",
+              "desc": "Falls asleep, you carry him out"
+            },
+            {
+              "name": "A con artist",
+              "desc": "Sells them a timeshare instead"
+            },
+            {
+              "name": "A golden retriever",
+              "desc": "Nobody can focus"
+            },
+            {
+              "name": "An accountant",
+              "desc": "Kills the vibe with math"
+            },
+            {
+              "name": "An off duty cop",
+              "desc": "They let you go real fast"
+            },
+            {
+              "name": "A guy with a nasty cough",
+              "desc": "Room clears in ten minutes"
+            }
+          ]
         }
       ]
     },
@@ -5832,6 +6518,55 @@
               "desc": "Who you gonna call"
             }
           ]
+        },
+        {
+          "name": "Room to sleep in",
+          "options": [
+            {
+              "name": "The master bedroom",
+              "desc": "Where the murders happened"
+            },
+            {
+              "name": "The attic",
+              "desc": "Dolls, dust and whispers"
+            },
+            {
+              "name": "The basement",
+              "desc": "Smells like a bad decision"
+            },
+            {
+              "name": "The nursery",
+              "desc": "Creepy music box included"
+            },
+            {
+              "name": "The bathroom",
+              "desc": "Bathtub, mirror, nightmares"
+            },
+            {
+              "name": "The kitchen",
+              "desc": "At least there are snacks"
+            },
+            {
+              "name": "Your car in the driveway",
+              "desc": "Coward, but alive"
+            },
+            {
+              "name": "The living room with the TV on",
+              "desc": "The static is just ambience"
+            },
+            {
+              "name": "Inside a closet",
+              "desc": "Narnia or a demon, 50/50"
+            },
+            {
+              "name": "The private chapel",
+              "desc": "Never a good sign"
+            },
+            {
+              "name": "Under the bed",
+              "desc": "The monster's spot, you're roommates now"
+            }
+          ]
         }
       ]
     },
@@ -5971,6 +6706,55 @@
             {
               "name": "Nobody",
               "desc": "Pure isolation"
+            }
+          ]
+        },
+        {
+          "name": "Source of gossip",
+          "options": [
+            {
+              "name": "Your hairdresser",
+              "desc": "Fresh intel every Tuesday"
+            },
+            {
+              "name": "Your grandma",
+              "desc": "Knows who died and who's divorcing"
+            },
+            {
+              "name": "The HOA president",
+              "desc": "Weaponized gossip"
+            },
+            {
+              "name": "The newspaper",
+              "desc": "Yesterday's news, very 1995"
+            },
+            {
+              "name": "AM radio",
+              "desc": "Preachers and mattress ads"
+            },
+            {
+              "name": "The church prayer group",
+              "desc": "Gossip epicenter of the world"
+            },
+            {
+              "name": "Your doorman",
+              "desc": "Knows who comes home with whom"
+            },
+            {
+              "name": "A cab driver",
+              "desc": "Lots of opinions, zero facts"
+            },
+            {
+              "name": "Listening through the walls",
+              "desc": "Free and addictive"
+            },
+            {
+              "name": "Bathroom stall graffiti",
+              "desc": "Anonymous confessions"
+            },
+            {
+              "name": "The line at the office microwave",
+              "desc": "Breaking news every lunch"
             }
           ]
         }
@@ -6300,6 +7084,55 @@
               "desc": "Bro culture"
             }
           ]
+        },
+        {
+          "name": "Congressional hearing strategy",
+          "options": [
+            {
+              "name": "Pretend you don't understand the question",
+              "desc": "The Zuckerberg classic"
+            },
+            {
+              "name": "Wear a hoodie",
+              "desc": "Signals genius, insults senators"
+            },
+            {
+              "name": "Sip water every 30 seconds",
+              "desc": "Human robot energy"
+            },
+            {
+              "name": "Blame the algorithm",
+              "desc": "It can't testify"
+            },
+            {
+              "name": "Bring your lawyers",
+              "desc": "All 47 of them"
+            },
+            {
+              "name": "Tell senators their grandkids love your app",
+              "desc": "Instantly lose the room"
+            },
+            {
+              "name": "Bring a cute dog",
+              "desc": "Distraction tactic"
+            },
+            {
+              "name": "Cry",
+              "desc": "Works once, maybe"
+            },
+            {
+              "name": "Plead the Fifth",
+              "desc": "Legal, looks horrible"
+            },
+            {
+              "name": "Offer everyone free premium accounts",
+              "desc": "Bribery with extra steps"
+            },
+            {
+              "name": "Tell the truth",
+              "desc": "Stock drops 40 percent"
+            }
+          ]
         }
       ]
     },
@@ -6439,6 +7272,55 @@
             {
               "name": "Move on",
               "desc": "Real revenge"
+            }
+          ]
+        },
+        {
+          "name": "Timing",
+          "options": [
+            {
+              "name": "During their wedding vows",
+              "desc": "Maximum audience"
+            },
+            {
+              "name": "On their birthday",
+              "desc": "Ruined forever, every year"
+            },
+            {
+              "name": "Right after their promotion",
+              "desc": "Higher climb, better fall"
+            },
+            {
+              "name": "During a Zoom with their boss",
+              "desc": "Corporate destruction"
+            },
+            {
+              "name": "Christmas dinner",
+              "desc": "Now it's a family tradition"
+            },
+            {
+              "name": "At 3 a.m.",
+              "desc": "Classic drunk text energy"
+            },
+            {
+              "name": "Right before a first date",
+              "desc": "Confidence demolished"
+            },
+            {
+              "name": "Ten years later",
+              "desc": "Patient and terrifying"
+            },
+            {
+              "name": "Valentine's Day",
+              "desc": "Poetic justice"
+            },
+            {
+              "name": "At their deathbed",
+              "desc": "The last word is yours"
+            },
+            {
+              "name": "Never, just live well",
+              "desc": "Best revenge and so boring"
             }
           ]
         }
@@ -6582,6 +7464,55 @@
               "desc": "Bladder of steel"
             }
           ]
+        },
+        {
+          "name": "Seat in the car",
+          "options": [
+            {
+              "name": "Driver's seat",
+              "desc": "Power and responsibility"
+            },
+            {
+              "name": "Shotgun",
+              "desc": "DJ rights, map duty"
+            },
+            {
+              "name": "Middle seat in the back",
+              "desc": "Elbows from both sides"
+            },
+            {
+              "name": "Next to grandma",
+              "desc": "Hard candy and stories about the war"
+            },
+            {
+              "name": "Next to the dog",
+              "desc": "Drool, love and gas"
+            },
+            {
+              "name": "Next to your sibling",
+              "desc": "Rivalries from 1998 reignite"
+            },
+            {
+              "name": "Third row",
+              "desc": "Out of earshot, out of mind"
+            },
+            {
+              "name": "Back seat with headphones",
+              "desc": "Physically present, spiritually gone"
+            },
+            {
+              "name": "The trunk",
+              "desc": "Quiet, cramped, technically illegal"
+            },
+            {
+              "name": "The car behind, driving alone",
+              "desc": "Technically still on the trip"
+            },
+            {
+              "name": "On the roof rack",
+              "desc": "Wind in your hair, cops in the mirror"
+            }
+          ]
         }
       ]
     },
@@ -6723,6 +7654,55 @@
               "desc": "Prayer"
             }
           ]
+        },
+        {
+          "name": "Where you stash the cash",
+          "options": [
+            {
+              "name": "Under the mattress",
+              "desc": "Bad back, rich back"
+            },
+            {
+              "name": "A Swiss bank account",
+              "desc": "Discreet and very cliché"
+            },
+            {
+              "name": "Inside the freezer",
+              "desc": "Cold hard cash, literally"
+            },
+            {
+              "name": "Your grandma's Bible",
+              "desc": "Nobody ever opens it"
+            },
+            {
+              "name": "Inside the walls",
+              "desc": "Breaking Bad style"
+            },
+            {
+              "name": "Buried in the backyard",
+              "desc": "The dog finds it first"
+            },
+            {
+              "name": "Crypto",
+              "desc": "Hidden, volatile, maybe gone"
+            },
+            {
+              "name": "With your mom",
+              "desc": "She gives it to the church"
+            },
+            {
+              "name": "A shoebox in the closet",
+              "desc": "First place a thief looks"
+            },
+            {
+              "name": "Gold bars in the trunk",
+              "desc": "Car worth more than the house"
+            },
+            {
+              "name": "Your kid's piggy bank",
+              "desc": "Nobody robs a piggy bank, right?"
+            }
+          ]
         }
       ]
     },
@@ -6862,6 +7842,55 @@
             {
               "name": "Accept it",
               "desc": "Zen"
+            }
+          ]
+        },
+        {
+          "name": "Bribe for the devil",
+          "options": [
+            {
+              "name": "Your soul",
+              "desc": "He already has it, genius"
+            },
+            {
+              "name": "A bag of ice",
+              "desc": "Worth more than gold down here"
+            },
+            {
+              "name": "A desk fan",
+              "desc": "Most valuable object in Hell"
+            },
+            {
+              "name": "Your browser history",
+              "desc": "Even he blushes"
+            },
+            {
+              "name": "Your Netflix password",
+              "desc": "Eternal binge, deal"
+            },
+            {
+              "name": "Knicks season tickets",
+              "desc": "Suffering he truly respects"
+            },
+            {
+              "name": "A bottle of Fireball",
+              "desc": "He likes the branding"
+            },
+            {
+              "name": "Your mother in law",
+              "desc": "He'll keep her, happily"
+            },
+            {
+              "name": "A rosary",
+              "desc": "Gets you kicked out of his office"
+            },
+            {
+              "name": "Your timeshare",
+              "desc": "Finally, someone takes it"
+            },
+            {
+              "name": "Gossip on who's coming next",
+              "desc": "Information is power down here"
             }
           ]
         }

@@ -94,7 +94,15 @@ Mismo esquema que charades. Categorías (ids exactos): celebrities, characters, 
 
 ### suitcases.json (las maletas: una maleta por ronda, quedársela o cambiarla)
 `{"scenarios":[{"goal":"Defenderte de Thanos","icon":"🧤","rounds":[{"name":"Arma","options":[{"name":"La chancla de tu mamá","desc":"Precisión letal"}]}]}]}`
-Entre 3 y 5 rondas por escenario, distintas según el escenario. Entre 9 y 12 opciones por ronda (la app sortea 6), mezclando muy buenas, inútiles y absurdas para que cambiar o no tenga drama.
+Exactamente 4 rondas por misión, distintas según la misión (no siempre "Comodín": la cuarta tiene que encajar con el objetivo). Entre 9 y 12 opciones por ronda (la app sortea 6), mezclando muy buenas, inútiles y absurdas para que cambiar o no tenga drama.
+
+### confessions.json (confesiones: todos responden en secreto y el grupo adivina de quién es cada respuesta)
+`{"prompts":["Lo más vergonzoso que hiciste borracho", ...]}`
+En cada ronda sale una pregunta, todos escriben su respuesta pasando el móvil y la app las muestra una a una para adivinar el autor. Frases sin signos de pregunta, que pidan confesiones jugosas, comprometedoras y graciosas respondibles en una frase corta. Todas tienen que aplicar a cualquiera (nada que dependa de tener pareja, hijos o una experiencia concreta). Mínimo 150 por idioma.
+
+### bottle.json (la botella: la app elige a dos jugadores, A y B, y les toca un reto o una pregunta entre ellos)
+`{"dares":["{A} le da un beso a {B} donde {B} elija", ...],"questions":["{A}: ¿qué le cambiarías a {B} de su cuerpo?", ...]}`
+Cada texto lleva los dos placeholders exactos `{A}` y `{B}`. Retos picantes, vergonzosos y graciosos que se hacen ahí mismo, y el contacto físico subido de tono siempre condicionado ("si {B} se deja", "si los dos quieren"). Las preguntas empiezan por "{A}:" y son incómodas de uno sobre el otro. Sin pronombres ni adjetivos con género para A y B (en inglés, "they/their"), porque pueden tocarle a cualquiera. Mínimo 150 retos y 150 preguntas por idioma.
 
 ### Dibujos de ejemplo (teléfono dibujado)
 No están en `assets/content/` sino en `app/assets/drawings/`: un PNG de 480x480 por dibujo (line art negro sobre blanco, de OpenMoji) y `index.json` con `[{"id":"octopus","es":"Pulpo","en":"Octopus"}]`. Para añadir uno, el PNG se llama `<id>.png` y se añade su entrada al índice.
